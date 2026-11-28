@@ -2,707 +2,989 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>مقدمة في دراسة السيرة النبوية | المحاضرة الأولى</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لماذا ندرس السيرة؟ وكيف ندرسها؟ | المرحلة المكية — المحاضرة 01: مقدمة (1) · السيرة وبناء الأمة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../anki/final.css">
 <style>
-  :root{
-    --gold:#b8860b;
-    --gold-light:#d4a94a;
-    --brown-dark:#3e2c1c;
-    --brown:#5c4130;
-    --green-dark:#1f4d3d;
-    --green:#2e6b52;
-    --cream:#faf6ee;
-    --cream-2:#f2e9d8;
-    --ink:#2b2118;
-    --border:#d9c79a;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{
-    font-family:'Cairo',sans-serif;
-    background:var(--cream);
-    color:var(--ink);
-    line-height:1.9;
-  }
-  header{
-    background:linear-gradient(135deg,var(--brown-dark) 0%,var(--brown) 55%,var(--green-dark) 100%);
-    color:#f6ecd6;
-    padding:50px 20px 40px;
-    text-align:center;
-    position:relative;
-    border-bottom:6px solid var(--gold);
-    overflow:hidden;
-  }
-  header::before{
-    content:"";
-    position:absolute;inset:0;
-    background-image:radial-gradient(circle at 20% 30%, rgba(212,169,74,.08) 0, transparent 40%),
-                      radial-gradient(circle at 80% 70%, rgba(212,169,74,.08) 0, transparent 40%);
-  }
-  .series-badge{
-    display:inline-block;
-    background:rgba(212,169,74,.18);
-    border:1px solid var(--gold-light);
-    color:var(--gold-light);
-    padding:6px 18px;
-    border-radius:30px;
-    font-size:.9rem;
-    margin-bottom:16px;
-    position:relative;
-  }
-  header h1{
-    font-family:'Amiri',serif;
-    font-size:2.5rem;
-    font-weight:700;
-    margin-bottom:10px;
-    position:relative;
-    color:#fbf1da;
-  }
-  header p.subtitle{
-    font-size:1.1rem;
-    color:#e7d8b3;
-    max-width:700px;
-    margin:0 auto;
-    position:relative;
-  }
-  header .lecturer{
-    margin-top:14px;
-    font-size:.95rem;
-    color:var(--gold-light);
-    position:relative;
-  }
-  .top-banner-btn{
-    margin-top:22px;
-    position:relative;
-  }
-  .btn-anki{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    background:var(--gold);
-    color:#2b2118;
-    font-weight:700;
-    padding:12px 26px;
-    border-radius:10px;
-    border:none;
-    cursor:pointer;
-    font-family:'Cairo',sans-serif;
-    font-size:1rem;
-    transition:.2s;
-    box-shadow:0 4px 14px rgba(0,0,0,.25);
-  }
-  .btn-anki:hover{background:var(--gold-light);transform:translateY(-2px);}
+/* القالب المشترك لصفحات سِفر السيرة — مأخوذ من قالب «البناء المنهجي» (آلية 5.13.1). الهوية (المتغيرات) لكل محاضرة في ملفها. */
+/* ===== هوية «سماء التفكر»: غلاف ليلي نجمي، ومتن عاجي هادئ =====
+   ألوان الأقسام بعيدة عن الألوان الدلالية المحجوزة (5-ب):
+   1 العلم بالله نيلي · 2 الإيمان بالنبي ﷺ فيروزي غامق · 3 العبودية رصاصي
+   4 اليوم الآخر بُنّي ترابي · 5 الثمرات ليلي مع ذهبي فاتح للزخرفة فقط */
+:root{
+  --bg:#faf8f3; --paper:#fffefa; --ink:#1f2433; --muted:#596074; --line:#e4dfd2;
+  --night:#141c38; --night2:#263463; --star:#f3d58a; --goldbg:#f7efd9; --goldbd:#e3d3a6;
+  --c1:#2b3a75; --c1s:#e9ecf7;
+  --c2:#106a7a; --c2s:#e3f1f3;
+  --c3:#4b4f63; --c3s:#ecedf2;
+  --c4:#6b4f3a; --c4s:#f3ece6;
+  --c5:#1f2a4f; --c5s:#eceff7;
+  --fix:#b45309; --fixs:#fdf0e4;
+  --add:#3d5a80; --adds:#eaf0f7;
+  --sem-aya:#23733f; --sem-name:#8f1d21; --sem-sahabi:#8a5a00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;font-size:17.5px;line-height:1.95;text-align:right}
+a{color:var(--c1)}
+.wrap{max-width:800px;margin:0 auto;padding:0 18px}
 
-  nav.toc{
-    max-width:900px;
-    margin:-30px auto 40px;
-    background:#fff;
-    border:1px solid var(--border);
-    border-radius:14px;
-    padding:22px 28px;
-    box-shadow:0 8px 24px rgba(62,44,28,.1);
-    position:relative;
-    z-index:2;
-  }
-  nav.toc h2{
-    font-family:'Amiri',serif;
-    color:var(--brown-dark);
-    font-size:1.3rem;
-    margin-bottom:14px;
-    border-bottom:2px solid var(--gold-light);
-    padding-bottom:8px;
-  }
-  nav.toc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
-  nav.toc a{
-    color:var(--green-dark);
-    text-decoration:none;
-    font-size:.95rem;
-    display:block;
-    padding:6px 10px;
-    border-radius:6px;
-    transition:.2s;
-  }
-  nav.toc a:hover{background:var(--cream-2);color:var(--brown-dark);}
+/* شريط علوي */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(20,28,56,.97);color:#fff}
+.topbar-in{max-width:1180px;margin:0 auto;padding:7px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tb-title{font-family:'Reem Kufi',sans-serif;font-size:15px;color:var(--star)}
+.tb-links{display:flex;gap:4px;flex-wrap:wrap}
+.tb-links a{color:#e6e9f5;text-decoration:none;font-size:12.5px;padding:3px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.tb-links a:hover{background:rgba(243,213,138,.18)}
+.progress{height:3px;background:var(--star);width:0}
 
-  main{max-width:900px;margin:0 auto;padding:0 20px 60px;}
+/* الغلاف */
+.cover{color:#fff;text-align:center;padding:52px 18px 42px;
+  background:
+   radial-gradient(1.5px 1.5px at 12% 22%,#fff 50%,transparent 51%),
+   radial-gradient(1px 1px at 28% 68%,#fff 50%,transparent 51%),
+   radial-gradient(1.5px 1.5px at 44% 14%,#f3d58a 50%,transparent 51%),
+   radial-gradient(1px 1px at 63% 40%,#fff 50%,transparent 51%),
+   radial-gradient(2px 2px at 78% 18%,#fff 50%,transparent 51%),
+   radial-gradient(1px 1px at 88% 62%,#f3d58a 50%,transparent 51%),
+   radial-gradient(1px 1px at 6% 80%,#fff 50%,transparent 51%),
+   radial-gradient(1.5px 1.5px at 52% 84%,#fff 50%,transparent 51%),
+   radial-gradient(1px 1px at 35% 38%,#fff 50%,transparent 51%),
+   radial-gradient(ellipse at 50% 120%,#3b4c8a 0%,transparent 60%),
+   linear-gradient(180deg,var(--night) 0%,var(--night2) 100%)}
+.kicker{font-family:'Reem Kufi',sans-serif;color:var(--star);font-size:15px}
+.series{font-size:13.5px;color:#c6cde6;margin-top:4px}
+.cover h1{font-family:'Amiri',serif;font-size:clamp(36px,6vw,44px);margin:12px 0 6px;line-height:1.35}
+.cover .sub{font-size:16px;color:#dfe4f4;max-width:640px;margin:0 auto;line-height:1.9}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto;color:var(--star);max-width:300px}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--star),transparent)}
 
-  section{
-    background:#fff;
-    border:1px solid var(--border);
-    border-radius:16px;
-    padding:30px 32px;
-    margin-bottom:28px;
-    box-shadow:0 4px 16px rgba(62,44,28,.06);
-  }
-  section h2{
-    font-family:'Amiri',serif;
-    color:var(--brown-dark);
-    font-size:1.6rem;
-    margin-bottom:18px;
-    display:flex;
-    align-items:center;
-    gap:10px;
-    border-bottom:3px solid var(--gold-light);
-    padding-bottom:12px;
-  }
-  section h3{
-    color:var(--green-dark);
-    font-size:1.2rem;
-    margin:20px 0 10px;
-  }
-  section p{margin-bottom:14px;color:var(--ink);}
+/* بطاقة المصدر + الفيديو */
+.srcbar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 6px;font-size:13.5px;color:var(--muted)}
+.srcbar span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+details.video{margin:14px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+details.video summary{cursor:pointer;font-weight:700;color:var(--c1);min-height:32px}
+.vid{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;margin-top:10px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
-  .definition-box{
-    background:var(--cream-2);
-    border-right:5px solid var(--gold);
-    border-radius:10px;
-    padding:16px 20px;
-    margin:16px 0;
-  }
-  .definition-box .label{font-weight:800;color:var(--brown-dark);display:block;margin-bottom:6px;}
+/* لوحة التوجيه */
+.orient{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+.orient .oq{font-family:'Amiri',serif;font-size:24px;color:var(--night);line-height:1.6}
+.orient .olab{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--night2);border-radius:999px;padding:1px 12px;margin-bottom:6px}
+.orient .oidea{margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--goldbg);border:1px solid var(--goldbd)}
+.orient .oidea small{display:block;font-size:12.5px;color:var(--muted)}
+.orient .orow{margin-top:10px;font-size:15.5px;color:var(--muted)}
 
-  .quote-block{
-    background:linear-gradient(135deg,#eef6f1,#f7f9f4);
-    border:1px solid #c9dfd2;
-    border-right:5px solid var(--green);
-    border-radius:10px;
-    padding:18px 22px;
-    margin:16px 0;
-    font-family:'Amiri',serif;
-    font-size:1.15rem;
-    color:var(--green-dark);
-  }
-  .quote-block .source{
-    display:block;
-    margin-top:10px;
-    font-family:'Cairo',sans-serif;
-    font-size:.85rem;
-    color:var(--brown);
-    font-weight:600;
-  }
+/* الخريطة الذهنية (MAP_DATA) */
+.mindmap{display:flex;align-items:stretch;gap:14px;margin-top:16px}
+.mm-center{flex:0 0 150px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:16px;background:var(--night);color:var(--star);font-family:'Reem Kufi',sans-serif;font-size:18px;padding:12px}
+.mm-branches{flex:1;display:flex;flex-direction:column;gap:8px}
+.mm-node{display:flex;flex-wrap:wrap;align-items:center;gap:6px;border-right:4px solid var(--c1);background:#fff;border-radius:10px;padding:7px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-left:1px solid var(--line)}
+.mm-node a{text-decoration:none;color:var(--ink)}
+.mm-main{font-weight:800}
+.mm-kid{font-size:14px;padding:2px 10px;border-radius:999px;background:var(--c1s)}
+.mm-n1{border-right-color:var(--c1)} .mm-n2{border-right-color:var(--c2)} .mm-n3{border-right-color:var(--c3)} .mm-n4{border-right-color:var(--c4)} .mm-n5{border-right-color:var(--c5)}
 
-  .evidence-block{
-    background:#fdf8ec;
-    border:1px dashed var(--gold);
-    border-radius:10px;
-    padding:16px 20px;
-    margin:16px 0;
-  }
-  .evidence-block .label{font-weight:800;color:var(--gold);display:block;margin-bottom:6px;}
+/* الفهرس */
+.toc{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 22px;margin:22px 0}
+.toc .ttl{font-family:'Reem Kufi',sans-serif;color:var(--night);font-size:18px;margin-bottom:4px}
+.toc a{display:block;text-decoration:none;color:var(--ink);line-height:2}
+.toc a.l{font-weight:800}
+.toc a.s{padding-right:26px;font-size:15px;color:var(--muted)}
+.toc b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font-size:12px;margin-left:6px}
 
-  .key-point{
-    background:#f4f9f6;
-    border-right:5px solid var(--green-dark);
-    border-radius:10px;
-    padding:14px 20px;
-    margin:12px 0;
-    display:flex;
-    gap:10px;
-    align-items:flex-start;
-  }
-  .key-point::before{content:"✺";color:var(--gold);font-size:1.2rem;}
+/* الأقسام */
+section.part{margin:48px 0 30px}
+.sec-head{display:flex;gap:14px;align-items:center;border-radius:16px;padding:14px 20px;color:#fff;margin-bottom:16px}
+.sec-head .num{font-family:'Reem Kufi',sans-serif;font-size:32px;line-height:1;color:var(--star)}
+.sec-head small{display:block;font-size:13px;opacity:.88}
+.sec-head h2{margin:0;font-family:'Amiri',serif;font-size:clamp(27px,4vw,32px);line-height:1.4;font-weight:700}
+.p0 .sec-head{background:linear-gradient(135deg,var(--night),var(--night2))}
+.p1 .sec-head{background:linear-gradient(135deg,var(--c1),#3f509c)}
+.p2 .sec-head{background:linear-gradient(135deg,var(--c2),#1b8597)}
+.p3 .sec-head{background:linear-gradient(135deg,var(--c3),#646a83)}
+.p4 .sec-head{background:linear-gradient(135deg,var(--c4),#8a684d)}
+.p5 .sec-head{background:linear-gradient(135deg,var(--c5),#33406c)}
+h3{font-family:'Amiri',serif;font-size:24px;margin:28px 0 8px;padding-right:12px;border-right:4px solid var(--line);line-height:1.5}
+.p0 h3{border-color:var(--night2);color:var(--night2)}
+.p1 h3{border-color:var(--c1);color:var(--c1)}
+.p2 h3{border-color:var(--c2);color:var(--c2)}
+.p3 h3{border-color:var(--c3);color:var(--c3)}
+.p4 h3{border-color:var(--c4);color:var(--c4)}
+.p5 h3{border-color:var(--c5);color:var(--c5)}
+h4{font-size:19px;margin:22px 0 4px;color:var(--ink)}
+p{margin:8px 0}
+ul.pl,ol.pl{margin:6px 0;padding-right:22px}
+ul.pl li,ol.pl li{margin:4px 0}
+.where,.next{font-size:15px;border-radius:10px;padding:7px 12px;margin:10px 0;background:var(--goldbg);border:1px dashed var(--goldbd)}
+.where b,.next b{color:var(--night2)}
 
-  .warning-box{
-    background:#fdf1ec;
-    border-right:5px solid #b5432b;
-    border-radius:10px;
-    padding:16px 20px;
-    margin:16px 0;
-  }
-  .warning-box .label{font-weight:800;color:#b5432b;display:block;margin-bottom:6px;}
+blockquote.q{font-family:'Amiri',serif;font-size:22px;line-height:2;background:var(--paper);border:1px solid var(--line);border-right:4px solid #4f8f68;border-radius:10px;margin:12px 0;padding:10px 18px}
+blockquote.q .ref{display:block;font-family:'Cairo',sans-serif;font-size:13.5px;color:var(--muted)}
+blockquote.poem{border-right-color:var(--c3)}
+.aya{font-family:'Amiri',serif;font-size:1.12em}
+main .sem-aya,main .sem-hadith{font-weight:400}
 
-  .example-box{
-    background:#eef4fb;
-    border-right:5px solid #4a72a8;
-    border-radius:10px;
-    padding:14px 20px;
-    margin:12px 0;
-  }
-  .example-box .label{font-weight:800;color:#4a72a8;display:block;margin-bottom:6px;}
+/* الصناديق */
+.box{border-radius:12px;padding:12px 16px;margin:16px 0;border:1px solid var(--line);background:var(--paper)}
+.box .tag{display:inline-block;font-size:12.5px;font-weight:800;padding:1px 10px;border-radius:999px;margin-bottom:4px;color:#fff}
+.box.key{background:var(--goldbg);border-color:var(--goldbd)} .box.key .tag{background:#7a6324}
+.box.def{background:var(--c1s);border-color:#c5cde9} .box.def .tag{background:var(--c1)}
+.box.fixb{background:var(--fixs);border-color:#efc79f} .box.fixb .tag{background:var(--fix)}
+.box.addb{background:var(--adds);border-color:#c3d0e2} .box.addb .tag{background:var(--add)}
+.box.story{background:#f6f4f9;border-color:#ddd8e6} .box.story .tag{background:var(--c3)}
 
-  .rules-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:16px;
-    margin:18px 0;
-  }
-  .rule-card{
-    background:var(--cream);
-    border:1px solid var(--border);
-    border-radius:12px;
-    padding:16px;
-  }
-  .rule-card .num{
-    display:inline-block;
-    background:var(--brown-dark);
-    color:var(--gold-light);
-    width:30px;height:30px;
-    border-radius:50%;
-    text-align:center;
-    line-height:30px;
-    font-weight:800;
-    margin-bottom:8px;
-  }
-  .rule-card h4{color:var(--brown-dark);margin-bottom:6px;}
+/* الهياكل (div فقط — لا تدخل في فهرسة الهايلايت) */
+.struct-cap{font-size:13px;font-weight:800;color:var(--muted);margin:16px 0 6px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:12px 0}
+.chain span{padding:6px 16px;border-radius:999px;background:var(--c2s);color:var(--c2);font-weight:800;border:1px solid #bcdde2}
+.chain i{font-style:normal;color:var(--muted)}
+.cmp{display:grid;gap:8px;margin:12px 0}
+.cmp-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cmp-h{font-size:13px;font-weight:800;color:#fff;background:var(--night2);border-radius:8px;padding:4px 10px}
+.cmp-c{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.cmp-c.aya{font-family:'Amiri',serif;font-size:19px}
+.tree{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;margin:16px 0}
+.tree .root{display:block;width:max-content;max-width:100%;margin:0 auto 12px;padding:7px 22px;border-radius:12px;background:var(--c1);color:#fff;font-weight:800;text-align:center}
+.tree .branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+.tree .br{border:1px solid var(--line);border-top:4px solid var(--c3);border-radius:10px;padding:10px;text-align:center;background:#fff}
+.tree .br .bt{display:block;color:var(--c3);font-weight:800;font-size:16.5px}
+.tree .br .arr{color:var(--muted);font-size:13px;margin:2px 0}
+.tree .br .res{display:inline-block;margin:2px;padding:2px 10px;border-radius:999px;background:var(--c3s);font-size:14px}
+.tree .foot{text-align:center;color:var(--muted);font-size:14px;margin-top:10px}
+.argument{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:14px 0;background:#fff}
+.argument .ar{display:flex;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.argument .ar:last-child{border-bottom:0}
+.argument .al{flex:0 0 92px;font-size:13px;font-weight:800;color:var(--c3)}
+.argument .av{flex:1}
 
-  .refs-list{columns:2;column-gap:24px;margin-top:10px;}
-  .refs-list li{margin-bottom:8px;break-inside:avoid;font-size:.95rem;}
+/* الخلاصة */
+.sum{border-radius:14px;padding:14px 18px;margin:20px 0;background:var(--night);color:#eef1fa}
+.sum .st{font-family:'Reem Kufi',sans-serif;color:var(--star);font-size:16px;margin-bottom:4px}
+.sum ul{margin:0;padding-right:22px}
+.sum li{margin:3px 0}
 
-  .anki-btn-wrap{
-    text-align:center;
-    margin:36px 0 10px;
-  }
+/* أسئلة تثبيت الفهم (div/button فقط) */
+.qz{background:#f2f3f8;border:1px solid #dadded;border-radius:16px;padding:16px 18px;margin:24px 0}
+.qz-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.qz-title{font-family:'Reem Kufi',sans-serif;color:var(--night2);font-size:17px}
+.qz-score{font-size:13.5px;font-weight:800;color:var(--night2);background:#fff;border:1px solid #dadded;border-radius:999px;padding:2px 12px}
+.qz-item{background:#fff;border:1px solid #e3e5ef;border-radius:12px;padding:12px 14px;margin:10px 0}
+.qz-q{font-weight:800;margin-bottom:8px}
+.qz-opt{display:block;width:100%;min-height:44px;text-align:right;font-family:'Cairo',sans-serif;font-size:15.5px;line-height:1.7;padding:8px 14px;margin:6px 0;border-radius:10px;border:1px solid #cfd3e3;background:#fafbfe;color:var(--ink);cursor:pointer;white-space:normal}
+.qz-opt:hover{border-color:var(--night2)}
+.qz-opt.ok{background:#e4f1e7;border-color:#7fb38f}
+.qz-opt.no{background:#f8e7e4;border-color:#d79b90}
+.qz-exp{display:none;margin-top:6px;padding:8px 12px;border-radius:10px;background:var(--goldbg);font-size:15px}
+.qz-item.done .qz-exp{display:block}
+.qz-item.done .qz-opt{pointer-events:none}
+.qz-retry{display:none;font-family:'Cairo',sans-serif;font-size:13px;margin-top:6px;padding:4px 14px;min-height:34px;border-radius:999px;border:1px solid var(--night2);background:transparent;color:var(--night2);cursor:pointer}
+.qz-item.done .qz-retry{display:inline-block}
 
-  footer{
-    background:linear-gradient(135deg,var(--green-dark),var(--brown-dark));
-    color:#f2e6c8;
-    text-align:center;
-    padding:44px 20px;
-    margin-top:20px;
-  }
-  footer p{font-family:'Amiri',serif;font-size:1.3rem;margin-bottom:10px;}
-  footer .small{font-size:.85rem;color:#d8c9a0;}
+/* البطاقات */
+#anki{background:linear-gradient(180deg,var(--night),var(--night2));color:#fff;padding:42px 0 50px;margin-top:40px}
+#anki .ah{font-family:'Amiri',serif;font-size:30px;text-align:center;margin:0}
+#anki .asub{text-align:center;color:#c6cde6;font-size:14px;margin:4px 0 14px}
+.filters{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:16px}
+.filters button{font-family:'Cairo',sans-serif;font-size:13px;min-height:34px;padding:4px 12px;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer}
+.filters button.on{background:var(--star);color:var(--night);border-color:var(--star);font-weight:800}
+.ak{max-width:720px;margin:0 auto;overflow-wrap:break-word;background:#fff;border-radius:18px;padding:22px 24px;color:#26352e;box-shadow:0 10px 30px rgba(0,0,0,.3);cursor:pointer}
+.ak .deckcap{font-size:12px;color:#66766f;margin-bottom:10px;border-bottom:1px dashed #e1e0d8;padding-bottom:6px;overflow-wrap:anywhere;word-break:break-word}
+.ak .ak-back{display:none;margin-top:16px;padding-top:16px;border-top:1px solid #e1e0d8}
+.ak.on .ak-back{display:block}
+.ak .hint{margin-top:10px;font-size:12.5px;color:#66766f;text-align:center}
+.ak.on .hint{display:none}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:16px}
+.ctrl button{font-size:20px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer}
+.counter{font-family:'Reem Kufi',sans-serif;color:var(--star)}
+.dl{display:block;margin:18px auto 0;font-family:'Cairo',sans-serif;font-weight:800;min-height:44px;padding:10px 24px;border-radius:999px;border:0;background:var(--star);color:var(--night);cursor:pointer}
+.dl-note{text-align:center;font-size:12.5px;color:#aab3d4;margin-top:8px}
 
-  @media(max-width:640px){
-    nav.toc ul{grid-template-columns:1fr;}
-    .rules-grid{grid-template-columns:1fr;}
-    .refs-list{columns:1;}
-    header h1{font-size:1.8rem;}
-    section{padding:22px 18px;}
-  }
+footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 16px 80px;line-height:1.9}
+
+@media (max-width:640px){
+  body{font-size:17px}
+  .mindmap{flex-direction:column}
+  .mm-center{flex-basis:auto}
+  .cmp-row{grid-template-columns:1fr}
+  .argument .ar{flex-direction:column;gap:2px}
+  .argument .al{flex-basis:auto}
+  blockquote.q{font-size:20px}
+  .ak{padding:16px 14px}
+}
+
+/* ===== شريط التنقل (ilm-nav.js) — فاتح وهادئ بهوية المحاضرة ===== */
+body .ilm-nav-bar{max-width:800px;margin:18px auto;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:none;font-family:'Cairo',sans-serif;color:var(--ink)}
+body .ilm-nav-bar:before{color:var(--muted);font-size:12.5px;font-weight:700;margin-bottom:10px}
+body .ilm-nav-bar .inv-row{gap:8px}
+body .ilm-nav-bar .inv-link{background:#fff;border:1px solid var(--line);border-right:4px solid var(--c1);border-radius:12px;color:var(--ink);padding:10px 14px;min-height:44px;box-shadow:none}
+body .ilm-nav-bar .inv-link:hover{background:var(--c1s);border-color:var(--c1);transform:none}
+body .ilm-nav-bar .inv-day{color:var(--c1);font-size:12px;font-weight:800}
+body .ilm-nav-bar .inv-ttl{color:var(--ink);font-family:'Amiri',serif;font-size:18px;line-height:1.5}
+body .ilm-nav-bar .inv-subj{color:var(--muted)}
+body .ilm-nav-bar .inv-subj-other{color:#7a6324}
+body .ilm-nav-bar .inv-disabled{background:transparent;border:1px dashed var(--line);color:#a3a7b3;border-radius:12px;min-height:44px;opacity:1}
+body .ilm-nav-bar .inv-jump{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+body .ilm-nav-bar .inv-jump label{color:var(--muted)}
+body .ilm-nav-bar select{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:10px;min-height:44px;font-family:'Cairo',sans-serif}
+body .ilm-nav-bar select:focus{border-color:var(--c1);box-shadow:0 0 0 3px var(--c1s)}
+@media(max-width:620px){body .ilm-nav-bar{margin:14px 12px}body .ilm-nav-bar .inv-link{text-align:right}}
+/* تنبيه الذكاء الاصطناعي: شريط رفيع بهوية الصفحة */
+.ai-note{background:var(--night);color:#e9dcb3;font-size:12.5px;line-height:1.7;text-align:center;padding:6px 14px;border-bottom:1px solid rgba(243,213,138,.25)}
+/* صندوق الإتمام: مدمج في المتن تحت الغلاف */
+#ilm-completion-box{display:flex;align-items:center;gap:10px;margin:18px 0 0;padding:10px 16px;background:var(--paper);border:1px solid var(--line);border-right:4px solid var(--c1);border-radius:12px;cursor:pointer;user-select:none;font-weight:700}
+#ilm-completion-box input{width:18px;height:18px;accent-color:var(--c1);cursor:pointer;flex-shrink:0}
+#ilm-completion-box span{font-size:14.5px;color:var(--ink)}
+#ilm-completion-box.done{background:var(--c1s);border-color:var(--c1)}
+#ilm-completion-box.done span:after{content:" ✓";color:var(--c1)}
+/* السابق/التالي داخل الفهرس المثبت */
+#nav-top-slot{flex:0 0 auto;display:inline-flex;margin-inline-start:6px}
+body .ilm-nav-top{max-width:none;margin:0;padding:0;background:none;border:0;border-radius:0;box-shadow:none;color:#fff}
+body .ilm-nav-top:before,body .ilm-nav-top .inv-jump,body .ilm-nav-top .inv-subj,body .ilm-nav-top .inv-disabled{display:none}
+body .ilm-nav-top .inv-row{display:flex;gap:6px}
+body .ilm-nav-top .inv-link{flex-direction:row;align-items:center;gap:6px;min-height:30px;padding:2px 12px;border:1px solid var(--star);border-radius:999px;background:rgba(243,213,138,.1);color:var(--star);text-align:center}
+body .ilm-nav-top .inv-link:hover{background:rgba(243,213,138,.22);transform:none}
+body .ilm-nav-top .inv-day{color:var(--star);font-size:12px}
+body .ilm-nav-top .inv-ttl{color:#fff;font-family:'Cairo',sans-serif;font-size:12.5px;font-weight:700}
+@media(max-width:620px){body .ilm-nav-top .inv-ttl{display:none}body .ilm-nav-top .inv-row{display:flex}}
+@media print{.topbar,#anki,.qz,details.video,.dl{display:none}}
+/* ===== الطبقة الدلالية للألوان — آلية العمل 5.11 / بند 5-ب =====
+   أخضر = آية | أحمر = عَلَم (عريض للعلماء) | كهرماني عريض = نبي أو صحابي
+   الأحاديث معطّلة في المحاضرات (data-hadith="off"). */
+.sem-aya{color:var(--sem-aya)}
+.sem-name{color:var(--sem-name)}
+.sem-scholar{font-weight:700}
+.sem-sahabi{color:var(--sem-sahabi);font-weight:700}
+.quran,.aya,.ayah,.ayat,.quran *{color:var(--sem-aya)}
+@media print{.sem-aya,.sem-name,.sem-sahabi{color:#000}}
+/* ===== إضافات 5.12: رابط الخريطة الختامية + قسمها (خارج منطقة الهايلايت) ===== */
+.mm-more{margin-top:12px;font-size:14.5px}
+.mm-more a{text-decoration:none;font-weight:800;color:var(--night2)}
+.cmap{max-width:1100px;margin:46px auto 0;padding:20px 18px 22px;background:var(--paper);border:1px solid var(--line);border-radius:20px}
+.cmap .cm-h{font-family:'Amiri',serif;font-size:30px;color:var(--night);margin:0 0 4px}
+.cmap .cm-sub{font-size:15px;color:var(--muted);margin:0 0 12px;line-height:1.8}
+.cm-frame{position:relative;height:min(76vh,760px);min-height:420px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f4f0e4}
+.cm-frame iframe{display:block;width:100%;height:100%;border:0}
+.cm-touch{display:none;z-index:2;position:absolute;inset:auto 0 0 0;margin:0 auto 14px;width:max-content;align-items:center;gap:6px;font-family:'Cairo',sans-serif;font-size:15px;font-weight:800;color:#fff;background:rgba(20,28,56,.88);border:0;border-radius:12px;padding:8px 16px;cursor:pointer}
+.cm-frame:not(.live)::after{content:"";position:absolute;inset:46px 0 0 0;display:none}
+.cm-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.cm-full{font-size:14px;font-weight:800;text-decoration:none;background:var(--night);color:#fff;border-radius:10px;padding:4px 14px}
+@media (pointer:coarse){.cm-frame:not(.live) .cm-touch{display:flex}.cm-frame:not(.live)::after{display:block}}
+.cm-frame.live{outline:3px solid var(--star);outline-offset:-3px}
+@media (max-width:580px){.cmap{margin:36px 8px 0;padding:16px 10px 18px}.cm-frame{height:72vh}}
+@media print{.cmap{display:none}}
+/* ===== شريط علوي مضغوط: سطر واحد، والروابط تتحرك أفقيًا ===== */
+.topbar-in{flex-wrap:nowrap;padding:4px 12px;gap:10px}
+.tb-title{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;min-width:0;max-width:32%}
+.tb-links{flex-wrap:nowrap;overflow-x:auto;flex:1 1 auto;min-width:0;justify-content:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tb-links::-webkit-scrollbar{display:none}
+.tb-links a{flex:0 0 auto;white-space:nowrap;font-size:12px;padding:2px 9px}
+#nav-top-slot{display:flex;flex:0 0 auto}
+body .ilm-nav-top .inv-row{flex-wrap:nowrap;gap:4px}
+body .ilm-nav-top .inv-link{min-height:24px;padding:1px 9px;font-size:12px;white-space:nowrap}
+body .ilm-nav-top .inv-ttl{font-family:'Cairo',sans-serif;font-size:12px;line-height:1.4}
+body .ilm-nav-top .inv-day{font-size:11px}
+@media (max-width:620px){.tb-title{display:none}.topbar-in{padding:4px 8px}}
+/* أزرار «📝 اختبار» و«🧠 خريطة» (ilm-study.js) داخل الشريط العلوي: في نفس السطر، بشكل الحبوب الصغيرة */
+body .ilm-nav-top{display:flex;align-items:center;gap:4px;flex-wrap:nowrap}
+body .ilm-nav-top .ist-row{order:2;margin:0;gap:4px;flex-wrap:nowrap}
+body .ilm-nav-top .ist-btn,body .ilm-nav-top .ist-btn:hover{flex:0 0 auto;flex-direction:row;min-width:0;padding:1px 9px;min-height:24px;line-height:1.4;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.28)!important;border-radius:999px!important}
+body .ilm-nav-top .ist-btn b{font-size:12px;font-weight:700;color:#e6e9f5!important}
+body .ilm-nav-top .ist-btn small{display:none}
+body .ilm-nav-top .ist-test.tried{border-color:var(--star)!important}
+body .ilm-nav-top .ist-test.full{border-color:#9fd3b4!important}
+/* زرار الاختبار والخريطة مثبتين في طرف الشريط العلوي خارج منطقة السحب */
+#tb-study{flex:0 0 auto;display:flex}
+#tb-study:empty{display:none}
+#tb-study .ist-row{display:flex!important;margin:0;gap:4px;flex-wrap:nowrap}
+#tb-study .ist-btn,#tb-study .ist-btn:hover{flex:0 0 auto;flex-direction:row;min-width:0;padding:1px 10px;min-height:26px;line-height:1.4;background:var(--star)!important;border:1px solid var(--star)!important;border-radius:999px!important}
+#tb-study .ist-btn b{font-size:12px;font-weight:800;color:var(--night)!important}
+#tb-study .ist-btn small{display:none}
+#tb-study .ist-map,#tb-study .ist-map:hover{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.35)!important}
+#tb-study .ist-map b{color:#fff!important}
+/* جدول بثلاثة أعمدة عند الحاجة */
+.cmp-row.c3{grid-template-columns:1fr 1.4fr 1.4fr}
+@media (max-width:640px){.cmp-row.c3{grid-template-columns:1fr}}
+.num-steps{display:grid;gap:8px;margin:12px 0}
+.num-steps .ns{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.num-steps .ns b{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--night2);color:#fff;font-size:13px}
+
+.p1 .sec-head{background:linear-gradient(135deg,var(--c1),var(--c1b,var(--c1)))}
+.p1 h3{border-color:var(--c1);color:var(--c1)}
+.p2 .sec-head{background:linear-gradient(135deg,var(--c2),var(--c2b,var(--c2)))}
+.p2 h3{border-color:var(--c2);color:var(--c2)}
+.p3 .sec-head{background:linear-gradient(135deg,var(--c3),var(--c3b,var(--c3)))}
+.p3 h3{border-color:var(--c3);color:var(--c3)}
+.p4 .sec-head{background:linear-gradient(135deg,var(--c4),var(--c4b,var(--c4)))}
+.p4 h3{border-color:var(--c4);color:var(--c4)}
+.p5 .sec-head{background:linear-gradient(135deg,var(--c5),var(--c5b,var(--c5)))}
+.p5 h3{border-color:var(--c5);color:var(--c5)}
+.p6 .sec-head{background:linear-gradient(135deg,var(--c6),var(--c6b,var(--c6)))}
+.p6 h3{border-color:var(--c6);color:var(--c6)}
+.p7 .sec-head{background:linear-gradient(135deg,var(--c7),var(--c7b,var(--c7)))}
+.p7 h3{border-color:var(--c7);color:var(--c7)}
+.p8 .sec-head{background:linear-gradient(135deg,var(--c8),var(--c8b,var(--c8)))}
+.p8 h3{border-color:var(--c8);color:var(--c8)}
+/* ===== إضافات سِفر السيرة ===== */
+.cover .kicker a{color:inherit;text-decoration:none}
+.box.story{background:#f6f4f9;border-color:#ddd8e6}
+.box .tag{background:var(--night2)}
+.box.fixb .tag{background:var(--fix)}
+.box.addb .tag{background:var(--add)}
+.num-steps{display:grid;gap:8px;margin:12px 0}
+.num-steps .ns{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.num-steps .ns>b{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--night2);color:#fff;font-size:13px}
+.cmp-row.c3{grid-template-columns:1fr 1.4fr 1.4fr}
+@media (max-width:640px){.cmp-row.c3{grid-template-columns:1fr}}
+.refs-list{columns:2 260px;column-gap:24px;margin:8px 0}
+.refs-list .rg{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 10px}
+.refs-list .rg b{display:block;color:var(--night2);font-size:14.5px;margin-bottom:2px}
+.refs-list .rg div{font-size:15px;line-height:1.9}
+figure.mapfig{margin:16px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px}
+figure.mapfig img{display:block;width:100%;height:auto;border-radius:10px}
+.figcap{font-size:14px;color:var(--muted);text-align:center;margin-top:6px}
+/* صندوق «ما أضافته المحاضرة» */
+.contrib{margin:30px 0 0;background:var(--paper);border:1px solid var(--line);border-right:4px solid var(--night2);border-radius:16px;padding:16px 18px}
+.contrib .ct-h{font-family:'Amiri',serif;font-size:24px;color:var(--night);margin-bottom:6px}
+.contrib .ct-g{margin:8px 0}
+.contrib .ct-g b{display:inline-block;font-size:13px;color:#fff;background:var(--night2);border-radius:999px;padding:1px 12px;margin-bottom:4px}
+.contrib a{display:inline-block;margin:3px 0 3px 6px;padding:2px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-size:14.5px}
+.contrib a:hover{border-color:var(--night2)}
+.contrib .ct-n{font-size:13.5px;color:var(--muted);margin-top:8px}
+/* شريط التنقل السفلي */
+body .ilm-nav-bottom{margin:24px auto}
+body .ilm-nav-bar .inv-row{display:flex;gap:8px;flex-wrap:wrap}
+body .ilm-nav-bar .inv-link{flex:1 1 180px;display:flex;flex-direction:column;text-decoration:none}
+body .ilm-nav-bar .inv-disabled{flex:1 1 180px;display:flex;align-items:center;justify-content:center;padding:10px}
+body .ilm-nav-top .inv-link{flex:0 0 auto}
+/* زر «علّم الدرس كمقروء» لا يغطي البطاقات على الهاتف */
+@media (max-width:620px){#serraDone{bottom:10px;left:10px;font-size:13px;padding:8px 12px}}
+.tb-links a.tb-pn{border-color:var(--star);color:var(--star)}
+.topbar .ilm-nav-top[hidden]{display:none!important}
+
+</style>
+<style id="identity">
+/* هوية «فجر المخطوطة»: غلاف أزرق فجري بخطوط مخطوطة رملية — ألوان الأقسام بعيدة عن الألوان الدلالية (5-ب) */
+:root{
+  --bg:#f8f7f2; --paper:#fffffb; --ink:#1d2733; --muted:#56606c; --line:#e0e0d6;
+  --night:#1f2a3a; --night2:#34506a; --star:#e6c891; --goldbg:#f6efdc; --goldbd:#e0cfa3;
+  --c1:#2f5d8a; --c1b:#4577ab; --c1s:#e8eef6;
+  --c2:#6b4f3a; --c2b:#8a684d; --c2s:#f3ece6;
+  --c3:#4b4f63; --c3b:#646a83; --c3s:#ecedf2;
+  --c4:#0f6b6b; --c4b:#178585; --c4s:#e2f1f0;
+  --c5:#1e3a5f; --c5b:#2f5683; --c5s:#e6ebf3;
+  --c6:#4a6670; --c6b:#5f818c; --c6s:#e8eff1;
+  --c7:#2f4858; --c7b:#44657a; --c7s:#e7edf1;
+  --fix:#b45309; --fixs:#fdf0e4; --add:#3d5a80; --adds:#eaf0f7;
+  --sem-aya:#23733f; --sem-name:#8f1d21; --sem-sahabi:#8a5a00;
+}
+.cover{background:
+  repeating-linear-gradient(0deg,rgba(230,200,145,.06) 0 1px,transparent 1px 26px),
+  radial-gradient(ellipse at 50% 115%,rgba(230,200,145,.28) 0%,transparent 55%),
+  linear-gradient(180deg,var(--night) 0%,var(--night2) 100%)}
+.topbar{background:rgba(31,42,58,.97)}
+.qz{background:#f0f3f6;border-color:#d6dee6}
+.cm-touch{background:rgba(31,42,58,.9)}
 </style>
 </head>
-<body>
-<div style="background:#FFF3CD;border-bottom:2px solid #E0A800;color:#664D03;padding:10px 16px;font-family:'IBM Plex Sans Arabic','Tahoma',sans-serif;font-size:13.5px;line-height:1.7;text-align:center;direction:rtl" role="note">
-⚠️ <strong>تنبيه:</strong> هذا المحتوى تم إعداده بمساعدة الذكاء الاصطناعي وقد يحتوي على أخطاء في الشرح والتحليل، يُرجى المراجعة والتحقق خاصة في المسائل الشرعية.
+<body data-lecture-id="seerah_01">
+<div class="ai-note" role="note">⚠️ أُعدّ هذا المحتوى بمساعدة الذكاء الاصطناعي، وقد يحتوي أخطاء، ويُرجى مراجعته.</div>
+<div class="topbar"><div class="topbar-in"><div class="tb-title">السيرة النبوية — المحاضرة 01</div><div class="tb-links"><a href="../index.html#lessons">⌂ الدروس</a><a href="#orient">التوجيه</a><a href="#s1">صاحب السيرة</a><a href="#s2">حال الأمة</a><a href="#s3">اليقين ودورك</a><a href="#s4">بناء الأمة</a><a href="#s5">نطاق المجموعة</a><a href="#s6">القواعد الأربع</a><a href="#s7">المراجع والسياسة</a><a href="#cmap">الخريطة</a><a href="#anki">البطاقات</a><a class="tb-pn" href="02-مقدمة-ج2-من-الظلمات-إلى-النور.html" title="مقدمة ج2: من الظلمات إلى النور">التالي ←</a></div><div id="tb-study"></div></div><div class="progress" id="prog"></div><div class="ilm-nav-bar ilm-nav-top" hidden></div></div>
+<header class="cover"><div class="kicker">سِفر السيرة · سلسلة السيرة النبوية — د. راغب السرجاني</div><div class="series">المرحلة المكية — المحاضرة 01: مقدمة (1) · السيرة وبناء الأمة</div><h1>لماذا ندرس السيرة؟ وكيف ندرسها؟</h1><div class="sub">سيرة أعظم رجل خلقه الله، وحال أمة تحتاج إلى إعادة البناء، وأربع قواعد نقرأ بها كل حدث من أحداث السيرة</div><div class="orn"><i></i><b>✦</b><i></i></div></header>
+<div class="wrap">
+<div class="srcbar"><span>نوع المادة: تفريغ محاضرة</span><span>المسار: محاضرات (إعادة تنظيم بلا حذف)</span><span id="cards-count">بطاقات المراجعة</span><span>استمع للمحاضرة أولًا، ثم اقرأ الملف</span></div>
+<div class="orient" id="orient">
+  <div class="olab">السؤال المركزي</div>
+  <div class="oq">«لماذا ندرس السيرة، وكيف ندرسها حتى نبني بها الأمة من جديد؟»</div>
+  <div class="oidea"><small>الفكرة المحورية — صياغة تحريرية</small>صاحب السيرة ﷺ أعظم الخلق، والأمة اليوم في أزمة لا يخرجها منها إلا منهجه؛ فدراسة سيرته دين وبناء، تُقرأ أحداثها بأربع قواعد: التشريع، والرسالة، والمحبة، والحكمة.</div>
+  <div class="orow"><b>ترتيب السير:</b> بترتيب الشيخ: عظمة صاحب السيرة (لماذا الاهتمام)، ثم حال الأمة (لماذا الآن)، ثم اليقين والدور، ثم علاقة بناء الأمة بالسيرة، ثم نطاق المجموعة، ثم قواعد الدراسة الأربع، ثم المراجع والسياسة.</div>
+  <div class="mindmap" id="mindmap"></div>
+  <div class="mm-more"><a href="#cmap">🧠 الخريطة الذهنية التفصيلية لمحتوى المحاضرة (للمراجعة) ↓</a></div>
 </div>
+<div class="toc"><div class="ttl">محتويات الملف</div><a class="l" href="#s1"><b style="background:var(--c1)">١</b>أعظم رجل خلقه الله</a><a class="s" href="#t-maqam">مقامه عند ربه</a><a class="s" href="#t-miraj">فُتحت له السماء</a><a class="s" href="#t-muqarana">بمن نقارنه؟</a><a class="l" href="#s2"><b style="background:var(--c2)">٢</b>لماذا السيرة في زماننا أهم؟</a><a class="s" href="#t-taakhur">صور التأخر</a><a class="s" href="#t-ayb">العيب فينا</a><a class="s" href="#t-amal">البناء واليقين</a><a class="l" href="#s3"><b style="background:var(--c3)">٣</b>يقين الصحابة… وأين دورك؟</a><a class="s" href="#t-ahzab">يقين الأحزاب</a><a class="s" href="#t-dawr">أين دورك؟</a><a class="l" href="#s4"><b style="background:var(--c4)">٤</b>بناء الأمة على منهج السيرة</a><a class="s" href="#t-manahij">المناهج المستوردة</a><a class="s" href="#t-irbad">حديث العرباض</a><a class="l" href="#s5"><b style="background:var(--c5)">٥</b>نطاق المجموعة: العهد المكي</a><a class="s" href="#t-tasjil">دقة التسجيل</a><a class="s" href="#t-tanawwu">التنوع العجيب</a><a class="s" href="#t-jil">جيل الصحابة</a><a class="s" href="#t-ahdath">الأحداث العظيمة</a><a class="l" href="#s6"><b style="background:var(--c6)">٦</b>القواعد الأربع لدراسة السيرة</a><a class="s" href="#t-q1">المصدر الثاني للتشريع</a><a class="s" href="#t-q2">إنه رسول</a><a class="s" href="#t-q3">كيف نحبه</a><a class="s" href="#t-q4">الحكمة</a><a class="s" href="#t-marhaliyya">المرحلية</a><a class="s" href="#t-tadarruj">التدرج</a><a class="s" href="#t-wasatiyya">الوسطية</a><a class="l" href="#s7"><b style="background:var(--c7)">٧</b>المراجع وسياسة المجموعة</a><a class="s" href="#t-maraji">المراجع</a><a class="s" href="#t-siyasa">سياسة المجموعة</a><a class="s" href="#t-qadim">الخيط التالي</a><a class="l" href="#cmap"><b style="background:var(--night2)">🧠</b>الخريطة الذهنية للمحاضرة</a><a class="l" href="#serra-contrib"><b style="background:var(--night2)">⊕</b>ما أضافته المحاضرة إلى التطبيق</a><a class="l" href="#anki"><b style="background:var(--night2)">❈</b>بطاقات المراجعة</a></div>
+</div>
+<main class="wrap" data-ilm-highlight-zone>
+<!-- ==================== 1. عظمة صاحب السيرة ==================== -->
+<section class="part p1" id="s1">
+  <div class="sec-head"><div class="num">١</div><div><small>القسم الأول — تأسيس: لماذا هذا الاهتمام؟</small><h2>نحن ندرس سيرة أعظم رجل خلقه الله</h2></div></div>
 
+  <p>افتتح الشيخ بأنه يدرس موضوعًا يعدّه <strong>من أهم الموضوعات في حياة المسلمين، بل في حياة الأرض بكاملها</strong>: سيرة رجل هو <strong>أعظم رجل خلقه الله عز وجل منذ خلق <span class="sem-name sem-sahabi">آدم</span> وإلى يوم القيامة</strong>، أعظم رجل مطلقًا.</p>
 
-<header>
-  <div class="series-badge">سلسلة السيرة النبوية — المحاضرة الأولى</div>
-  <h1>مقدمة في دراسة السيرة النبوية</h1>
-  <p class="subtitle">لماذا ندرس السيرة؟ وما القواعد الأربع التي يجب أن نستحضرها مع كل حدث من أحداثها؟</p>
-  <div class="lecturer">الشيخ راغب السرجاني</div>
-  <div class="top-banner-btn">
-    <button class="btn-anki" onclick="downloadAnkiDeck()">🗂️ حمّل بطاقات أنكي</button>
+  <h3 id="t-tafawwuq">تفوّق في كل المجالات</h3>
+  <p>الناس في العادة قد يتفوق أحدهم في مجال ويتأخر في مجال آخر. أما هذا الرجل ﷺ فقد <strong>تفوّق في كل المجالات مطلقًا</strong>: في عبادته، وفي معاملاته، وفي شجاعته، وفي كرمه، وفي حلمه، وفي زهده، وفي حكمته، وفي ذكائه، وفي تواضعه؛ في كل شيء سبق غيره.</p>
+
+  <h3 id="t-maqam">مقامه عند ربه</h3>
+  <div class="struct-cap">شواهد هذا المقام كما عدّدها الشيخ</div>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div>خاطبه الله عز وجل فقال: <span class="sem-aya">﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾</span> [القلم: 4]. فتخيّل خُلُقًا يصفه الله العظيم الكريم الكبير المتعال بأنه <strong>عظيم</strong>.</div></div>
+    <div class="ns"><b>٢</b><div>أقسم الله عز وجل بحياته فقال: <span class="sem-aya">﴿لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ﴾</span> [الحجر: 72].</div></div>
+    <div class="ns"><b>٣</b><div>لن يحاسب الله الخلائق يوم القيامة إلا بعد أن يشفع لهم هذا الرجل للحساب؛ حتى كل نبي لن يشفع لأتباعه المؤمنين به للحساب حتى يشفع لهم <span class="sem-name sem-sahabi">رسول الله ﷺ</span>.</div></div>
+    <div class="ns"><b>٤</b><div>لن ندخل الجنة إلا خلفه، ولن نُروى يوم القيامة إلا من يده ومن حوضه ونهره.</div></div>
+    <div class="ns"><b>٥</b><div>الماحي الذي يُمحى به الكفر، وأول من يُبعث من الخلائق يوم القيامة، وحامل لواء الحمد، وصاحب المقام المحمود والحوض المورود.</div></div>
   </div>
-</header>
+  <p>فإن عرفنا سيرته ونهجه وتبعناه فيهما كانت <strong>النجاة في الدنيا والآخرة</strong>، وإن جهلنا طريقته أو خالفناها قيل لنا: <strong>«سحقًا سحقًا»</strong>.</p>
 
-<nav class="toc">
-  <h2>محتويات المحاضرة</h2>
-  <ul>
-    <li><a href="#s1">١. لماذا هذا الرجل بالذات؟</a></li>
-    <li><a href="#s2">٢. أهمية الزمن: أزمة الأمة اليوم</a></li>
-    <li><a href="#s3">٣. اليقين ودرس غزوة الأحزاب</a></li>
-    <li><a href="#s4">٤. من يبني الأمة من جديد؟</a></li>
-    <li><a href="#s5">٥. لماذا هذه المجموعة بالذات؟</a></li>
-    <li><a href="#s6">٦. القواعد الأربع لدراسة السيرة</a></li>
-    <li><a href="#s7">٧. أهم المراجع المعتمدة</a></li>
-    <li><a href="#s8">٨. منهج المحاضِر في العرض</a></li>
-  </ul>
-</nav>
+  <h3 id="t-miraj">رجل فُتحت له أبواب السماء</h3>
+  <p>ندرس سيرة الرجل الذي <strong>فُتحت له أبواب السماء ليخترقها بجسده</strong> إلى ما بعدها: لما صعد <span class="sem-name sem-sahabi">رسول الله ﷺ</span> مع <strong>جبريل</strong> عليه السلام في رحلة المعراج وطرق الباب، قال الملك: من؟ قال: جبريل. قال: ومن معك؟ قال: محمد. قال: أوقد أُذن له؟ قال: نعم. ففُتح باب السماء، ودخل <span class="sem-name sem-sahabi">رسول الله ﷺ</span> إلى مكان <strong>لم يدخله بشر قبله وهو حيّ</strong>.</p>
+  <p>ووصل إلى مكان <strong>لم يصل إليه بشر ولا ملك</strong>؛ حتى الملائكة لم تصل إلى المكان الذي وصل إليه. وذكر الشيخ أن جبريل لما وصل إلى سدرة المنتهى لم يستطع أن يتقدّم، وقال ل<span class="sem-name sem-sahabi">رسول الله ﷺ</span>: «لو تقدّمتُ خطوة لاحترقت»، ولكن الله عز وجل مكّن نبيّه ﷺ من أن يتقدّم فتقدّم إلى لقاء الله عز وجل. وهو الرجل الذي <strong>شاهد الجنة والنار بعينه لا بعقله فقط</strong>.</p>
+  <div class="box addb"><span class="tag">إضافة تحريرية</span><div>عبارة «لو تقدّمتُ خطوة لاحترقت» لا تُعرف بهذا اللفظ في روايات المعراج الصحيحة في <span class="sem-name sem-scholar">البخاري</span> ومسلم، وإنما هي مشهورة على الألسنة وفي بعض كتب القصص. أمّا أصل المعراج وبلوغ <span class="sem-name sem-sahabi">النبي ﷺ</span> سدرة المنتهى فثابت بالقرآن والسنة.</div></div>
 
-<main>
-
-<section id="s1">
-  <h2>١. لماذا هذا الرجل بالذات؟</h2>
-  <p>يفتتح الشيخ راغب السرجاني السلسلة ببيان عظمة النبي صلى الله عليه وسلم، موضحًا أنه ليس مجرد شخصية تاريخية بارزة، بل هو الإنسان الأعظم في تاريخ البشرية كلها منذ خلق آدم إلى قيام الساعة، وأنه الوحيد الذي تفوّق في كل مجالات الكمال البشري في آن واحد.</p>
-
-  <div class="key-point">أغلب الناس يتفوقون في مجال ويقصّرون في آخر، أما النبي صلى الله عليه وسلم فقد جمع الكمال في العبادة والمعاملة والشجاعة والكرم والحلم والزهد والحكم والتواضع معًا، دون أن يتأخر في واحدة منها.</div>
-
-  <div class="evidence-block">
-    <span class="label">الدليل من القرآن على عظيم خُلقه</span>
-    قال تعالى: «وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ» — فالله سبحانه، بأسمائه العظيمة الكبير المتعال، هو من وصف خُلق النبي صلى الله عليه وسلم بأنه عظيم.
+  <h3 id="t-muqarana">بمن نقارنه؟</h3>
+  <div class="struct-cap">الأطراف: المقارنة التي يرفضها الشيخ / المقارنة الصحيحة</div>
+  <div class="cmp">
+    <div class="cmp-row"><div class="cmp-h">لا نقارنه بهؤلاء</div><div class="cmp-h">بل نقارنه بهؤلاء</div></div>
+    <div class="cmp-row"><div class="cmp-c">لا نقارن عظمته ﷺ بعظمة <span class="sem-name">بوذا</span> و<span class="sem-name">كونفوشيوس</span> و<span class="sem-name">هتلر</span> و<span class="sem-name">لينين</span> و<span class="sem-name">ستالين</span>، كما فعل صاحب كتاب «الخالدون مائة أعظمهم محمد» الذي فرح الناس به جدًّا.</div><div class="cmp-c">نقارنه ب<span class="sem-name sem-sahabi">نوح</span> و<span class="sem-name sem-sahabi">إبراهيم</span> و<span class="sem-name sem-sahabi">موسى</span> و<span class="sem-name sem-sahabi">عيسى</span> وبكل أنبياء الله عليهم الصلاة والسلام، ونقارنه بالملائكة أجمعين: بملك الأرزاق، وملك البحار، وملك الجبال، وحملة العرش، بل بجبريل عليه السلام.</div></div>
   </div>
+  <div class="box key"><span class="tag">القاعدة</span><div>هذا رجل له مقام عظيم جدًّا، و<strong>على قدر هذه العظمة يجب أن يكون اهتمامنا بسيرته وبحياته وبكل دقيقة مرّت في قصته الشريفة</strong> ﷺ.</div></div>
 
-  <div class="evidence-block">
-    <span class="label">دليل آخر: القسم بحياته</span>
-    قال تعالى: «لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ» — وهذا قسم من الله عز وجل بحياة النبي صلى الله عليه وسلم، وهي منزلة لم تُعطَ لغيره.
-  </div>
-
-  <h3>مكانته يوم القيامة</h3>
-  <p>يستعرض المحاضر جملة من الخصائص التي تفرّد بها النبي صلى الله عليه وسلم يوم القيامة، لبيان أن دراسة سيرته ليست ترفًا معرفيًا، بل اتصال بأعظم شخصية ستشفع للخلائق وتقودهم إلى الجنة.</p>
-
-  <table class="comparison-table" style="width:100%;border-collapse:collapse;margin:16px 0;">
-    <thead>
-      <tr style="background:var(--cream-2);">
-        <th style="padding:10px;border:1px solid var(--border);text-align:right;">الخصيصة</th>
-        <th style="padding:10px;border:1px solid var(--border);text-align:right;">البيان</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td style="padding:10px;border:1px solid var(--border);">الشفاعة العظمى</td><td style="padding:10px;border:1px solid var(--border);">لن يبدأ حساب الخلائق يوم القيامة إلا بشفاعته صلى الله عليه وسلم</td></tr>
-      <tr><td style="padding:10px;border:1px solid var(--border);">قيادة أهل الجنة</td><td style="padding:10px;border:1px solid var(--border);">لن يدخل المؤمنون الجنة إلا خلفه صلى الله عليه وسلم</td></tr>
-      <tr><td style="padding:10px;border:1px solid var(--border);">رحلة المعراج</td><td style="padding:10px;border:1px solid var(--border);">وصل إلى مكان لم يصل إليه بشر ولا ملك من قبله، حتى جبريل عليه السلام توقف عند سدرة المنتهى ولم يستطع التقدم</td></tr>
-      <tr><td style="padding:10px;border:1px solid var(--border);">رؤية الجنة والنار</td><td style="padding:10px;border:1px solid var(--border);">شهدهما بعينه، لا بالخبر فقط</td></tr>
-    </tbody>
-  </table>
-
-  <div class="definition-box">
-    <span class="label">تعريف: سدرة المنتهى</span>
-    شجرة عظيمة في السماء السابعة تمثل أقصى حد يصل إليه علم المخلوقات ووحيهم، وهي الموضع الذي وقف عنده جبريل عليه السلام في رحلة المعراج ولم يستطع تجاوزه، بينما تجاوزه النبي صلى الله عليه وسلم بتمكين من الله عز وجل.
-  </div>
-
-  <div class="example-box">
-    <span class="label">مثال توضيحي</span>
-    يشبّه المحاضر الأمر بأن أعظم الملائكة مكانة، وهو جبريل عليه السلام حامل الوحي، له حد لا يتجاوزه، بينما فُتح للنبي صلى الله عليه وسلم بابٌ لم يُفتح لأحد من قبله؛ وهذا يبيّن أن مقارنة النبي صلى الله عليه وسلم لا تكون بالبشر فقط، بل حتى بمقامات الملائكة الكبار.
-  </div>
+  <div class="qz" data-section="s1"></div>
+  <div class="sum"><div class="st">خلاصة القسم الأول</div><ul>
+    <li>السيرة النبوية من أهم الموضوعات في حياة المسلمين، لأنها سيرة أعظم رجل خلقه الله مطلقًا.</li>
+    <li>تفوّق ﷺ في كل المجالات، ووصف الله خلقه بالعظيم، وأقسم بحياته.</li>
+    <li>الشفاعة للحساب، ودخول الجنة خلفه، والورود على حوضه: النجاة في اتباع نهجه، والهلاك في مخالفته.</li>
+    <li>فُتحت له السماء ووصل إلى ما لم يصله بشر ولا ملك، ورأى الجنة والنار بعينه.</li>
+    <li>يُقارَن بالأنبياء والملائكة لا بعظماء الأرض، وعلى قدر عظمته يكون الاهتمام بسيرته.</li>
+  </ul></div>
 </section>
 
-<section id="s2">
-  <h2>٢. أهمية الزمن: أزمة الأمة اليوم</h2>
-  <p>ينتقل المحاضر لبيان سبب إلحاح دراسة السيرة في زماننا تحديدًا، مشيرًا إلى وجود تباين كبير بين وصف القرآن للأمة الإسلامية وواقعها المُعاش اليوم.</p>
+<!-- ==================== 2. لماذا الآن؟ ==================== -->
+<section class="part p2" id="s2">
+  <div class="sec-head"><div class="num">٢</div><div><small>القسم الثاني — تشخيص الواقع</small><h2>لماذا دراسة السيرة في زماننا أهم؟</h2></div></div>
+  <p>إذا كانت دراسة السيرة مهمة في زمن من الأزمان، فهي <strong>في زماننا أهم</strong> ولا شك. والسبب حال الأمة وما أُصيبت به من <strong>تصدّع وتفكّك، وانهيار في أجزاء وانحلال في أجزاء أخرى</strong>؛ أزمة خطيرة تمر بها أمة الإسلام.</p>
 
-  <div class="evidence-block">
-    <span class="label">الوصف القرآني للأمة</span>
-    قال تعالى: «كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِالْمَعْرُوفِ وَتَنْهَوْنَ عَنِ الْمُنكَرِ وَتُؤْمِنُونَ بِاللَّهِ»، وقال أيضًا: «وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ».
+  <h3 id="t-tabayun">تباين بين الوصف القرآني والواقع</h3>
+  <p>نجد تباينًا كبيرًا بين ما وصف الله به هذه الأمة في كتابه، وبين حالها الذي نراه بأعيننا. يقول الله عز وجل: <span class="sem-aya">﴿كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِالْمَعْرُوفِ وَتَنْهَوْنَ عَنِ الْمُنكَرِ وَتُؤْمِنُونَ بِاللَّهِ﴾</span> [آل عمران: 110]، ويقول: <span class="sem-aya">﴿وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ وَيَكُونَ الرَّسُولُ عَلَيْكُمْ شَهِيدًا﴾</span> [البقرة: 143]. ثم تنظر إلى واقع المسلمين فتجد <strong>تأخرًا في كل المجالات التي يمكن أن تتنافس فيها أمة مع غيرها</strong>.</p>
+
+  <h3 id="t-taakhur">صور التأخر</h3>
+  <div class="struct-cap">المجالات التي ذكرها الشيخ</div>
+  <div class="argument">
+    <div class="ar"><div class="al">عسكري</div><div class="av">على مساحة الأمة الإسلامية أكثر من ستين دولة، وتجد أن معظم الدول الإسلامية <strong>تسليحها أقل</strong> من تسليح الدول المحاربة لها. وأمور تُسمع لأول مرة في التاريخ: <strong>دولة تُؤمر بتدمير أسلحتها بنفسها وإلا عوقبت</strong>، والدول المحيطة بها من العرب والمسلمين تعتقد أن هذا هو الطريق الأمثل للنجاة: «دمّري سلاحك بنفسك… لا، ما زال عندك سلاح، دمّريه… هذا السلاح أطول قليلًا»، مع أن عند عدوّك مثله، حتى صار الأصل أن تدمّر الدولة أسلحتها بنفسها. و<strong>دول توقّع على نفسها ألا تنتج سلاحًا يمتلكه عدوّها</strong>، وتفتخر بذلك، مع أن كثيرًا من دول الأرض عندها هذا السلاح؛ فصار منتهى أحلام المسلمين أن يُنزع السلاح من إسرائيل، ونحن نعلم أنه عند فرنسا وإنجلترا وأمريكا وروسيا وحتى كوريا، ولا يُنزع من هؤلاء. تأخر عسكري رهيب لم يسبق في تاريخ المسلمين.</div></div>
+    <div class="ar"><div class="al">اقتصادي</div><div class="av">تأخر اقتصادي <strong>غير مفهوم مع إمكانيات الأمة الضخمة</strong>؛ فأمة الإسلام مشهورة بكثرة الأموال: بترول ومعادن، وكميات هائلة من المنتجات، ومن الممرات.</div></div>
+    <div class="ar"><div class="al">علمي</div><div class="av">فجوة هائلة بيننا وبين غيرنا، يقدّرها الناس <strong>بمئات السنين</strong> لا بعشراتها ولا بآحادها.</div></div>
+    <div class="ar"><div class="al">الوحدة</div><div class="av">ما تجد دولتين مسلمتين متجاورتين إلا وبينهما <strong>صراع على الحدود</strong>؛ وهذا أمر يشق كثيرًا على النفس.</div></div>
+    <div class="ar"><div class="al">أخلاقي</div><div class="av">الحضارة ليست الأشياء المادية فقط: ليست السلاح ولا المعمار ولا الأموال ولا العلوم وحدها، بل أشياء كثيرة معًا، ومن أهمها <strong>الأمور الأخلاقية</strong>. فانظر في العالم الإسلامي: كيف يعامل صاحب السيارة السيارة التي بجواره في الشارع؟ وكيف التعامل بين الجيران؟ وكيف يتعامل الموظفون مع الجمهور؟ وما أخبار الرشوة والفساد؟ وما أخبار الإعلام وأفيشات الأفلام والإباحية المفرطة في الأغاني والإعلانات والشوارع؟ حتى في أماكن العلم — الجامعات والمدارس — تجد مناظر يستحيل أن تتخيل وجودها في أماكن العلم، وهي المكان الذي يُفترض أن يركز فيه الناس أكثر التركيز على رفعة الأمة.</div></div>
   </div>
 
-  <h3>مظاهر التخلف التي يرصدها المحاضر</h3>
-  <div class="rules-grid">
-    <div class="rule-card">
-      <span class="num">١</span>
-      <h4>تخلف عسكري</h4>
-      <p>ضعف تسليح أغلب الدول الإسلامية مقارنة بمن يحاربها، ووجود سوابق لتدمير دول لأسلحتها بنفسها تحت الضغط.</p>
-    </div>
-    <div class="rule-card">
-      <span class="num">٢</span>
-      <h4>تخلف اقتصادي</h4>
-      <p>فقر اقتصادي رغم امتلاك العالم الإسلامي لثروات ضخمة من النفط والمعادن والممرات الاستراتيجية.</p>
-    </div>
-    <div class="rule-card">
-      <span class="num">٣</span>
-      <h4>تخلف علمي</h4>
-      <p>فجوة علمية تُقدَّر بمئات السنين بين العالم الإسلامي وغيره.</p>
-    </div>
-    <div class="rule-card">
-      <span class="num">٤</span>
-      <h4>تفكك ونزاع داخلي</h4>
-      <p>خلافات حدودية بين الدول الإسلامية المتجاورة، وغياب الوحدة.</p>
-    </div>
-  </div>
+  <h3 id="t-ayb">العيب فينا لا في القرآن</h3>
+  <div class="box fixb"><span class="tag">تصحيح تصوّر</span><div>من المؤكد أن <strong>القرآن حق لا باطل فيه، وصدق لا كذب فيه</strong>. والقرآن يقول: <span class="sem-aya">﴿كُنتُمْ خَيْرَ أُمَّةٍ﴾</span> و<span class="sem-aya">﴿جَعَلْنَاكُمْ أُمَّةً وَسَطًا﴾</span>. فالعيب ليس في القرآن، بل <strong>العيب فينا نحن</strong>: لم نعرف كيف نطبّق القرآن جيدًا، ولم نعرف كيف نطبّق سنة <span class="sem-name sem-sahabi">رسول الله ﷺ</span> جيدًا؛ ولذلك حدث فينا ما حدث.</div></div>
 
-  <div class="warning-box">
-    <span class="label">تنبيه المحاضر: البُعد الأخلاقي مهمل</span>
-    يحذّر المحاضر من اختزال معنى "الحضارة" في القوة المادية فقط (سلاح، عمران، مال، علم)، مشيرًا إلى أن انتشار الفوضى الأخلاقية والرشوة والفساد الإداري وضعف القيم في الشارع الإسلامي هو أيضًا مظهر خطير من مظاهر التراجع الحضاري لا يقل أهمية عن التخلف المادي.
-  </div>
+  <h3 id="t-amal">دعوة إلى البناء لا إلى الإحباط</h3>
+  <p>لا يدعو الشيخ مع كل ما قاله إلى الإحباط، بل <strong>إلى البناء</strong>: إلى إعادة بناء الأمة الإسلامية، وإعادة ترميمها، وإعادة ترميم الصدع الكبير الذي حدث. فهناك أمل في إعادة البناء، <strong>بل هناك يقين</strong>: والله ستقوم الأمة من جديد. وهذا ما وعد الله به، والله لا يخلف الميعاد:</p>
+  <blockquote class="q"><span class="sem-aya">﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا وَيَوْمَ يَقُومُ الْأَشْهَادُ﴾</span> <span class="ref">[غافر: 51] — ليس يوم القيامة فقط، بل في هذه الحياة الدنيا أيضًا.</span></blockquote>
+  <p>ويقول ﷺ في الحديث: «إن الله زوى لي الأرض، فرأيت مشارقها ومغاربها، وإن أمتي سيبلغ ملكها ما زُوي لي منها». فسيبلغ ملك أمة المسلمين حتمًا مشارق الأرض ومغاربها؛ وهذا <strong>وعد الصادق المصدوق</strong> ﷺ.</p>
 
-  <div class="key-point">القرآن حق، والوصف القرآني للأمة بأنها "خير أمة" حق لا يتغير — لكن المشكلة ليست في القرآن، بل في أننا حفظنا القرآن ولم نُحسن تطبيق الإسلام كما ينبغي.</div>
-
-  <p>يختم المحاضر هذا الجزء برسالة أمل صريحة: لا مجال لليأس أو الإحباط، بل الدعوة هي دعوة بناء وترميم للأمة، مستندًا إلى وعد الله بنصر رسله والمؤمنين.</p>
-
-  <div class="evidence-block">
-    <span class="label">دليل وعد النصر</span>
-    قال تعالى: «إِنَّا لَنَنصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا وَيَوْمَ يَقُومُ الْأَشْهَادُ». ويستدل المحاضر أيضًا بحديث: «إِنَّ اللَّهَ زَوَى لِيَ الْأَرْضَ مَشَارِقَهَا وَمَغَارِبَهَا، وَإِنَّ أُمَّتِي سَيَبْلُغُ مُلْكُهَا مَا زُوِيَ لِي مِنْهَا».
-  </div>
+  <div class="qz" data-section="s2"></div>
+  <div class="sum"><div class="st">خلاصة القسم الثاني</div><ul>
+    <li>دراسة السيرة في زماننا أهم، لما أصاب الأمة من تصدّع وتفكّك وانهيار وانحلال.</li>
+    <li>بين وصف القرآن للأمة (خير أمة، أمة وسط) وواقعها تباين كبير: تأخر عسكري واقتصادي وعلمي، وتفرّق، وانحدار أخلاقي.</li>
+    <li>الحضارة ليست مادة فقط، ومن أهمها الأخلاق.</li>
+    <li>العيب فينا لا في القرآن: لم نُحسن تطبيق القرآن والسنة.</li>
+    <li>المطلوب البناء لا الإحباط، والنصر يقين بوعد الله ووعد رسوله ﷺ.</li>
+  </ul></div>
 </section>
 
-<section id="s3">
-  <h2>٣. اليقين ودرس غزوة الأحزاب</h2>
-  <p>يضرب المحاضر مثالًا تاريخيًا لبيان الفارق بين يقين المؤمن الصادق ووهم من يقيس الأمور بالمقاييس المادية فقط، وذلك من خلال موقف غزوة الأحزاب.</p>
+<!-- ==================== 3. اليقين ودورك ==================== -->
+<section class="part p3" id="s3">
+  <div class="sec-head"><div class="num">٣</div><div><small>القسم الثالث — تعليقان على اليقين</small><h2>يقين كيقين الصحابة… وأين دورك أنت؟</h2></div></div>
+  <div class="where"><b>أين نحن:</b> قرّر الشيخ أن قيام الأمة يقين، ثم علّق على هذا اليقين بنقطتين.</div>
 
-  <div class="definition-box">
-    <span class="label">تعريف: غزوة الأحزاب (الخندق)</span>
-    معركة دفاعية حدثت في السنة الخامسة للهجرة، حاصر فيها نحو عشرة آلاف مقاتل من قريش وحلفائها المدينة المنورة، وحفر المسلمون خندقًا حول المدينة للدفاع عنها بمشورة سلمان الفارسي رضي الله عنه.
+  <h3 id="t-ahzab">النقطة الأولى: يقين كيقين الصحابة في الأحزاب</h3>
+  <p>نريد يقينًا مثل يقين الصحابة رضي الله عنهم في <strong>غزوة الأحزاب</strong> (وسيمرّ عليها بالتفصيل في السلسلة): كانت الأحزاب متجمعة حول المدينة المنورة <strong>عشرة آلاف رجل</strong>، وهذا رقم ضخم جدًّا في الجزيرة العربية زمن <span class="sem-name sem-sahabi">رسول الله ﷺ</span>.</p>
+  <p>ولتقدير هذا الرقم: في لقاء <span class="sem-name sem-sahabi">رسول الله ﷺ</span> ب<span class="sem-name">بني شيبان</span> (وسيعرض له في السلسلة)، كانت <span class="sem-name">بنو شيبان</span> تتحدث عن نفسها بأنها قبيلة كبيرة عزيزة، فكان الرجل منهم يقول: <strong>«إنّا لنزيد على الألف، ولن تُغلب ألف من قلة»</strong>. فإذا كانت الألف رقمًا ضخمًا، فتخيّل عشرة آلاف يحيطون بالمدينة: ضائقة شديدة جدًّا.</p>
+  <div class="box story"><span class="tag">القصة</span><div>وفي وسط هذه الضائقة كان <span class="sem-name sem-sahabi">رسول الله ﷺ</span> يكسر الحجر بيده؛ يضرب الصخرة الضخمة التي استعصت على الصحابة: قال: «بسم الله»، ثم ضرب ضربة فقال: <strong>«الله أكبر، أُعطيت مفاتيح الشام، والله إني لأنظر قصورها الحمراء الساعة»</strong>. ثم ضرب الثانية فقطع آخر فقال: <strong>«الله أكبر، أُعطيت فارس، والله إني لأبصر قصر المدائن الأبيض»</strong>. ثم ضرب الثالثة فقال: «بسم الله»، فقطع بقية الحجر فقال: <strong>«الله أكبر، أُعطيت مفاتيح اليمن، والله إني لأبصر أبواب صنعاء من مكاني»</strong>.</div></div>
+  <p>تخيّل حال الصحابة وهم يسمعون تبشير <span class="sem-name sem-sahabi">رسول الله ﷺ</span> بفتح فارس والشام واليمن وهم في هذه الضائقة. فانقسم الناس فريقين:</p>
+  <div class="struct-cap">الأطراف: المؤمنون / المنافقون — المعيار: كيف قيّموا الموقف؟</div>
+  <div class="cmp">
+    <div class="cmp-row"><div class="cmp-h">المؤمنون</div><div class="cmp-h">المنافقون</div></div>
+    <div class="cmp-row"><div class="cmp-c aya"><span class="sem-aya">﴿وَلَمَّا رَأَى الْمُؤْمِنُونَ الْأَحْزَابَ قَالُوا هَٰذَا مَا وَعَدَنَا اللَّهُ وَرَسُولُهُ وَصَدَقَ اللَّهُ وَرَسُولُهُ ۚ وَمَا زَادَهُمْ إِلَّا إِيمَانًا وَتَسْلِيمًا﴾</span> [الأحزاب: 22]</div><div class="cmp-c aya"><span class="sem-aya">﴿وَإِذْ يَقُولُ الْمُنَافِقُونَ وَالَّذِينَ فِي قُلُوبِهِم مَّرَضٌ مَّا وَعَدَنَا اللَّهُ وَرَسُولُهُ إِلَّا غُرُورًا﴾</span> [الأحزاب: 12]</div></div>
+    <div class="cmp-row"><div class="cmp-c">علموا أن نصر الله قريب، <strong>لأن نصر الله يأتي بعد اشتداد الأزمات</strong>؛ فهم يعلمون قدر الله عز وجل.</div><div class="cmp-c">اعتمدوا في التقييم <strong>فقط على رؤية الفجوة الواسعة</strong> بين إمكانيات المسلمين في المدينة وإمكانيات الأحزاب، ولم يقدّروا قدر الله ولا عظمته ولا قوته؛ فالمنافقون لا يؤمنون.</div></div>
   </div>
+  <div class="box key"><span class="tag">القاعدة</span><div>النصر قريب جدًّا <strong>لأن الأزمة اشتدّت</strong>. والأزمة الآن في الأمة الإسلامية اشتدت جدًّا واستحكمت حلقاتها، وسيأتي النصر إن شاء الله رب العالمين.</div></div>
 
-  <p>أثناء حفر الخندق، واجه الصحابة صخرة عجزوا عن كسرها، فتقدّم النبي صلى الله عليه وسلم وضربها بنفسه.</p>
+  <h3 id="t-dawr">النقطة الثانية: أين دورك؟</h3>
+  <p>كثير منا ينتظر <strong>ناسًا من الخارج</strong> تأتي فتعيد بناء الأمة الإسلامية من جديد. لكن أين الدور الذي كلّفك الله به لإعادة إعمار الأمة أو ترميمها أو بنائها، لترجع إلى الصدارة كما وضعها الله: <span class="sem-aya">﴿كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ﴾</span>؟</p>
+  <blockquote class="q"><span class="sem-aya">﴿كُلُّ نَفْسٍ بِمَا كَسَبَتْ رَهِينَةٌ﴾</span> <span class="ref">[المدثر: 38]</span></blockquote>
+  <blockquote class="q"><span class="sem-aya">﴿وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ﴾</span> <span class="ref">[الأنعام: 164]</span></blockquote>
+  <p>إن قصّر كل الناس في أعمالهم فلن يحاسبك الله عز وجل إلا على <strong>تقصيرك أنت فقط</strong>؛ هكذا وعد الله، وهذا من عدله سبحانه.</p>
 
-  <div class="quote-block">
-    عند الضربة الأولى قال: «بِسْمِ اللَّهِ، اللَّهُ أَكْبَرُ، أُعْطِيتُ مَفَاتِيحَ الشَّامِ، وَاللَّهِ إِنِّي لَأُبْصِرُ قُصُورَهَا الْحُمْرَ الْآنَ». وعند الثانية: «اللَّهُ أَكْبَرُ، أُعْطِيتُ فَارِسَ، وَاللَّهِ إِنِّي لَأُبْصِرُ قَصْرَ الْمَدَائِنِ الْأَبْيَضَ». وعند الثالثة: «اللَّهُ أَكْبَرُ، أُعْطِيتُ مَفَاتِيحَ الْيَمَنِ، وَاللَّهِ إِنِّي لَأُبْصِرُ أَبْوَابَ صَنْعَاءَ مِنْ مَكَانِي».
-    <span class="source">— رواه أحمد والنسائي، من حديث البراء بن عازب رضي الله عنه</span>
-  </div>
-
-  <p>هذا الموقف حدث في أشد لحظات الضيق، حيث كان المسلمون محاصَرين بعشرة آلاف مقاتل. ورغم ذلك، كان رد فعل المؤمنين والمنافقين متباينًا تمامًا.</p>
-
-  <table class="comparison-table" style="width:100%;border-collapse:collapse;margin:16px 0;">
-    <thead>
-      <tr style="background:var(--cream-2);">
-        <th style="padding:10px;border:1px solid var(--border);text-align:right;">الفريق</th>
-        <th style="padding:10px;border:1px solid var(--border);text-align:right;">الموقف من كلام النبي ﷺ عن الفتوحات</th>
-        <th style="padding:10px;border:1px solid var(--border);text-align:right;">السبب</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding:10px;border:1px solid var(--border);">المؤمنون الصادقون</td>
-        <td style="padding:10px;border:1px solid var(--border);">صدّقوا وازدادوا إيمانًا وتسليمًا</td>
-        <td style="padding:10px;border:1px solid var(--border);">قدّروا قدر الله عز وجل ولم يعتمدوا على المقارنة المادية فقط</td>
-      </tr>
-      <tr>
-        <td style="padding:10px;border:1px solid var(--border);">المنافقون</td>
-        <td style="padding:10px;border:1px solid var(--border);">اعتبروه غرورًا</td>
-        <td style="padding:10px;border:1px solid var(--border);">قاسوا الأمر بالفجوة الظاهرة بين إمكانيات المسلمين والأحزاب المحاصِرة فقط</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <div class="evidence-block">
-    <span class="label">الدليل القرآني على الموقفين</span>
-    عن المؤمنين: «وَلَمَّا رَأَى الْمُؤْمِنُونَ الْأَحْزَابَ قَالُوا هَٰذَا مَا وَعَدَنَا اللَّهُ وَرَسُولُهُ وَصَدَقَ اللَّهُ وَرَسُولُهُ ۖ وَمَا زَادَهُمْ إِلَّا إِيمَانًا وَتَسْلِيمًا». وعن المنافقين: «وَإِذْ يَقُولُ الْمُنَافِقُونَ وَالَّذِينَ فِي قُلُوبِهِم مَّرَضٌ مَّا وَعَدَنَا اللَّهُ وَرَسُولُهُ إِلَّا غُرُورًا».
-  </div>
-
-  <div class="key-point">الدرس المستفاد: النصر يأتي غالبًا بعد اشتداد الأزمات لا قبلها؛ فكلما ضاقت الأمور واشتدت الحلقات، اقترب الفرج، وهذا هو معيار اليقين الذي يريد المحاضر أن يزرعه في المتابعين لهذه السلسلة.</div>
-
-  <div class="example-box">
-    <span class="label">مثال معاصر يطرحه المحاضر</span>
-    يربط المحاضر هذا الدرس بواقع الأمة اليوم: فكما كانت الفجوة بين إمكانيات المسلمين والأحزاب في الخندق هائلة ظاهريًا، فإن الفجوة العسكرية والاقتصادية بين الأمة الإسلامية اليوم وغيرها لا ينبغي أن تُضعف اليقين بأن النصر قادم متى اشتدت الأزمة واستحكمت حلقاتها.
-  </div>
+  <div class="qz" data-section="s3"></div>
+  <div class="sum"><div class="st">خلاصة القسم الثالث</div><ul>
+    <li>المطلوب يقين كيقين الصحابة في الأحزاب: عشرة آلاف حول المدينة، و<span class="sem-name sem-sahabi">النبي ﷺ</span> يبشّر بالشام وفارس واليمن.</li>
+    <li>المؤمنون رأوا الأحزاب فازدادوا إيمانًا، والمنافقون قيّموا بالفجوة المادية وحدها فقالوا: ما وعدنا الله ورسوله إلا غرورًا.</li>
+    <li>نصر الله يأتي بعد اشتداد الأزمات، والأزمة اليوم اشتدت.</li>
+    <li>لا تنتظر من يبني الأمة من الخارج: كل نفس بما كسبت رهينة، ولن تُحاسب إلا على تقصيرك.</li>
+  </ul></div>
 </section>
 
-<section id="s4">
-  <h2>٤. من يبني الأمة من جديد؟</h2>
-  <p>يطرح المحاضر سؤالًا محوريًا: ما الطريق الصحيح لإعادة بناء الأمة الإسلامية؟ ويستعرض تجارب بشرية مختلفة اتُّبعت في بعض الدول الإسلامية (كالمنهج الاشتراكي والمنهج الرأسمالي والقوانين المستوردة من فرنسا أو إيطاليا أو إنجلترا)، ويخلص إلى أن هذا التشتت بين مناهج مستوردة متعددة هو جزء من أزمة الأمة.</p>
+<!-- ==================== 4. بناء الأمة بالسيرة ==================== -->
+<section class="part p4" id="s4">
+  <div class="sec-head"><div class="num">٤</div><div><small>القسم الرابع — إثبات واستدلال</small><h2>ما علاقة بناء الأمة بدراسة السيرة؟</h2></div></div>
 
-  <div class="evidence-block">
-    <span class="label">الحديث الجامع لحل هذه الأزمة</span>
-    عن العرباض بن سارية رضي الله عنه قال: وعظنا رسول الله صلى الله عليه وسلم موعظة بليغة وجلت منها القلوب وذرفت منها العيون، فقلنا: يا رسول الله كأنها موعظة مودّع فأوصنا. قال: «أُوصِيكُمْ بِتَقْوَى اللَّهِ وَالسَّمْعِ وَالطَّاعَةِ... فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ، تَمَسَّكُوا بِهَا وَعَضُّوا عَلَيْهَا بِالنَّوَاجِذِ، وَإِيَّاكُمْ وَمُحْدَثَاتِ الْأُمُورِ فَإِنَّ كُلَّ بِدْعَةٍ ضَلَالَةٌ».
-    <span class="source">— رواه أبو داود والترمذي، وصححه الألباني</span>
+  <h3 id="t-manahij">كلٌّ يريد البناء على منهجه</h3>
+  <p>كل واحد اليوم يريد أن يعيد بناء الأمة على طريقته ومنهجه:</p>
+  <div class="struct-cap">المسار الذي وصفه الشيخ</div>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div>ناس تقول: نأخذ <strong>المنهج الاشتراكي</strong>؛ فنمكث عشر سنين وعشرين وثلاثين، ثم يتبيّن أنه منهج خطأ، بل تستمر فيه بعض الدول بعد أن تركته الدول التي اخترعته.</div></div>
+    <div class="ns"><b>٢</b><div>ودول أخرى تقول: نأخذ <strong>المنهج الرأسمالي</strong>؛ سنوات وسنوات أيضًا في الرأسمالية.</div></div>
+    <div class="ns"><b>٣</b><div>ودول تقول: نطبّق <strong>القانون الفرنسي</strong>، وأخرى: لا، <strong>الإنجليزي</strong>، لا، <strong>الإيطالي</strong>… فنجمع من الشرق ومن الغرب، ونختلف ونتصارع ونتشاحن.</div></div>
+  </div>
+  <p>فإذا جاء وقت الاختلاف: ماذا نفعل؟ ومن نحكّم؟ اسمع لنصيحة <span class="sem-name sem-sahabi">رسول الله ﷺ</span> وهو يصف مثل هذا الموقف.</p>
+
+  <h3 id="t-irbad">حديث العرباض: «فعليكم بسنتي»</h3>
+  <div class="evid">
+    <div class="box"><span class="tag">الدليل</span><div>عن <span class="sem-name sem-sahabi">العرباض بن سارية</span> رضي الله عنه (رواه <span class="sem-name sem-scholar">أبو داود</span> و<span class="sem-name sem-scholar">الترمذي</span> وصححه) قال: «وعظنا رسول الله ﷺ موعظة بليغة، وجلت منها القلوب، وذرفت منها العيون، فقلنا: يا رسول الله، كأنها موعظة مودِّع فأوصنا» — أي وصية تنفع بعد وفاته ﷺ وإلى يوم القيامة — قال: «أوصيكم بتقوى الله، والسمع والطاعة وإن تأمّر عليكم عبد، <strong>وإنه من يعش منكم فسيرى اختلافًا كثيرًا، فعليكم بسنتي وسنة الخلفاء الراشدين المهديين، عضّوا عليها بالنواجذ</strong>، وإياكم ومحدثات الأمور، فإن كل بدعة ضلالة».</div></div>
+    <div class="box key"><span class="tag">وجه الدلالة</span><div>«سيرى اختلافًا كثيرًا» هي المشكلة التي نحن فيها الآن: منهج هذا أم ذاك؟ الشرق أم الغرب؟ والعلاج: <strong>«فعليكم بسنتي»</strong>، تمسّكوا بها جدًّا، عضّوا عليها بالنواجذ. <strong>ومن هنا كانت دراسة حياة <span class="sem-name sem-sahabi">رسول الله ﷺ</span> وحياة الخلفاء الراشدين المهديين أمرًا حتميًّا</strong> لمن أراد أن يهتدي إلى الطريق الصحيح لبناء الأمة؛ فلن يصلح بناؤها على غير منهج <span class="sem-name sem-sahabi">رسول الله ﷺ</span>.</div></div>
   </div>
 
-  <div class="key-point">خلاصة المحاضر: الطريق الصحيح لإعادة بناء الأمة ليس مناهج مستوردة من الشرق أو الغرب، بل الرجوع إلى سنة النبي صلى الله عليه وسلم ومنهج الخلفاء الراشدين، وهذا ما يجعل دراسة السيرة النبوية أمرًا حتميًا لكل من أراد الإصلاح.</div>
+  <div class="qz" data-section="s4"></div>
+  <div class="sum"><div class="st">خلاصة القسم الرابع</div><ul>
+    <li>كلٌّ يريد بناء الأمة على منهجه: اشتراكي، رأسمالي، قوانين فرنسية وإنجليزية وإيطالية؛ فنختلف ونتشاحن.</li>
+    <li>حديث <span class="sem-name sem-sahabi">العرباض بن سارية</span> وصف هذا الاختلاف: «من يعش منكم فسيرى اختلافًا كثيرًا».</li>
+    <li>العلاج النبوي: «فعليكم بسنتي وسنة الخلفاء الراشدين المهديين، عضّوا عليها بالنواجذ».</li>
+    <li>لذلك صارت دراسة حياته ﷺ وحياة الخلفاء الراشدين حتمية لمن أراد بناء الأمة.</li>
+  </ul></div>
 </section>
 
-<section id="s5">
-  <h2>٥. لماذا هذه المجموعة بالذات؟</h2>
-  <p>يوضح المحاضر أن هذه السلسلة ستتناول العهد المكي من السيرة النبوية، وليس الهدف استقصاء كل واقعة حدثت في تلك الفترة، لعدة أسباب:</p>
+<!-- ==================== 5. نطاق المجموعة ==================== -->
+<section class="part p5" id="s5">
+  <div class="sec-head"><div class="num">٥</div><div><small>القسم الخامس — تحديد النطاق وتعليله</small><h2>هذه المجموعة: العهد المكي… ولماذا لا تُستقصى كل وقائعه؟</h2></div></div>
+  <p>تتحدث هذه المجموعة من المحاضرات عن جانب من حياة <span class="sem-name sem-sahabi">رسول الله ﷺ</span>: <strong>العهد المكي</strong> من السيرة. وليس الغرض استقصاء كل واقعة حدثت في فترة مكة؛ فهذا أمر يطول شرحه ويعجز البيان عن وصفه. وذكر الشيخ <strong>أربعة أسباب</strong> لذلك:</p>
 
-  <div class="rules-grid">
-    <div class="rule-card">
-      <span class="num">١</span>
-      <h4>دقة التوثيق غير المسبوقة</h4>
-      <p>حياة النبي صلى الله عليه وسلم مسجَّلة بدقة غير مسبوقة في تاريخ البشرية، حتى في أدق تفاصيل حياته الشخصية.</p>
-    </div>
-    <div class="rule-card">
-      <span class="num">٢</span>
-      <h4>التنوع العجيب في حياته</h4>
-      <p>تنقّل بين حالات متضادة: مطاردًا ثم مراسلًا للملوك، فقيرًا معدمًا ثم غنيًا منفقًا، منتصرًا ومهزومًا، ما يجعل استيعاب كل هذا في مجموعة واحدة أمرًا صعبًا.</p>
-    </div>
-    <div class="rule-card">
-      <span class="num">٣</span>
-      <h4>ضخامة الجيل المحيط به</h4>
-      <p>الصحابة رضوان الله عليهم كانوا جيلًا فاعلًا ومتفاعلًا بشدة، وكل واحد منهم قصة ضخمة بذاتها، فتشعّبت الأحداث بشكل هائل.</p>
-    </div>
-    <div class="rule-card">
-      <span class="num">٤</span>
-      <h4>عظمة الأحداث وحاجتها للتحليل</h4>
-      <p>الأحداث المؤثرة في التاريخ تحتاج إلى دراسة وتحليل مستمرَّين عبر الأجيال، وسيرة النبي صلى الله عليه وسلم معين لا ينضب لكل جيل من الباحثين.</p>
-    </div>
+  <h3 id="t-tasjil">السبب الأول: دقة التسجيل الهائلة</h3>
+  <p>حياته ﷺ سُجّلت بدقة، وبالذات منذ بُعث إلى أن مات: كل لحظة سُجّلت. <strong>لم تُسجَّل حياة إنسان على وجه الأرض بهذه الدقة</strong>؛ حتى دخل التسجيل إلى أدقّ تفاصيل حياته، دخل بيته، ودخل كل نقطة لا يتخيل إنسان أنها توصف في حياة إنسان.</p>
+  <p>ولعل من حِكَم زواجه ﷺ من عدد كبير من النساء: <strong>أن ينقلن إلينا حياته الشخصية الداخلية</strong> التي لا يراها غيرهن.</p>
+  <p>ولماذا هذا التسجيل الضخم الدقيق؟ <strong>لأنه ﷺ قدوة كاملة، وليس بعده نبي إلى يوم القيامة</strong>:</p>
+  <blockquote class="q"><span class="sem-aya">﴿لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا﴾</span> <span class="ref">[الأحزاب: 21]</span></blockquote>
+  <p>نحن مطالبون باتباعه في كل خطوة من خطوات حياته: في رضاه وغضبه، وفي حزنه وسروره، وفي حلّه وترحاله. <strong>إذا رضي فهذا هو الموضع الذي يجب أن نرضى فيه، وإذا غضب فهذا هو الموضع الذي يجب أن نغضب فيه</strong>.</p>
+
+  <h3 id="t-tanawwu">السبب الثاني: التنوّع العجيب في حياته ﷺ</h3>
+  <div class="struct-cap">الأطراف: حال / حال تقابلها — في حياة الرجل ذاته</div>
+  <div class="cmp">
+    <div class="cmp-row"><div class="cmp-h">تارة</div><div class="cmp-h">وتارة</div></div>
+    <div class="cmp-row"><div class="cmp-c">مطارَد معرَّض للأذى والاضطهاد: في الهجرة خرج هو وصاحبه <span class="sem-name sem-sahabi">أبو بكر الصديق</span> رضي الله عنه، اثنان فقط يهربان من أهل مكة، وهو ﷺ مطلوب الرأس وكذلك <span class="sem-name sem-sahabi">أبو بكر</span>، حتى وصل المدينة بعد أيام من الهروب.</div><div class="cmp-c">يرسل الرسائل إلى عظماء الأرض: من محمد رسول الله إلى <span class="sem-name">كسرى</span> عظيم فارس، وإلى <span class="sem-name">قيصر</span> عظيم الروم، وإلى <span class="sem-name">المقوقس</span> عظيم مصر، وإلى ملوك الأرض في زمانه.</div></div>
+    <div class="cmp-row"><div class="cmp-c">يعاهد قومًا.</div><div class="cmp-c">ويحاربهم. فما معنى المعاهدة في زمن، ولماذا الحرب في زمن آخر؟</div></div>
+    <div class="cmp-row"><div class="cmp-c">فقير معدم، يربط على بطنه حجرين من الجوع، لا يوقد في بيته نار ثلاثة أهلّة في شهرين.</div><div class="cmp-c">غني تأتيه الأموال من كل بقاع الجزيرة، ينفق في سبيل الله إنفاقًا غير مسبوق: يعطي هذا مئة من الإبل، وهذا مئة، وهذا أكثر، وهذا أقل.</div></div>
+    <div class="cmp-row"><div class="cmp-c">ينتصر.</div><div class="cmp-c">ويُهزم.</div></div>
   </div>
+  <p>والرجل نفسه يتعامل مع المشركين، ومع اليهود، ومع النصارى، ومع المنافقين، ومع المؤمنين. <strong>كل تنوّع ممكن أن يحدث في حياة رجل أو أمة حدث في حياة <span class="sem-name sem-sahabi">رسول الله ﷺ</span></strong>؛ فملاحظة كل هذه المتغيرات في مجموعة واحدة من المحاضرات صعب جدًّا.</p>
 
-  <div class="key-point">لهذه الأسباب مجتمعة، يقرر المحاضر أن السلسلة ستركّز على استنباط القواعد المهمة لبناء الأمة الإسلامية من خلال الأحداث التي تلامس واقعنا المعاصر، لا على استقصاء كل واقعة بلا استثناء.</div>
+  <h3 id="t-jil">السبب الثالث: جيل عظيم صنع أحداثًا لا نهاية لها</h3>
+  <p>عاش مع <span class="sem-name sem-sahabi">رسول الله ﷺ</span> جيل رائع عظيم، خلق أحداثًا لا نهاية لها، تعجز عشرات المجلدات عن حملها. <strong>الإنسان العظيم إذا عاش في مجتمع من الناس الهمل الذين لا قيمة لهم لا تكون هناك أحداث</strong>؛ أما الرجل العظيم الذي يعيش وسط عظماء يتفاعلون معه بصورة إيجابية في كل لحظة — يتحركون بحمية، ويفكرون بجدية وذكاء، ويتناقشون بفهم ووعي وإدراك — فالأحداث لا تنتهي.</p>
+  <p>كل واحد من الصحابة قصة ضخمة في حد ذاته: <strong><span class="sem-name sem-sahabi">أبو بكر</span></strong> يحتاج عشرات المجلدات لوصف مواقفه مع <span class="sem-name sem-sahabi">رسول الله ﷺ</span>، وكذلك <strong><span class="sem-name sem-sahabi">عمر</span></strong> و<strong><span class="sem-name sem-sahabi">عثمان</span></strong> و<strong><span class="sem-name sem-sahabi">علي</span></strong>، والسيدة <strong><span class="sem-name sem-sahabi">عائشة</span></strong> والسيدة <strong><span class="sem-name sem-sahabi">حفصة</span></strong> والسيدة <strong><span class="sem-name sem-sahabi">صفية</span></strong>، وعُدّ المهاجرين والأنصار حتى تتعب من العد. آلاف الكتب كُتبت عن الصحابة، وكل هذا في النهاية <strong>جزء من سيرة <span class="sem-name sem-sahabi">رسول الله ﷺ</span></strong>.</p>
+
+  <h3 id="t-ahdath">السبب الرابع: الأحداث العظيمة تحتاج تحليلًا</h3>
+  <p>كلما عظم الحدث احتاج إلى دراسة وتحليل ووصف وشرح. قد تمر على الناس عشرات السنين دون حدث عظيم يؤثر في مجموع البشر. ومثّل الشيخ بحرب رمضان المباركة في مصر — نسأل الله أن يعيد للمسلمين أمثالها —: كم كُتب فيها من تحليل ووصف ودراسة، وهي حرب حدثت من ثلاثين سنة، وما زال المحللون والمؤرخون يكتبون عنها لأنها حدث كبير.</p>
+  <p>فتخيّل حياة <span class="sem-name sem-sahabi">رسول الله ﷺ</span> وفي كل سنة <strong>موقعة حربية ضخمة</strong>: سنة 2هـ بدر، وسنة 3هـ أحد و<span class="sem-name">بنو قينقاع</span>، وسنة 4هـ <span class="sem-name">بنو النضير</span>، وسنة 5هـ الأحزاب و<span class="sem-name">بنو قريظة</span> و<span class="sem-name">بنو المصطلق</span>، وهكذا.</p>
+  <div class="box key"><span class="tag">القاعدة</span><div><strong>السيرة معين لا ينضب</strong>: في كل زمن ينظر مفكرون في السيرة فيستخرجون منها الجديد، مع أن الآلاف من المفكرين والمحللين فكّروا في الحدث نفسه قبل ذلك. وهذا ثراء ملحوظ في أحداث السيرة.</div></div>
+
+  <div class="qz" data-section="s5"></div>
+  <div class="sum"><div class="st">خلاصة القسم الخامس</div><ul>
+    <li>المجموعة عن العهد المكي، ولا تستقصي كل وقائعه، لأربعة أسباب.</li>
+    <li>الأول: دقة التسجيل غير المسبوقة لأنه ﷺ القدوة الكاملة الأخيرة، ومن حكم تعدد زوجاته نقل حياته الداخلية.</li>
+    <li>الثاني: التنوّع العجيب: مطارد ومراسل للملوك، يعاهد ويحارب، فقير وغني، ينتصر ويُهزم.</li>
+    <li>الثالث: جيل عظيم من الصحابة صنع أحداثًا لا تنتهي، وكلها من السيرة.</li>
+    <li>الرابع: الأحداث العظيمة تحتاج تحليلًا، والسيرة معين لا ينضب.</li>
+  </ul></div>
 </section>
 
-<section id="s6">
-  <h2>٦. القواعد الأربع لدراسة السيرة</h2>
-  <p>هذا هو المحور المنهجي المركزي في المحاضرة: أربع قواعد يجب استحضارها مع كل حدث من أحداث السيرة النبوية.</p>
-
-  <h3>القاعدة الأولى: السيرة مصدر تشريعي</h3>
-  <div class="definition-box">
-    <span class="label">تعريف: السنة المطهَّرة</span>
-    كل قول أو فعل أو تقرير صدر عن النبي صلى الله عليه وسلم، أو فعل فعله أحد الصحابة وأقرّه النبي صلى الله عليه وسلم بسكوته عنه أو باستحسانه له.
-  </div>
-  <p>يؤكد المحاضر أن السنة هي المصدر الثاني للتشريع الإسلامي بعد القرآن الكريم بلا خلاف بين العلماء، وأن فهم السنة لا يتحقق دون دراسة السيرة النبوية.</p>
-  <div class="evidence-block">
-    <span class="label">الدليل القرآني على حجية السنة</span>
-    قال تعالى: «وَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ»، وقال: «وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا».
-  </div>
-  <div class="warning-box">
-    <span class="label">تحذير المحاضر</span>
-    ينبّه إلى وجود من يشكك في حجية السنة ويكتفي بالقرآن الكريم فقط، ويرد عليهم بالحديث الذي حذّر منه النبي صلى الله عليه وسلم نفسه: «أَلَا إِنَّ مَا حَرَّمَ رَسُولُ اللَّهِ مِثْلُ مَا حَرَّمَ اللَّهُ» — فمن يفرّق بين طاعة القرآن وطاعة السنة يخالف نصًا نبويًا صريحًا.
-    <span class="source">— رواه أبو داود والترمذي</span>
+<!-- ==================== 6. القواعد الأربع ==================== -->
+<section class="part p6" id="s6">
+  <div class="sec-head"><div class="num">٦</div><div><small>القسم السادس — المنهج: كيف ندرس كل حدث؟</small><h2>القواعد الأربع لدراسة السيرة</h2></div></div>
+  <p>أي دراسة للسيرة سيخرج منها الدارس بفوائد، لكن الشيخ وضع <strong>أربع قواعد</strong> إذا وضعناها في أذهاننا عند كل حدث استفدنا استفادة أكبر وأعمق. <strong>فعند كل موقف يمرّ عليك، جرّب تطبيق القواعد الأربع عليه</strong>:</p>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div>أن نفقه <strong>المصدر الثاني للتشريع</strong>.</div></div>
+    <div class="ns"><b>٢</b><div>أن نتعرّف على <strong>شخصية <span class="sem-name sem-sahabi">رسول الله ﷺ</span></strong>: أهم شيء فيها أنه رسول.</div></div>
+    <div class="ns"><b>٣</b><div>أن نتعلّم <strong>كيف نحب <span class="sem-name sem-sahabi">الرسول ﷺ</span></strong>.</div></div>
+    <div class="ns"><b>٤</b><div>أن نتعلّم <strong>الحكمة</strong>.</div></div>
   </div>
 
-  <h3>القاعدة الثانية: استحضار أن النبي صلى الله عليه وسلم رسول موحى إليه</h3>
-  <p>يجب عند كل موقف من مواقف السيرة أن نستحضر أن اختياراته صلى الله عليه وسلم ليست اجتهادًا بشريًا عاديًا، بل موجَّهة بالوحي، وأن الله عز وجل كان يتدخل بالتصويب لو اختار خلاف الأولى.</p>
-  <div class="evidence-block">
-    <span class="label">الدليل</span>
-    قال تعالى: «وَمَا يَنطِقُ عَنِ الْهَوَىٰ * إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ».
+  <h3 id="t-q1">القاعدة الأولى: فقه المصدر الثاني للتشريع</h3>
+  <div class="tree">
+    <span class="root">مصادر التشريع في الإسلام</span>
+    <div class="branches">
+      <div class="br"><span class="bt">الأول بلا جدال</span><span class="res">القرآن الكريم</span></div>
+      <div class="br"><span class="bt">الثاني بلا جدال</span><span class="res">السنة المطهرة</span></div>
+      <div class="br"><span class="bt">مصادر أخرى</span><span class="res">الإجماع</span><span class="res">القياس</span><span class="res">الاستحسان</span><span class="res">المصالح المرسلة</span><span class="res">الاستصحاب</span><span class="res">العرف</span></div>
+    </div>
+    <div class="foot">اختلف الفقهاء في ترتيب المصادر الأخرى، ولم يختلف أحد في أن القرآن رقم واحد والسنة رقم اثنين، ولا بديل عنهما.</div>
+  </div>
+  <div class="defparts box def"><span class="tag">التعريف</span><div><strong>السنة المطهرة:</strong> كل <strong>قول</strong> أو <strong>فعل</strong> أو <strong>تقرير</strong> ل<span class="sem-name sem-sahabi">رسول الله ﷺ</span>. والتقرير: أن يفعل أحد الصحابة فعلًا فيقرّه <span class="sem-name sem-sahabi">رسول الله ﷺ</span>، إما بالسكوت عنه وإما باستحسانه.</div></div>
+  <p><strong>ولا يمكن أن تفهم السنة من غير دراسة السيرة</strong>. فالسنة في غاية الأهمية في التشريع، وكذلك السيرة لفهم السنة. بل من غير السيرة والسنة لا يمكن أن تفهم القرآن الكريم نفسه:</p>
+  <blockquote class="q"><span class="sem-aya">﴿وَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ﴾</span> <span class="ref">[النحل: 44]</span></blockquote>
+  <div class="box fixb"><span class="tag">تصحيح تصوّر</span><div>إذا مررنا على حدث من أحداث حياته ﷺ فنحن نمرّ على <strong>أمر تشريعي</strong>؛ فنحن ندرس في السيرة <strong>دينًا</strong>. دراسة السيرة ليست مجرد شيء لطيف نقرؤه، ولا شيئًا نتسلّى بقراءته، ولا مجرد سيرة رجل عظيم؛ بل <strong>هذا دينك الذي ستقابل به ربك وسيسألك عنه</strong>. فإن فهمت السيرة صحيحًا وطبّقتها صحيحًا قابلت ربك إن شاء الله بوجه حسن وعمل صالح.</div></div>
+  <h4 id="t-arika">تحذير: من يشكّك في السنة</h4>
+  <p>حذّر الشيخ تحذيرًا خطيرًا من طائفة — بعضهم للأسف من المسلمين — <strong>تشكّك في أمر السنة والسيرة، وتزعم أنها تكتفي بالقرآن</strong>. وقد تنبّأ بها <span class="sem-name sem-sahabi">رسول الله ﷺ</span> في الحديث الذي رواه <span class="sem-name sem-scholar">أبو داود</span> و<span class="sem-name sem-scholar">الترمذي</span>: «يوشك رجل منكم متكئًا على أريكته» — تصوير لرجل جالس مستريح يتكلم بلا اعتناء — «يُحدَّث بحديث عني فيقول: بيننا وبينكم كتاب الله، فما وجدنا فيه من حلال استحللناه، وما وجدنا فيه من حرام حرّمناه؛ <strong>ألا وإن ما حرّم <span class="sem-name sem-sahabi">رسول الله ﷺ</span> مثل الذي حرّم الله</strong>».</p>
+  <p>ونقول لهم: استمعوا إلى كلام الله في القرآن الذي تؤمنون به:</p>
+  <div class="struct-cap">الدليل من القرآن على حجية السنة</div>
+  <blockquote class="q"><span class="sem-aya">﴿مَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ﴾</span> <span class="ref">[النساء: 80]</span></blockquote>
+  <blockquote class="q"><span class="sem-aya">﴿فَلَا وَرَبِّكَ لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ ثُمَّ لَا يَجِدُوا فِي أَنفُسِهِمْ حَرَجًا مِّمَّا قَضَيْتَ وَيُسَلِّمُوا تَسْلِيمًا﴾</span> <span class="ref">[النساء: 65] — «يحكّموك» أنت يا محمد ﷺ.</span></blockquote>
+  <blockquote class="q"><span class="sem-aya">﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا﴾</span> <span class="ref">[الحشر: 7]</span></blockquote>
+  <p>والصحابة <strong>ما كانوا يفرّقون أبدًا بين قرآن وسنة</strong>. أما من لا يؤمن بالقرآن أصلًا وبأوامره فلا داعي للكلام معه؛ الأمر معه منقطع. فخلاصة القاعدة: <strong>في كل حدث انتبه: قد يكون أمرًا تشريعيًّا، جزءًا من الدين، لا بد أن تأخذ بالك منه لتطبّقه</strong>؛ ولو لم تطبّقه فقد تضلّ، وقد تبعد، وقد تقابل الله فيقال لك: سحقًا سحقًا.</p>
+
+  <h3 id="t-q2">القاعدة الثانية: التعرّف على شخصيته ﷺ — أنه رسول</h3>
+  <p>نريد أن نعرف من هو <span class="sem-name sem-sahabi">رسول الله ﷺ</span>: خير البشر أجمعين، خاتم المرسلين، سيد الأولين والآخرين؛ أعظم شخصية سارت على الأرض منذ بدء الخلق إلى يوم القيامة، جديرة تمامًا بالدراسة. وهناك أشياء كثيرة سنعرفها عنه في هذه المجموعة والمجموعات التالية، لكن هناك شيئًا مهمًّا نضعه في أذهاننا بوضوح عند كل موقف: <strong>أهم شيء في حياته ﷺ أنه رسول</strong>. رسول من عند من؟ <strong>من عند رب العالمين</strong>؛ فاقعد وفكّر في هذه الكلمة قليلًا.</p>
+  <div class="argument">
+    <div class="ar"><div class="al">الدعوى</div><div class="av"><span class="sem-name sem-sahabi">رسول الله ﷺ</span> في حقيقته <strong>ناقل عن رب العزة</strong> سبحانه.</div></div>
+    <div class="ar"><div class="al">السبب</div><div class="av">شاء الله ألا يكلّم عباده في الدنيا كفاحًا، وأبقى ذلك جزاءً ونعيمًا لمن دخل الجنة، وشاء أن يخاطبهم عن طريق رسول من البشر، واختار من كل الخلق محمدًا ﷺ ليبلّغ الناس عنه سبحانه.</div></div>
+    <div class="ar"><div class="al">الدليل</div><div class="av"><span><span class="sem-aya">﴿وَمَا يَنطِقُ عَنِ الْهَوَىٰ ۝ إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ﴾</span></span> [النجم: 3–4]</div></div>
+    <div class="ar"><div class="al">النتيجة</div><div class="av">على هذا القدر من الأهمية يجب أن يؤخذ حديثه ﷺ، وعلى هذا القدر من العظمة يجب أن تؤخذ سيرته؛ فهي <strong>النموذج العملي التطبيقي الذي رسمه الله لخلقه كي يقتدوا به ويقلّدوه</strong>.</div></div>
+  </div>
+  <p>السيرة هي <strong>«الكتالوج»</strong> بتاعنا نحن المؤمنين؛ هي <strong>الدليل في الصحراء</strong> لمن تاه فيها ويريد أن يصل، وهي <strong>البوصلة في البحر</strong>؛ ومن غير الدليل والبوصلة والسيرة نهلك لا محالة. <strong>لو ثبت أن <span class="sem-name sem-sahabi">رسول الله ﷺ</span> فعل فعلًا ما فهو ما أراده الله منا</strong>.</p>
+  <div class="box fixb"><span class="tag">تصحيح تصوّر</span><div><strong>حتى النوافل ليست من اختراع <span class="sem-name sem-sahabi">الرسول ﷺ</span>.</strong> بعض الناس يظن أن الفرض — كالظهر أربع ركعات — هو وحده ما أوحى به الله، ثم إن <span class="sem-name sem-sahabi">الرسول ﷺ</span> اجتهادًا منه وتطوعًا جعل ركعتين قبل وركعتين بعد، أو أربعًا قبل وأربعًا بعد. والأمر ليس كذلك: <strong>الله شرع فرض الظهر أربعًا، وشرع أيضًا السنة أو النافلة قبله وبعده</strong>، لكنه جعل هذه فرضًا وهذه نافلة. وكل شيء في الآخر مردّه إلى الله سبحانه.</div></div>
+  <p>وحتى لو اختار <span class="sem-name sem-sahabi">رسول الله ﷺ</span> في حدث ما <strong>الاختيار الأقل درجة</strong> من غيره، ينزل الوحي فيعدّل المسار، ويختار له الاختيار الأصوب الأكمل الذي يصلح لهذه الأمة في زمانه وإلى يوم القيامة. فدراسة السيرة من هذا المنظور تعطيها قدرًا عظيمًا جدًّا: نحن لا ندرس أي شخصية، بل <strong>رسولًا من رب العالمين، وخير الرسل وخاتم النبيين</strong>؛ <strong>نتعامل مع وحي من رب العالمين</strong>.</p>
+
+  <h3 id="t-q3">القاعدة الثالثة: أن نتعلّم كيف نحب <span class="sem-name sem-sahabi">الرسول ﷺ</span></h3>
+  <p>حب <span class="sem-name sem-sahabi">الرسول ﷺ</span> يجب أن يفوق كل حب، <strong>فإن لم يحدث هذا الحب فهناك خلل في الإيمان</strong>. يقول ﷺ: «لا يؤمن أحدكم حتى يكون الله ورسوله أحب إليه مما سواهما»، ويقول في الحديث الآخر — وهو في <span class="sem-name sem-scholar">البخاري</span> ومسلم —: «لا يؤمن العبد حتى أكون أحب إليه من أهله وماله والناس أجمعين».</p>
+  <div class="box fixb"><span class="tag">تصحيح</span><div>اللفظ الأول «أن يكون الله ورسوله أحب إليه مما سواهما» معروف في الصحيحين من حديث <span class="sem-name sem-sahabi">أنس</span> رضي الله عنه في <strong>«ثلاث من كن فيه وجد حلاوة الإيمان»</strong>، لا بصيغة «لا يؤمن أحدكم». ومعناه في الأمر الذي استدل له الشيخ ثابت بالحديث الثاني.</div></div>
+  <div class="box story"><span class="tag">القصة</span><div>الحوار الذي دار بين <span class="sem-name sem-sahabi">رسول الله ﷺ</span> و<strong><span class="sem-name sem-sahabi">عمر بن الخطاب</span></strong> رضي الله عنه، وجاء في صحيح <span class="sem-name sem-scholar">البخاري</span>: قال <span class="sem-name sem-sahabi">عمر</span>: <strong>يا رسول الله، لأنت أحبّ إليّ من كل شيء إلا نفسي</strong>. فقال ﷺ: <strong>«لا، والذي نفسي بيده، حتى أكون أحبّ إليك من نفسك»</strong>. فقال <span class="sem-name sem-sahabi">عمر</span>: <strong>فإنك الآن والله أحب إليّ من نفسي</strong>. فقال ﷺ: <strong>«الآن يا عمر»</strong>: الآن اكتمل الإيمان، الآن اكتمل الصدق مع الله عز وجل.</div></div>
+  <p>وكلنا نحب أنفسنا حبًّا شديدًا جدًّا؛ فقف وقفة صادقة كما وقف سيدنا <span class="sem-name sem-sahabi">عمر</span> مع نفسه، وراجع نفسك: <strong>هل تقدّم أحكام <span class="sem-name sem-sahabi">رسول الله ﷺ</span> في كل نقطة من نقاط حياتك؟ أم أن حبك حب سطحي، تقدّم حب أشياء كثيرة على حبه ﷺ؟</strong></p>
+  <p>ولن تكون صادقًا مع الله في اتباعه ومحبته إلا باتباع <span class="sem-name sem-sahabi">رسول الله ﷺ</span>:</p>
+  <blockquote class="q"><span class="sem-aya">﴿قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ﴾</span> <span class="ref">[آل عمران: 31]</span></blockquote>
+  <h4 id="t-maarifa">المعرفة تولّد الحب</h4>
+  <div class="chain"><span>معرفة دقائق حياته</span><i>←</i><span>حب أعمق</span><i>←</i><span>إيمان أزيد</span></div>
+  <p>دراسة السيرة تعين على حبه ﷺ، وحبه قضية محورية في إيمان العبد. <strong>التعرّف السطحي على شخصية ما لا يولّد حبًّا عميقًا</strong>؛ إنما التعرّف على دقائق الحياة، واكتشاف مواطن العظمة المختلفة في الشخصية، هو الذي يولّد الحب في القلب. ولا يحسب الشيخ إنسانًا صاحب فطرة سليمة يقرأ أو يسمع عن <span class="sem-name sem-sahabi">رسول الله ﷺ</span> ولا يحبه. <strong>وكلما عرفته أكثر أحببته أكثر، وكلما أحببته أكثر ازداد إيمانك</strong>؛ علاقة تفاعلية في غاية الأهمية.</p>
+  <h4 id="t-ijrib">جرّب: ضع إصبعك على أي موقف</h4>
+  <p>ضع إصبعك بصورة عشوائية على أي موقف من مواقف حياته منذ وُلد إلى أن مات ﷺ: اقرأ عن معاملاته في بيته مع زوجته ومع بناته، ومع أصحابه، وحتى مع أعدائه؛ اقرأ عن جهاده وأي غزوة قادها، وعن صدقه وأمانته وشجاعته وتقواه وعبادته وقضائه وسياسته؛ اقرأ عن المعاهدات التي عقدها، وعن الطائف، وعن الهجرة، وعن بدر، وعن أحد، وعن فتح مكة؛ <strong>وستحبه حبًّا عميقًا</strong>.</p>
+  <p>وقد عدّ الله عز وجل محمدًا ﷺ <strong>نعمة ومنّة على الخلق</strong>؛ ففكّر في معنى هذه الكلمة:</p>
+  <blockquote class="q"><span class="sem-aya">﴿لَقَدْ مَنَّ اللَّهُ عَلَى الْمُؤْمِنِينَ إِذْ بَعَثَ فِيهِمْ رَسُولًا مِّنْ أَنفُسِهِمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِن كَانُوا مِن قَبْلُ لَفِي ضَلَالٍ مُّبِينٍ﴾</span> <span class="ref">[آل عمران: 164]</span></blockquote>
+  <p>فركّز في كل حدث على أن تزرع هذا الحب في قلبك على قدر ما تستطيع، وإلا لا تنجو؛ قال الله تعالى:</p>
+  <blockquote class="q"><span class="sem-aya">﴿قُلْ إِن كَانَ آبَاؤُكُمْ وَأَبْنَاؤُكُمْ وَإِخْوَانُكُمْ وَأَزْوَاجُكُمْ وَعَشِيرَتُكُمْ وَأَمْوَالٌ اقْتَرَفْتُمُوهَا وَتِجَارَةٌ تَخْشَوْنَ كَسَادَهَا وَمَسَاكِنُ تَرْضَوْنَهَا أَحَبَّ إِلَيْكُم مِّنَ اللَّهِ وَرَسُولِهِ وَجِهَادٍ فِي سَبِيلِهِ فَتَرَبَّصُوا حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ ۗ وَاللَّهُ لَا يَهْدِي الْقَوْمَ الْفَاسِقِينَ﴾</span> <span class="ref">[التوبة: 24]</span></blockquote>
+  <p>فالمسألة ليست ارتفاعًا في قدر الإيمان فقط، بل <strong>تهديد بأن تكون من الفاسقين</strong>.</p>
+
+  <h3 id="t-q4">القاعدة الرابعة: أن نتعلّم الحكمة</h3>
+  <div class="box def"><span class="tag">التعريف</span><div><strong>الحكمة:</strong> أن تعرف كيف تضع الأمر في نصابه، وكيف تفضّل رأيًا على رأي آخر. وحياة <span class="sem-name sem-sahabi">رسول الله ﷺ</span> هي الحكمة بعينها: <strong>إذا اختار رأيًا فهو الرأي الحكيم، وإذا فعل فعلًا فهو الفعل الحكيم</strong>؛ فدراسة السيرة تعلّمنا الحكمة في أرقى صورها.</div></div>
+  <p>ومن أمثلتها <strong>حكمته في امتلاك القلوب</strong> (فنّ امتلاك القلوب): كيف كسب ﷺ قلوب الناس الذين تعامل معهم؛ لم يكن يملك قلوب أصدقائه فقط، بل كان يملك قلوب أعدائه أيضًا. وقد فصّل الشيخ فيها في اثنتي عشرة محاضرة سابقة، فلم يُعدها لضيق الوقت.</p>
+
+  <h4 id="t-marhaliyya">حكمة المرحلية (فقه الواقع)</h4>
+  <p>قال الشيخ: ركّز معي، هذه الحكمة اسمها <strong>حكمة المرحلية</strong>، أي الاعتراف بما يسمى <strong>فقه الواقع</strong>؛ وهذا الكلام في منتهى الأهمية.</p>
+  <div class="struct-cap">الأطراف: موقف في زمن / موقف يقابله في زمن آخر</div>
+  <div class="cmp">
+    <div class="cmp-row"><div class="cmp-h">في زمن</div><div class="cmp-h">وفي زمن آخر</div></div>
+    <div class="cmp-row"><div class="cmp-c">طاف ﷺ حول الكعبة <strong>ثلاث عشرة سنة</strong> وفيها <strong>ثلاثمئة وستون صنمًا</strong>، وما رفع معولًا ليكسر صنمًا.</div><div class="cmp-c">لا يقبل بوجود صنم واحد في جزيرة العرب: لما فتح مكة كسّر الأصنام، وبعث من يهدم أصنام ما حولها.</div></div>
+    <div class="cmp-row"><div class="cmp-c">عاش في مكة ثلاث عشرة سنة وفيها <strong>الرايات الحمر</strong> — المعلّقة على خيام الزانيات تعلن عن أنفسهن —، وما كسر أو حطّم خيمة منها.</div><div class="cmp-c">لا يتنازل عن إقامة الحد على امرأة واحدة زنت: <strong><span class="sem-name sem-sahabi">الغامدية</span></strong>؛ أصرّ ﷺ على إقامة الحد عليها لأنها زنت.</div></div>
+    <div class="cmp-row"><div class="cmp-c">في زمن يعاهد اليهود.</div><div class="cmp-c">وفي زمن بعده يحارب اليهود.</div></div>
+    <div class="cmp-row"><div class="cmp-c">يمرّ على <strong><span class="sem-name sem-sahabi">آل ياسر</span></strong> — <span class="sem-name sem-sahabi">ياسر</span> و<span class="sem-name sem-sahabi">سمية</span> و<span class="sem-name sem-sahabi">عمار</span> — وهم يعذَّبون عذابًا شديدًا أدّى إلى قتل <span class="sem-name sem-sahabi">ياسر</span> و<span class="sem-name sem-sahabi">سمية</span> رضي الله عنهما، فيكتفي بقوله: <strong>«صبرًا آل ياسر، فإن موعدكم الجنة»</strong>. لم يرفع سيفًا ليدفع <span class="sem-name">أبا جهل</span> الذي كان يعذبهما، ولم يأمر أحدًا من شبابه الأقوياء — <span class="sem-name sem-sahabi">الزبير بن العوام</span>، و<span class="sem-name sem-sahabi">سعد بن أبي وقاص</span>، وسائر الفرسان الأشداء — بقتل <span class="sem-name">أبي جهل</span> أو <span class="sem-name">أبي سفيان</span> أو <span class="sem-name">أبي لهب</span>، مع وجود مبررات كثيرة كأن يقال: لتمشي الدعوة في مكة.</div><div class="cmp-c">في يوم آخر سيّر جيشًا كاملًا لحرب يهود <strong><span class="sem-name">بني قينقاع</span></strong> لقتل رجل مسلم واحد بعد كشف عورة امرأة مسلمة واحدة. وسيّر جيشًا لحرب <strong>الروم</strong> — دولة في منتهى الضخامة في ذلك الزمن — لقتل رجلين من المسلمين فقط.</div></div>
+  </div>
+  <div class="box fixb"><span class="tag">تصحيح</span><div>ذكر الشيخ أنه ﷺ بعد فتح مكة «بعث سيدنا خالدًا إلى الطائف يكسر الأصنام». والمعروف في كتب السيرة أنه بعث <strong><span class="sem-name sem-sahabi">خالد بن الوليد</span></strong> لهدم <strong>العُزّى</strong> بنخلة، وأن <strong>اللات</strong> بالطائف هدمها <strong><span class="sem-name sem-sahabi">المغيرة بن شعبة</span></strong> و<span class="sem-name">أبو سفيان</span> بعد إسلام ثقيف. والقاعدة التي استدل لها الشيخ — أنه ﷺ لم يقبل بعد الفتح بصنم في الجزيرة — صحيحة بهذا البيان.</div></div>
+  <div class="box key"><span class="tag">القاعدة</span><div>هذا وضع وذاك وضع؛ <strong>فلا يصح أن تقول: <span class="sem-name sem-sahabi">الرسول ﷺ</span> فعل كذا في يوم كذا أو سنة كذا، دون دراسة الملابسات والظروف التي كانت حول الموقف</strong>. لا تقل: أعاهد اليهود، دون أن تدرس الظروف التي كانت حول المعاهدة في زمانه ﷺ؛ فجائز أن يكون هذا وقت حرب ولا تصح المعاهدة، وجائز أن يكون وقت معاهدة ولا تصح الحرب. ولن نعرف ذلك إلا بدراسة السيرة. <strong>الحكمة: اختيار القرار المناسب في الوقت المناسب.</strong></div></div>
+  <div class="struct-cap">المراحل التي ذكرها الشيخ في القتال</div>
+  <div class="chain"><span>يومًا يكفّ يده عن القتال</span><i>←</i><span>ويومًا يقاتل من قاتله</span><i>←</i><span>ويومًا يقاتل كل الكفار</span></div>
+  <p>مكة زمن، وأول العهد في المدينة غير آخره، وغزوة بدر غير غزوة أحد. <strong>فانتبه وأنت تدرس كل موقف للظروف المحيطة به</strong>؛ إن فعلت ذلك فهمت ما يسمى فقه الواقع أو حكمة المرحلية في حياة <span class="sem-name sem-sahabi">رسول الله ﷺ</span>.</p>
+
+  <h4 id="t-tadarruj">حكمة التدرّج</h4>
+  <p>ومن حكمته ﷺ في غاية الأهمية <strong>حكمة التدرّج</strong>: التدرج في التربية، والتدرج في تغيير المنكر. فقد رأينا كيف حُرّم <strong>الخمر بالتدرّج</strong> لا مرة واحدة يمتنع فيها الناس عنه، و<strong>التدرج في تحريم الربا</strong>، و<strong>التدرج في أمر الناس بالجهاد</strong> في سبيل الله. كل ذلك أخذ مراحل طويلة، <strong>وكل مرحلة نصل إليها نبني عليها مرحلة أخرى</strong>.</p>
+
+  <h4 id="t-wasatiyya">حكمة الوسطية</h4>
+  <p>ومن حكمته الرائعة <strong>حكمة الوسطية</strong>: <span class="sem-aya">﴿وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا﴾</span> — لا إفراط ولا تفريط. فما تعريف الإفراط وما تعريف التفريط في كل جزئية من جزئيات الحياة؟ أنت لك تعريف، وأنا لي تعريف، وثالث له تعريف ثالث. فما المقياس؟ <strong>المقياس سيرة <span class="sem-name sem-sahabi">الرسول ﷺ</span></strong>:</p>
+  <div class="struct-cap">أمثلة التوازن التي ذكرها الشيخ</div>
+  <div class="argument">
+    <div class="ar"><div class="al">الزواج</div><div class="av">يأمر بالزواج ويحضّ عليه ويتزوج ﷺ، ومع ذلك لا يُلهيه الزواج عن الجهاد في سبيل الله، ولا عن النفقة في سبيل الله، ولا عن الدعوة إلى الله.</div></div>
+    <div class="ar"><div class="al">العمل</div><div class="av">العمل في أعمال الدنيا العامة — طبيبًا أو مهندسًا أو عاملًا أو فلاحًا — يأمر به ﷺ ويبارك اليد الخشنة من كثرة العمل، ولكن دون إفراط في العمل حتى لا يضيع حق الله، وحق العباد، وحق الأهل، وحق الأمة.</div></div>
+    <div class="ar"><div class="al">الطعام</div><div class="av">كان لا يوقد في بيته النار ثلاثة أهلّة في شهرين، لكن إذا حضر الطعام أكل من أطيابه ﷺ.</div></div>
+    <div class="ar"><div class="al">العبادة</div><div class="av">كان يصلّي وينام، ويصوم ويفطر.</div></div>
+  </div>
+  <p>فالوسطية منهج عملي واقعي للأمة تراه واضحًا تمامًا في سيرته ﷺ.</p>
+
+  <h4 id="t-jam">جمع القواعد الأربع</h4>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div>نفهم أن الموقف قد يكون <strong>موقفًا تشريعيًّا</strong>، وللعلماء دور كبير في استنباط الأحكام من مواقف السيرة.</div></div>
+    <div class="ns"><b>٢</b><div>ندرك أنه <strong>رسول لا يخطو خطوة إلا بوحي أو بتعديل من الوحي</strong>.</div></div>
+    <div class="ns"><b>٣</b><div>نتعلّم <strong>كيف نحبه ﷺ</strong> من كل موقف من مواقف حياته.</div></div>
+    <div class="ns"><b>٤</b><div>نتعلّم <strong>الحكمة</strong> في اختياره للآراء والأفعال من أول السيرة إلى آخرها.</div></div>
   </div>
 
-  <h3>القاعدة الثالثة: تعلُّم كيف نحب النبي صلى الله عليه وسلم</h3>
-  <p>يستشهد المحاضر بالحوار المشهور بين عمر بن الخطاب رضي الله عنه والنبي صلى الله عليه وسلم حول معنى المحبة الكاملة.</p>
-  <div class="quote-block">
-    قال عمر بن الخطاب رضي الله عنه: «يا رسول الله، لأنت أحبّ إليّ من كل شيء إلا من نفسي». فقال صلى الله عليه وسلم: «لَا، وَالَّذِي نَفْسِي بِيَدِهِ، حَتَّى أَكُونَ أَحَبَّ إِلَيْكَ مِنْ نَفْسِكَ». فقال عمر: «فَإِنَّهُ الْآنَ وَاللَّهِ لَأَنْتَ أَحَبُّ إِلَيَّ مِنْ نَفْسِي». فقال صلى الله عليه وسلم: «الْآنَ يَا عُمَرُ».
-    <span class="source">— رواه البخاري</span>
-  </div>
-  <div class="key-point">دراسة تفاصيل السيرة، لا مجرد التعرف السطحي عليها، هي ما يولّد المحبة الحقيقية في القلب — وكلما ازداد المرء معرفة بالنبي صلى الله عليه وسلم، ازداد حبًا له.</div>
-  <div class="evidence-block">
-    <span class="label">دليل ربط المحبة بالإيمان</span>
-    قال تعالى: «قُلْ إِن كَانَ آبَاؤُكُمْ وَأَبْنَاؤُكُمْ... أَحَبَّ إِلَيْكُم مِّنَ اللَّهِ وَرَسُولِهِ... فَتَرَبَّصُوا حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ ۗ وَاللَّهُ لَا يَهْدِي الْقَوْمَ الْفَاسِقِينَ».
-  </div>
-
-  <h3>القاعدة الرابعة: تعلُّم الحكمة من خلال جزئيات السيرة</h3>
-  <p>يذكر المحاضر عدة صور للحكمة النبوية التي تُستخلص من دراسة السيرة:</p>
-
-  <table class="comparison-table" style="width:100%;border-collapse:collapse;margin:16px 0;">
-    <thead>
-      <tr style="background:var(--cream-2);">
-        <th style="padding:10px;border:1px solid var(--border);text-align:right;">نوع الحكمة</th>
-        <th style="padding:10px;border:1px solid var(--border);text-align:right;">الشاهد من السيرة</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding:10px;border:1px solid var(--border);">فقه الواقع / الحكمة المرحلية</td>
-        <td style="padding:10px;border:1px solid var(--border);">كفّ اليد عن القتال في فترة، والقتال في فترة أخرى، بحسب الظروف والملابسات المحيطة بكل مرحلة</td>
-      </tr>
-      <tr>
-        <td style="padding:10px;border:1px solid var(--border);">حكمة التدرج</td>
-        <td style="padding:10px;border:1px solid var(--border);">تحريم الخمر والربا على مراحل، لا دفعة واحدة، لتثبيت التغيير في المجتمع</td>
-      </tr>
-      <tr>
-        <td style="padding:10px;border:1px solid var(--border);">حكمة الوسطية</td>
-        <td style="padding:10px;border:1px solid var(--border);">التوازن بين العمل والعبادة والزواج والجهاد دون إفراط في جانب على حساب آخر</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <div class="example-box">
-    <span class="label">مثال على حكمة الوسطية</span>
-    كان النبي صلى الله عليه وسلم يعمل حتى تشقّقت يداه من العمل، لكنه لم يفرط في العمل على حساب حق الله وحق الأهل؛ وكان يصوم ويفطر، ويصلي وينام، فلا إفراط ولا تفريط في أي جانب من جوانب حياته.
-  </div>
-
-  <div class="warning-box">
-    <span class="label">مثال مقابل يبيّن فقه الواقع</span>
-    يذكر المحاضر مقارنة بين موقفين متباينين تمامًا: صبر النبي صلى الله عليه وسلم على تعذيب ياسر وسمية رضي الله عنهما بقوله فقط «صَبْرًا آلَ يَاسِرٍ فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ» دون رد فعل عسكري فوري في تلك المرحلة المبكرة، مقارنة بردة الفعل الحازمة في مراحل لاحقة من الدعوة — ليبيّن أن التصرف كان محكومًا بفقه المرحلة لا برد الفعل الآني.
-  </div>
+  <div class="qz" data-section="s6"></div>
+  <div class="sum"><div class="st">خلاصة القسم السادس</div><ul>
+    <li>عند كل حدث تُطبَّق أربع قواعد: التشريع، والرسالة، والمحبة، والحكمة.</li>
+    <li>السنة قول أو فعل أو تقرير، والمصدر الثاني للتشريع بلا جدال، ولا تُفهم إلا بالسيرة، ولا يُفهم القرآن إلا بها؛ ومنكرها تنبّأ به ﷺ في حديث الأريكة.</li>
+    <li>أهم شيء في شخصيته ﷺ أنه رسول ناقل عن ربه، حتى النوافل وحي، وما ثبت أنه فعله فهو مراد الله.</li>
+    <li>حبه ﷺ فوق كل حب حتى النفس، والمعرفة بدقائق حياته تولّد الحب، والحب يزيد الإيمان.</li>
+    <li>الحكمة وضع الأمر في نصابه: المرحلية (لا استدلال بفعل دون ظروفه)، والتدرج، والوسطية ومقياسها السيرة.</li>
+  </ul></div>
 </section>
 
-<section id="s7">
-  <h2>٧. أهم المراجع المعتمدة</h2>
-  <p>يذكر المحاضر أن هناك آلاف الكتب التي أُلّفت عن السيرة النبوية، ويحدد أهم المراجع التي اعتمد عليها في هذه السلسلة:</p>
+<!-- ==================== 7. المراجع والسياسة ==================== -->
+<section class="part p7" id="s7">
+  <div class="sec-head"><div class="num">٧</div><div><small>القسم السابع — ختام المقدمة</small><h2>مراجع البحث وسياسة المجموعة</h2></div></div>
 
-  <h3>كتب التفسير</h3>
-  <ul class="refs-list">
-    <li>تفسير القرآن العظيم — ابن كثير</li>
-    <li>الجامع لأحكام القرآن — القرطبي</li>
-    <li>في ظلال القرآن — سيد قطب</li>
-  </ul>
-
-  <h3>كتب الحديث وشروحه</h3>
-  <ul class="refs-list">
-    <li>صحيح البخاري وشرحه فتح الباري — ابن حجر العسقلاني</li>
-    <li>صحيح مسلم وشرحه — النووي</li>
-    <li>سنن الترمذي وأبي داود والنسائي وابن ماجه</li>
-    <li>مسند الإمام أحمد بن حنبل</li>
-  </ul>
-
-  <h3>كتب السيرة المتخصصة</h3>
-  <ul class="refs-list">
-    <li>سيرة ابن هشام (نسخة محققة: صحيح سيرة ابن هشام - مجدي فتحي السيد)</li>
-    <li>صحيح السيرة النبوية — إبراهيم العلي</li>
-    <li>زاد المعاد في هدي خير العباد — ابن القيم</li>
-    <li>السيرة النبوية — ابن كثير</li>
-    <li>الرحيق المختوم — المباركفوري</li>
-    <li>السيرة النبوية — علي الصلابي</li>
-    <li>الأساس في السنة — سعيد حوى</li>
-    <li>فقه السيرة — محمد الغزالي / البوطي</li>
-    <li>السيرة النبوية دروس وعبر — مصطفى السباعي</li>
-    <li>سبل الهدى والرشاد — الصالحي الشامي (موسوعة من 12 مجلدًا)</li>
-    <li>موسوعة السيرة النبوية — حمزة النشرتي وآخرون</li>
-    <li>دراسة في السيرة — عماد الدين خليل</li>
-    <li>شعاع من السيرة النبوية — عبد الحميد الراجحي</li>
-  </ul>
-
-  <div class="warning-box">
-    <span class="label">تنبيه مهم من المحاضر بخصوص سيرة ابن هشام</span>
-    يحذّر المحاضر من أن كتاب سيرة ابن هشام الأصلي يحتوي على أحداث كثيرة غير موثقة، ولذلك ينصح بالرجوع إلى النسخة المحققة منه بدلًا من الأصل مباشرة.
+  <h3 id="t-maraji">المراجع التي رجع إليها الشيخ</h3>
+  <p>كثير من الإخوة يسألون عن المراجع الموثقة المعتمدة لدراسة السيرة. والمراجع كثيرة جدًّا؛ <strong>آلاف من الكتب</strong> بلا مبالغة كُتبت عن <span class="sem-name sem-sahabi">رسول الله ﷺ</span> وسيرته وصحابته وحياته. لكن أهم ما رجع إليه الشيخ في هذا البحث:</p>
+  <div class="refs-list">
+    <div class="rg"><b>١. القرآن الكريم وتفاسيره (المرجع الأول والهام جدًّا)</b><div>«تفسير القرآن العظيم» ل<span class="sem-name sem-scholar">ابن كثير</span> · «الجامع لأحكام القرآن» للإمام <span class="sem-name sem-scholar">القرطبي</span> · «في ظلال القرآن» ل<span class="sem-name sem-scholar">سيد قطب</span>.</div></div>
+    <div class="rg"><b>٢. كتب الأحاديث وشروحها (يغفل عنها كثيرون في دراسة السيرة)</b><div>«صحيح البخاري» وشرحه «فتح الباري» ل<span class="sem-name sem-scholar">ابن حجر العسقلاني</span> · «صحيح مسلم» وشرح <span class="sem-name sem-scholar">النووي</span> · <span class="sem-name sem-scholar">الترمذي</span>، و<span class="sem-name sem-scholar">أبو داود</span>، و<span class="sem-name sem-scholar">النسائي</span>، و<span class="sem-name sem-scholar">ابن ماجه</span> · «مسند الإمام أحمد بن حنبل».</div></div>
+    <div class="rg"><b>٣. كتب السيرة</b><div>«سيرة ابن هشام» · «صحيح سيرة ابن هشام» ل<span class="sem-name sem-scholar">مجدي فتحي السيد</span> · «صحيح السيرة النبوية» ل<span class="sem-name sem-scholar">إبراهيم العلي</span> · «زاد المعاد في هدي خير العباد» ل<span class="sem-name sem-scholar">ابن القيم</span> · «السيرة النبوية» ل<span class="sem-name sem-scholar">ابن كثير</span> · «الرحيق المختوم» للمباركفوري · «السيرة النبوية» للصلابي · «الأساس في السنة» ل<span class="sem-name sem-scholar">سعيد حوّى</span> · «فقه السيرة» للبوطي · «فقه السيرة» للغزالي · «المنهج الحركي للسيرة النبوية» ل<span class="sem-name sem-scholar">منير الغضبان</span> · «السيرة النبوية: دروس وعبر» ل<span class="sem-name sem-scholar">مصطفى السباعي</span> · «سبل الهدى والرشاد في سيرة خير العباد» للصالحي الشامي · «موسوعة السيرة النبوية» ل<span class="sem-name sem-scholar">حمزة النشرتي</span> وآخرين · «دراسة في السيرة» ل<span class="sem-name sem-scholar">عماد الدين خليل</span> · «شعاع من السيرة النبوية» ل<span class="sem-name sem-scholar">راجح عبد الحميد</span>.</div></div>
+    <div class="rg"><b>٤. كتب أخرى</b><div>كتب عن الصحابة، وعن التاريخ عامة، وفي بعض الأحداث كتب الفقه أو العقيدة أو التزكية والأخلاق.</div></div>
   </div>
-</section>
-
-<section id="s8">
-  <h2>٨. منهج المحاضِر في العرض</h2>
-  <p>يختم المحاضر مقدمته ببيان سياستين أساسيتين سيلتزم بهما طوال السلسلة:</p>
-
-  <div class="rules-grid">
-    <div class="rule-card">
-      <span class="num">١</span>
-      <h4>الالتزام بالصحيح قدر المستطاع</h4>
-      <p>حتى لو كانت بعض الروايات الأخرى أكثر تشويقًا أو جاذبية في السياق، لن يعتمد عليها لأنها تُضعف قواعد بناء الأمة إذا لم تكن ثابتة.</p>
-    </div>
-    <div class="rule-card">
-      <span class="num">٢</span>
-      <h4>التركيز على القواعد لا الاستقصاء</h4>
-      <p>بدلًا من تناول السيرة من زاوية واحدة (الأخلاق، أو الإعجاز، أو الجانب الفكري فقط)، سيركّز على استنباط القواعد التي تلامس واقعنا المعاصر وتخدم بناء الأمة.</p>
-    </div>
+  <div class="struct-cap">ملاحظات الشيخ على بعض المراجع</div>
+  <div class="argument">
+    <div class="ar"><div class="al"><span class="sem-name sem-scholar">ابن هشام</span> و<span class="sem-name sem-scholar">ابن إسحاق</span></div><div class="av"><span class="sem-name sem-scholar">ابن هشام</span> نقل معظم النقل عن <span class="sem-name sem-scholar">ابن إسحاق</span>، لكن كتاب <span class="sem-name sem-scholar">ابن إسحاق</span> رحمه الله <strong>ضاع</strong> وليس بين أيدينا الآن، فالذي بقي هو سيرة <span class="sem-name sem-scholar">ابن هشام</span>. <strong>وفيه أحداث كثيرة غير موثقة</strong>؛ فلا بد أن تدرس كتابًا محقَّقًا، مثل «صحيح سيرة ابن هشام» ل<span class="sem-name sem-scholar">مجدي فتحي السيد</span>، وهو كتاب طيب.</div></div>
+    <div class="ar"><div class="al">الأساس في السنة</div><div class="av">كتاب كبير في أربعة مجلدات، لكنه رائع.</div></div>
+    <div class="ar"><div class="al">دروس وعبر</div><div class="av">كتاب صغير، لكن فيه معلومات هامة.</div></div>
+    <div class="ar"><div class="al">سبل الهدى والرشاد</div><div class="av">موسوعة ضخمة للإمام <span class="sem-name sem-scholar">محمد بن يوسف الصالحي الشامي</span> من علماء القرن العاشر الهجري، في اثني عشر مجلدًا كبيرًا، كل مجلد نحو ثمانمئة صفحة من القطع الكبير؛ ليس شرطًا أن يرجع إليها كل الناس، لكن فيها خيرًا كثيرًا وعلمًا.</div></div>
+    <div class="ar"><div class="al">موسوعة النشرتي</div><div class="av">موسوعة في عشرة أجزاء.</div></div>
   </div>
 
-  <div class="key-point">يعلن المحاضر أن المحاضرة القادمة ستبدأ من بعثة النبي صلى الله عليه وسلم مباشرة، وليس من مولده، لأن التركيز سينصبّ على الأحداث ذات الدلالة التشريعية، والتي لم تبدأ إلا بالبعثة. وستتناول المحاضرة القادمة وضع العالم (الجزيرة العربية، الروم، فارس، الهند، الحبشة، أوروبا) قُبيل البعثة، للمقارنة بين حال العالم حينها وحاله اليوم.</div>
+  <h3 id="t-siyasa">السياسة العامة للمجموعة</h3>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div><strong>نتحرّى الصحيح قدر المستطاع.</strong> هناك أحداث كثيرة شيّقة وغريبة وجميلة في السياق لكنها ليست صحيحة، فلن نعتمد عليها، لأننا نستخرج قواعد هامة لبناء الأمة فلا بد أن نعتمد على الصحيح.</div></div>
+    <div class="ns"><b>٢</b><div><strong>التركيز على استنباط قواعد بناء الأمة.</strong> كثير من العلماء يتناولون السيرة من جانب معين: الخُلقي، أو الفقهي، أو جوانب الإعجاز. وهذه المجموعة تركّز على استنباط القواعد الهامة في بناء الأمة، وعلى الأحداث التي تشبه واقعنا المعاصر. فقد نُسهب في تحليل حدث يظنه البعض صغيرًا، ولا نركّز على حدث يراه البعض كبيرًا؛ لا تقليلًا منه — حاشا لله — ولكن لأن للمجموعة منظورًا معيّنًا.</div></div>
+  </div>
+
+  <h3 id="t-qadim">الخيط التالي</h3>
+  <div class="next"><b>الخيط التالي:</b> سنبدأ التعليق على أحداث السيرة <strong>من بعثة <span class="sem-name sem-sahabi">رسول الله ﷺ</span> لا من ميلاده</strong>، لأن التركيز على الأحداث الهامة في التشريع، والتشريع لم يبدأ إلا بالبعثة. وفي المحاضرة القادمة: <strong>وضع العالم بأسره قبل البعثة</strong> — في الجزيرة العربية، وفارس، والروم، والهند، والحبشة، وأوروبا — لنعرف قيمة النور الذي جاء به ﷺ إلى هذه الظلمات الواسعة، وفي آخرها مقارنة بين ذلك الوضع ووضعنا الآن، لنعلم أن العالم الآن في أشد الاحتياج إلى دين الإسلام كما كان يحتاجه زمن البعثة.</div>
+
+  <div class="qz" data-section="s7"></div>
+  <div class="sum"><div class="st">خلاصة القسم السابع</div><ul>
+    <li>أهم المراجع: القرآن وتفاسيره، ثم كتب الحديث وشروحها، ثم كتب السيرة، ثم كتب الصحابة والتاريخ والفقه والعقيدة والتزكية.</li>
+    <li>سيرة <span class="sem-name sem-scholar">ابن هشام</span> أكثرها نقل عن <span class="sem-name sem-scholar">ابن إسحاق</span> الذي ضاع كتابه، وفيها أحداث غير موثقة، فيُدرس كتاب محقَّق.</li>
+    <li>سياسة المجموعة: تحرّي الصحيح، والتركيز على قواعد بناء الأمة وما يشبه واقعنا.</li>
+    <li>البداية من البعثة لا من الميلاد، والمحاضرة القادمة عن حال العالم قبل البعثة.</li>
+  </ul></div>
 </section>
 
 </main>
-
-<div class="anki-btn-wrap">
-  <button class="btn-anki" onclick="downloadAnkiDeck()">🗂️ حمّل بطاقات أنكي</button>
-</div>
-
-<footer>
-  <p>اللهم صلِّ وسلم وبارك على سيدنا محمد، وعلى آله وصحبه أجمعين</p>
-  <p class="small">مع تحيات النور للإنتاج الإعلامي والتوزيع — المحاضرة الأولى من سلسلة السيرة النبوية</p>
-</footer>
-
+<!-- الخريطة الذهنية الختامية (7-هـ/ج-ب) — خارج منطقة الهايلايت -->
+<div class="cmap" id="cmap"><div class="cm-h">الخريطة الذهنية للمحاضرة</div><div class="cm-sub">خريطة منطقية من اليمين إلى اليسار: اضغط على أي عنوان يظهر شرحه ومثاله، وعلى الرقم الذي بجواره لطيّ الفرع أو فتحه. للتكبير: Ctrl مع عجلة الماوس، أو إصبعان على الهاتف. جرّب أن تطوي الفروع وتتذكّر ما تحتها قبل أن تفتحها.</div><div class="cm-frame" id="cm-frame"><iframe src="../mindmap.html?id=seerah_01&amp;embed=1" title="الخريطة الذهنية للمحاضرة" loading="lazy"></iframe><button type="button" class="cm-touch" id="cm-touch">👆 اضغط هنا لتحريك الخريطة</button></div><div class="cm-tools"><a class="cm-full" href="../mindmap.html?id=seerah_01">⛶ افتح الخريطة بملء الشاشة</a></div></div>
+<!-- إضافات المحاضرة إلى التطبيق (ملحق السيرة 9) — خارج منطقة الهايلايت -->
+<div class="wrap"><div class="contrib" id="serra-contrib"><div class="ct-h">ما أضافته هذه المحاضرة إلى «سِفر السيرة»</div><div class="ct-body" id="ct-body"><div class="ct-g"><b>أحداث جديدة في الخط الزمني</b><div><a href="../index.html#ev=e81">تحريم الخمر على مراحل</a><a href="../index.html#ev=e82">إقامة الحد على الغامدية</a></div></div><div class="ct-g"><b>أحداث قائمة أُضيف لها مصدر أو سطر أو فائدة</b><div><a href="../index.html#ev=e39">الإسراء والمعراج</a><a href="../index.html#ev=e63">غزوة الخندق (الأحزاب)</a><a href="../index.html#ev=e38">عرض النفس على القبائل</a><a href="../index.html#ev=e27">تعذيب المستضعفين</a><a href="../index.html#ev=e58">إجلاء بني قينقاع</a><a href="../index.html#ev=e72">فتح مكة</a><a href="../index.html#ev=e51">صحيفة المدينة: أول وثيقة دستورية</a><a href="../index.html#ev=e55">السرايا الأولى والإذن بالقتال</a><a href="../index.html#ev=e68">الرسائل إلى الملوك</a><a href="../index.html#ev=e44">ليلة الهجرة وفراش عليّ</a><a href="../index.html#ev=e78">حجة الوداع</a></div></div><div class="ct-g"><b>شخصيات جديدة</b><div><a href="../index.html#p=irbad">العرباض بن سارية</a><a href="../index.html#p=ghamidiyya">الغامدية</a></div></div><div class="ct-g"><b>شخصيات أُضيفت لها معلومات</b><div><a href="../index.html#p=umar">عمر بن الخطاب</a></div></div><div class="ct-n">فوائد جديدة: 11 · هاشتاج جديد: منهج دراسة السيرة · كل إضافة تحمل شارة «📚 ورد في» تفتح موضعها في هذه المحاضرة.</div></div></div></div>
+<div id="anki"><div class="wrap"><div class="ah">بطاقات المراجعة</div><div class="asub">راجعها بعد يومين من دراسة الملف · اضغط البطاقة لإظهار الجواب · ← → للتنقل</div><div class="filters" id="filters"></div><div class="ak" id="ak" role="button" tabindex="0"><div class="deckcap" id="ak-deck"></div><div id="ak-front"></div><div class="ak-back" id="ak-back"></div><div class="hint">اضغط لإظهار الجواب</div></div><div class="ctrl"><button type="button" id="ak-next" aria-label="التالي">←</button><div class="counter" id="ak-counter"></div><button type="button" id="ak-prev" aria-label="السابق">→</button></div><button class="dl" type="button" id="ak-dl">⬇ تحميل ملف Anki (TSV)</button><div class="dl-note">عند الاستيراد: نوع الملاحظة «أساسي» فقط، واترك خانة «وسم كل الملحوظات» فارغة — لكل بطاقة رزمتها ووسمها.</div></div></div>
+<div class="wrap"><div class="ilm-nav-bar ilm-nav-bottom"><div class="inv-row"><span class="inv-disabled">لا سابق</span><a class="inv-link" href="../index.html#lessons"><span class="inv-day">⌂</span><span class="inv-ttl">دروس السيرة</span></a><a class="inv-link" href="02-مقدمة-ج2-من-الظلمات-إلى-النور.html"><span class="inv-day">التالي ←</span><span class="inv-ttl">مقدمة ج2: من الظلمات إلى النور</span></a></div></div></div>
+<footer><b>السيرة النبوية — المحاضرة 01: لماذا ندرس السيرة؟ وكيف ندرسها؟</b><br>المرحلة المكية — المحاضرة 01: مقدمة (1) · السيرة وبناء الأمة<br>ملف دراسي مبني على تفريغ المحاضرة — أُعدّ بمساعدة الذكاء الاصطناعي، ويُرجى مراجعته</footer>
+<script src="../maps/seerah.js"></script>
 <script>
-const ankiCards = [
-  ["ما تعريف سدرة المنتهى؟","شجرة عظيمة في السماء السابعة تمثل أقصى حد يصل إليه علم المخلوقات ووحيهم، وهي الموضع الذي وقف عنده جبريل عليه السلام في رحلة المعراج ولم يستطع تجاوزه"],
-  ["ما تعريف غزوة الأحزاب (الخندق)؟","معركة دفاعية في السنة الخامسة للهجرة، حاصر فيها نحو عشرة آلاف مقاتل من قريش وحلفائها المدينة المنورة، وحفر المسلمون خندقًا حول المدينة بمشورة سلمان الفارسي رضي الله عنه"],
-  ["ما تعريف السنة المطهرة؟","كل قول أو فعل أو تقرير صدر عن النبي صلى الله عليه وسلم، أو فعل فعله أحد الصحابة وأقرّه النبي صلى الله عليه وسلم"],
-  ["أكمل الآية: وإنك لعلى ...","خُلُقٍ عَظِيمٍ"],
-  ["ما الدليل على أن الله أقسم بحياة النبي صلى الله عليه وسلم؟","قوله تعالى: لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ"],
-  ["ماذا قال النبي صلى الله عليه وسلم عند ضربه الأولى للصخرة في الخندق؟ ← ما البشارة التي أعطاها؟","بشارة بفتح الشام، وقال: بسم الله، الله أكبر، أُعطيت مفاتيح الشام، والله إني لأبصر قصورها الحمر الآن"],
-  ["ماذا بشّر به النبي صلى الله عليه وسلم عند الضربة الثانية للصخرة؟","فتح فارس، وقال: الله أكبر، أُعطيت فارس، والله إني لأبصر قصر المدائن الأبيض"],
-  ["ماذا بشّر به النبي صلى الله عليه وسلم عند الضربة الثالثة للصخرة؟","فتح اليمن، وقال: الله أكبر، أُعطيت مفاتيح اليمن، والله إني لأبصر أبواب صنعاء من مكاني"],
-  ["من راوي حديث ضرب الصخرة في غزوة الخندق؟","البراء بن عازب رضي الله عنه، رواه أحمد والنسائي"],
-  ["كيف كان موقف المؤمنين الصادقين عند رؤية الأحزاب؟ ← ما الدليل؟","صدّقوا وازدادوا إيمانًا وتسليمًا، لقوله تعالى: ولما رأى المؤمنون الأحزاب قالوا هذا ما وعدنا الله ورسوله وصدق الله ورسوله وما زادهم إلا إيمانًا وتسليمًا"],
-  ["كيف كان موقف المنافقين عند رؤية الأحزاب؟ ← ما الدليل؟","اعتبروا وعد النصر غرورًا، لقوله تعالى: وإذ يقول المنافقون والذين في قلوبهم مرض ما وعدنا الله ورسوله إلا غرورًا"],
-  ["ما الدرس المستفاد من موقف المؤمنين والمنافقين في غزوة الأحزاب؟","النصر يأتي غالبًا بعد اشتداد الأزمات لا قبلها، وكلما ضاقت الأمور اقترب الفرج"],
-  ["ما نص حديث العرباض بن سارية في وصية النبي صلى الله عليه وسلم؟","أوصيكم بتقوى الله والسمع والطاعة... فعليكم بسنتي وسنة الخلفاء الراشدين المهديين، تمسكوا بها وعضوا عليها بالنواجذ، وإياكم ومحدثات الأمور فإن كل بدعة ضلالة"],
-  ["من راوي حديث العرباض بن سارية؟ ← من صحّحه؟","رواه أبو داود والترمذي، وصححه الألباني"],
-  ["ما القاعدة الأولى من القواعد الأربع لدراسة السيرة؟","أن نفقه أن السيرة هي المصدر الثاني للتشريع الإسلامي بعد القرآن الكريم (فهم السنة)"],
-  ["ما الدليل القرآني على أن السنة مصدر تشريعي؟","قوله تعالى: وأنزلنا إليك الذكر لتبين للناس ما نزل إليهم، وقوله: وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا"],
-  ["ما نص الحديث الذي يردّ على من يكتفي بالقرآن وينكر حجية السنة؟","ألا إن ما حرم رسول الله مثل ما حرم الله (رواه أبو داود والترمذي)"],
-  ["ما القاعدة الثانية من القواعد الأربع لدراسة السيرة؟","استحضار أن النبي صلى الله عليه وسلم رسول موحى إليه، وأن اختياراته موجَّهة بالوحي لا اجتهاد بشري بحت"],
-  ["ما الدليل القرآني على أن كلام النبي صلى الله عليه وسلم وحي؟","قوله تعالى: وما ينطق عن الهوى، إن هو إلا وحي يوحى"],
-  ["ما القاعدة الثالثة من القواعد الأربع لدراسة السيرة؟","تعلُّم كيف نحب النبي صلى الله عليه وسلم من خلال دراسة تفاصيل حياته"],
-  ["ما نص حوار عمر بن الخطاب مع النبي صلى الله عليه وسلم حول المحبة؟","قال عمر: لأنت أحب إليّ من كل شيء إلا من نفسي، فقال النبي ﷺ: لا، والذي نفسي بيده، حتى أكون أحب إليك من نفسك، فقال عمر: فإنه الآن والله لأنت أحب إليّ من نفسي، فقال النبي ﷺ: الآن يا عمر (رواه البخاري)"],
-  ["ما الدليل القرآني الذي يربط محبة الله ورسوله بالإيمان؟","قوله تعالى: قل إن كان آباؤكم وأبناؤكم... أحب إليكم من الله ورسوله... فتربصوا حتى يأتي الله بأمره والله لا يهدي القوم الفاسقين"],
-  ["ما القاعدة الرابعة من القواعد الأربع لدراسة السيرة؟","تعلُّم الحكمة من خلال دراسة جزئيات حياة النبي صلى الله عليه وسلم"],
-  ["ما تعريف فقه الواقع (الحكمة المرحلية) كما ورد في المحاضرة؟","اختيار القرار المناسب في الوقت المناسب بحسب الظروف والملابسات المحيطة بكل مرحلة، كما في كفّ اليد عن القتال حينًا والقتال حينًا آخر"],
-  ["ما مثال حكمة التدرج في التشريع؟","تحريم الخمر والربا على مراحل متعددة لا دفعة واحدة، لتثبيت التغيير في المجتمع"],
-  ["ما تعريف حكمة الوسطية في السيرة النبوية؟ ← ما الدليل؟","التوازن بين العمل والعبادة والزواج والجهاد دون إفراط أو تفريط، والدليل: وكذلك جعلناكم أمة وسطًا"],
-  ["ما مثال حكمة الوسطية في حياة النبي صلى الله عليه وسلم؟","كان يعمل حتى تشققت يداه، لكن دون إفراط يُضيّع حق الله والأهل، وكان يصوم ويفطر ويصلي وينام"],
-  ["ما الموقف الذي يوضح فقه المرحلة في التعامل مع الأذى؟","صبر النبي صلى الله عليه وسلم على تعذيب ياسر وسمية رضي الله عنهما بقوله: صبرًا آل ياسر فإن موعدكم الجنة، دون رد فعل عسكري في تلك المرحلة المبكرة"],
-  ["ما أول مصدرين اعتمد عليهما المحاضر من كتب التفسير؟","تفسير القرآن العظيم لابن كثير، والجامع لأحكام القرآن للقرطبي"],
-  ["ما الكتاب الذي حذّر منه المحاضر بخصوص الروايات غير الموثقة؟ ← بماذا نصح بدلًا منه؟","سيرة ابن هشام الأصلية تحتوي أحداثًا غير موثقة، ونصح بالرجوع إلى النسخة المحققة: صحيح سيرة ابن هشام لمجدي فتحي السيد"],
-  ["ما اسم الموسوعة الضخمة المكوّنة من 12 مجلدًا التي ذكرها المحاضر ضمن مراجعه؟ ← من مؤلفها؟","سبل الهدى والرشاد في سيرة خير العباد، للإمام محمد بن يوسف الصالحي الشامي"],
-  ["من مؤلف كتاب الرحيق المختوم؟","المباركفوري"],
-  ["من مؤلف كتاب زاد المعاد في هدي خير العباد؟","ابن القيم رحمه الله"],
-  ["ما السياسة الأولى التي التزم بها المحاضر في عرض السلسلة؟","الالتزام بالروايات الصحيحة قدر المستطاع، حتى لو كانت روايات أخرى أكثر تشويقًا"],
-  ["ما السياسة الثانية التي التزم بها المحاضر في عرض السلسلة؟","التركيز على استنباط القواعد التي تلامس واقعنا المعاصر بدل استقصاء كل واقعة أو التركيز على زاوية واحدة فقط"],
-  ["من أين ستبدأ المحاضرة القادمة في السلسلة؟ ← لماذا لم تبدأ من المولد؟","من بعثة النبي صلى الله عليه وسلم، لأن التركيز على الأحداث ذات الدلالة التشريعية التي لم تبدأ إلا بالبعثة"],
-  ["ما الذي ستتناوله المحاضرة القادمة عن وضع العالم؟","وضع العالم قُبيل بعثة النبي صلى الله عليه وسلم في الجزيرة العربية، والروم، وفارس، والهند، والحبشة، وأوروبا"]
+/* MAP_DATA: خريطة التوجيه (7-هـ/ج) + إحالة إلى الخريطة الختامية (7-هـ/ج-ب) */
+const MAP_DATA = [{"id": "map01", "sectionId": "orient", "center": "لماذا ندرس السيرة؟", "nodes": [{"text": "صاحب السيرة ﷺ", "target": "s1", "children": [{"text": "مقامه", "target": "t-maqam"}, {"text": "المعراج", "target": "t-miraj"}, {"text": "بمن نقارنه", "target": "t-muqarana"}]}, {"text": "حال الأمة", "target": "s2", "children": [{"text": "صور التأخر", "target": "t-taakhur"}, {"text": "العيب فينا", "target": "t-ayb"}, {"text": "اليقين بالنصر", "target": "t-amal"}]}, {"text": "اليقين ودورك", "target": "s3", "children": [{"text": "يقين الأحزاب", "target": "t-ahzab"}, {"text": "أين دورك", "target": "t-dawr"}]}, {"text": "بناء الأمة بالسيرة", "target": "s4", "children": [{"text": "المناهج المستوردة", "target": "t-manahij"}, {"text": "فعليكم بسنتي", "target": "t-irbad"}]}, {"text": "نطاق المجموعة", "target": "s5", "children": [{"text": "أربعة أسباب", "target": "t-tasjil"}]}, {"text": "القواعد الأربع", "target": "s6", "children": [{"text": "التشريع", "target": "t-q1"}, {"text": "الرسالة", "target": "t-q2"}, {"text": "المحبة", "target": "t-q3"}, {"text": "الحكمة", "target": "t-q4"}]}, {"text": "المراجع والسياسة", "target": "s7", "children": [{"text": "المراجع", "target": "t-maraji"}, {"text": "السياسة", "target": "t-siyasa"}]}]}, (window.MOAD_MAPS || {})["seerah_01"] || null];
+
+/* QUIZ_DATA — أسئلة تثبيت الفهم (7-ب) */
+const QUIZ_DATA = [{"id": "q01", "sectionId": "s1", "question": "لماذا يجب أن يكون اهتمامنا بالسيرة على هذا القدر الكبير؟", "options": ["لأنها قصص ممتعة", "لأن صاحبها أعظم الخلق مطلقًا، وعلى قدر عظمته يكون الاهتمام بسيرته", "لأنها أقدم التاريخ"], "correctIndex": 1, "explanation": "على قدر عظمته ﷺ يجب أن يكون الاهتمام بكل دقيقة مرّت في قصته."}, {"id": "q02", "sectionId": "s1", "question": "قارئ قال: «محمد ﷺ أعظم من بوذا وكونفوشيوس». أين الخلل في هذه المقارنة؟", "options": ["لا خلل فيها", "أنه يُقارن بعظماء الأرض، والصحيح أن يُقارن بالأنبياء والملائكة", "أن بوذا أعظم"], "correctIndex": 1, "explanation": "مقامه ﷺ يُقاس بنوح وإبراهيم وموسى وعيسى وبالملائكة بل بجبريل."}, {"id": "q03", "sectionId": "s1", "question": "أيّ الأمور الآتية ثابت لرسول الله ﷺ في المعراج؟", "options": ["دخل مكانًا لم يدخله بشر قبله وهو حي", "نزل بجسده إلى الأرض السابعة", "لم يُفتح له باب السماء"], "correctIndex": 0, "explanation": "فُتح له باب السماء بعد سؤال الملك جبريل: ومن معك؟ قال: محمد."}, {"id": "q04", "sectionId": "s2", "question": "ما الذي يدل على أن الحضارة ليست الأشياء المادية وحدها؟", "options": ["أن الأمة متأخرة علميًّا فقط", "أن من أهم مكوّناتها الأخلاق: معاملة الجيران والموظفين والطريق", "أن السلاح يكفي"], "correctIndex": 1, "explanation": "الحضارة أشياء كثيرة معًا، ومن أهمها الأمور الأخلاقية."}, {"id": "q05", "sectionId": "s2", "question": "القرآن يصف الأمة بأنها خير أمة، والواقع يخالف ذلك. ما التفسير الذي قرّره الشيخ؟", "options": ["أن الوصف كان لزمن الصحابة فقط", "أن العيب فينا لأننا لم نُحسن تطبيق القرآن والسنة", "أن الأمم الأخرى تآمرت فقط"], "correctIndex": 1, "explanation": "القرآن حق لا باطل فيه، فالعيب فينا لا فيه."}, {"id": "q06", "sectionId": "s2", "question": "ما الذي دعا إليه الشيخ بعد عرض صور التأخر؟", "options": ["الإحباط", "البناء وإعادة الترميم مع اليقين بوعد الله", "انتظار المعجزة"], "correctIndex": 1, "explanation": "هناك يقين في إعادة البناء: ﴿إِنَّا لَنَنصُرُ رُسُلَنَا﴾ وحديث «زوى لي الأرض»."}, {"id": "q07", "sectionId": "s3", "question": "لماذا علم المؤمنون في الأحزاب أن النصر قريب؟", "options": ["لأنهم أكثر عددًا", "لأن نصر الله يأتي بعد اشتداد الأزمات", "لأن العدو انسحب مبكرًا"], "correctIndex": 1, "explanation": "المؤمنون يعلمون قدر الله، أما المنافقون فقاسوا بالفجوة المادية وحدها."}, {"id": "q08", "sectionId": "s3", "question": "موظف يقول: «الأمة لن تقوم حتى يأتي من يصلحها». بأي آية يُردّ عليه؟", "options": ["﴿كُلُّ نَفْسٍ بِمَا كَسَبَتْ رَهِينَةٌ﴾", "﴿لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ﴾", "﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾"], "correctIndex": 0, "explanation": "لن يحاسبك الله إلا على تقصيرك أنت، فأين دورك؟"}, {"id": "q09", "sectionId": "s3", "question": "بمَ احتجّ الشيخ لبيان ضخامة رقم عشرة آلاف في زمن الأحزاب؟", "options": ["بعدد جيش الروم", "بقول بني شيبان: إنّا لنزيد على الألف، ولن تُغلب ألف من قلة", "بعدد سكان مكة"], "correctIndex": 1, "explanation": "إذا كانت الألف عند العرب رقمًا ضخمًا فالعشرة آلاف ضائقة شديدة."}, {"id": "q10", "sectionId": "s4", "question": "في حديث العرباض بن سارية: ما العلاج النبوي لـ«الاختلاف الكثير»؟", "options": ["اختيار أفضل القوانين المعاصرة", "«فعليكم بسنتي وسنة الخلفاء الراشدين المهديين، عضّوا عليها بالنواجذ»", "الاجتهاد الفردي لكل جيل"], "correctIndex": 1, "explanation": "ومن هنا كانت دراسة حياته ﷺ وحياة الخلفاء الراشدين حتمية."}, {"id": "q11", "sectionId": "s4", "question": "دولة جرّبت الاشتراكية ثلاثين سنة ثم الرأسمالية ثم قوانين أوروبية. ما الذي ينطبق عليها من حديث العرباض؟", "options": ["«إياكم ومحدثات الأمور»", "«من يعش منكم فسيرى اختلافًا كثيرًا»", "كلاهما، والمخرج «فعليكم بسنتي»"], "correctIndex": 2, "explanation": "الحديث وصف الاختلاف ووصف المخرج معًا."}, {"id": "q12", "sectionId": "s5", "question": "ما الذي جعل حياة النبي ﷺ تُسجَّل بدقة لم تُسجَّل بها حياة إنسان؟", "options": ["حب الناس للقصص", "أنه ﷺ قدوة كاملة وليس بعده نبي إلى يوم القيامة", "كثرة الكتّاب في مكة"], "correctIndex": 1, "explanation": "﴿لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ﴾."}, {"id": "q13", "sectionId": "s5", "question": "ما الحكمة التي ذكرها الشيخ من تعدد زوجاته ﷺ في سياق تسجيل السيرة؟", "options": ["نقل حياته الشخصية الداخلية التي لا يراها غيرهن", "توسيع الأحلاف القبلية فقط", "لم يذكر حكمة"], "correctIndex": 0, "explanation": "لعل من حكمه أن ينقلن الحكمة من حياته الداخلية."}, {"id": "q14", "sectionId": "s5", "question": "لماذا كثرت أحداث السيرة حتى عجزت عنها المجلدات؟", "options": ["لأن النبي ﷺ عاش طويلًا", "لأنه عاش وسط جيل عظيم يتفاعل معه إيجابيًّا في كل لحظة", "لأن المؤرخين بالغوا"], "correctIndex": 1, "explanation": "العظيم وسط الناس الهمل لا تكون له أحداث، ووسط العظماء لا تنتهي."}, {"id": "q15", "sectionId": "s6", "question": "صحابي فعل فعلًا أمام النبي ﷺ فسكت عنه. ماذا يسمى هذا في تعريف السنة؟", "options": ["قول", "فعل", "تقرير"], "correctIndex": 2, "explanation": "التقرير: أن يقرّ ﷺ فعل الصحابي بالسكوت عنه أو باستحسانه."}, {"id": "q16", "sectionId": "s6", "question": "رجل يقول: «بيننا وبينكم كتاب الله، ما وجدنا فيه من حلال استحللناه». ما الرد النبوي؟", "options": ["«ألا وإن ما حرّم رسول الله مثل الذي حرّم الله»", "«صبرًا آل ياسر»", "«الآن يا عمر»"], "correctIndex": 0, "explanation": "حديث الأريكة الذي رواه أبو داود والترمذي."}, {"id": "q17", "sectionId": "s6", "question": "ركعتان قبل الظهر: ما الصواب في أصلهما؟", "options": ["اجتهاد نبوي تطوعًا", "شرعهما الله نافلة كما شرع الأربع فرضًا", "عادة عربية"], "correctIndex": 1, "explanation": "كل شيء مردّه إلى الله، وجعل هذه فرضًا وهذه نافلة."}, {"id": "q18", "sectionId": "s6", "question": "متى يكتمل الإيمان في محبة النبي ﷺ بحسب حديث عمر؟", "options": ["إذا كان أحب من كل شيء إلا النفس", "إذا كان أحب إليك من نفسك", "إذا حفظت سيرته"], "correctIndex": 1, "explanation": "«الآن يا عمر»."}, {"id": "q19", "sectionId": "s6", "question": "شاب استدل بأن النبي ﷺ صبر على تعذيب آل ياسر فقال: لا يجوز أبدًا ردّ العدوان. أين الخطأ؟", "options": ["لا خطأ", "استدل بفعل دون دراسة ظروفه ومرحلته؛ فقد سيّر ﷺ جيشًا لقتل مسلم في بني قينقاع", "أن آل ياسر لم يُعذَّبوا"], "correctIndex": 1, "explanation": "حكمة المرحلية: لا يصح الاستدلال بفعل له ﷺ دون دراسة ملابساته."}, {"id": "q20", "sectionId": "s6", "question": "ما المقياس الذي يُعرف به الإفراط والتفريط في كل جزئية؟", "options": ["رأي كل شخص", "سيرة الرسول ﷺ", "عادات المجتمع"], "correctIndex": 1, "explanation": "لك تعريف ولي تعريف، والمقياس سيرته ﷺ."}, {"id": "q21", "sectionId": "s7", "question": "لماذا يُنصح بدراسة كتاب محقق بدل «سيرة ابن هشام» وحدها؟", "options": ["لأن ابن هشام لم ينقل عن ابن إسحاق", "لأن فيها أحداثًا كثيرة غير موثقة", "لأنها مفقودة"], "correctIndex": 1, "explanation": "ابن هشام نقل معظمه عن ابن إسحاق الذي ضاع كتابه، وفيه غير الموثق."}, {"id": "q22", "sectionId": "s7", "question": "لماذا تبدأ المجموعة من البعثة لا من الميلاد؟", "options": ["لأن ما قبل البعثة غير مهم", "لأن التركيز على الأحداث الهامة في التشريع، والتشريع بدأ بالبعثة", "لأن أحداث الميلاد ضعيفة كلها"], "correctIndex": 1, "explanation": "التشريع الإسلامي لم يبدأ إلا ببعثة رسول الله ﷺ."}];
+
+/* أعلام البطاقات (5-ب/6) */
+const ANKI_NAMES = {"sahabi": ["رسول الله ﷺ", "النبي ﷺ", "الرسول ﷺ", "نوح", "إبراهيم", "موسى", "عيسى", "آدم", "أبو بكر الصديق", "أبو بكر", "أبي بكر", "عمر بن الخطاب", "عمر", "عثمان", "علي", "عائشة", "حفصة", "صفية", "الزبير بن العوام", "سعد بن أبي وقاص", "آل ياسر", "ياسر", "سمية", "عمار", "العرباض بن سارية", "خالد بن الوليد", "المغيرة بن شعبة", "الغامدية", "أنس"], "scholar": ["ابن كثير", "القرطبي", "سيد قطب", "البخاري", "ابن حجر العسقلاني", "النووي", "الترمذي", "أبو داود", "النسائي", "ابن ماجه", "أحمد بن حنبل", "ابن هشام", "ابن إسحاق", "مجدي فتحي السيد", "إبراهيم العلي", "ابن القيم", "المباركفوري", "الصلابي", "سعيد حوّى", "البوطي", "الغزالي", "منير الغضبان", "مصطفى السباعي", "محمد بن يوسف الصالحي الشامي", "الصالحي الشامي", "حمزة النشرتي", "عماد الدين خليل", "راجح عبد الحميد"], "name": ["أبو جهل", "أبا جهل", "أبي جهل", "أبو سفيان", "أبي سفيان", "أبو لهب", "أبي لهب", "بوذا", "كونفوشيوس", "هتلر", "لينين", "ستالين", "كسرى", "قيصر", "المقوقس", "بني شيبان", "بنو شيبان", "بني قينقاع", "بنو قينقاع", "بنو النضير", "بنو قريظة", "بنو المصطلق"]};
+
+/* CARDS_DATA — بطاقات Anki (9-ط) · يولّدها ويصدّرها ilm-anki.js (9-ص) */
+const CARDS_DATA = [
+ {"id": "c01", "sectionId": "s1", "level": 1, "anchor": "أهمية السيرة", "pattern": "calm", "q": "لماذا تُعدّ دراسة السيرة النبوية من أهم الموضوعات في حياة المسلمين بل في حياة الأرض؟", "a": "لأنها سيرة أعظم رجل خلقه الله منذ آدم إلى يوم القيامة. وهو أعظم رجل مطلقًا: تفوّق في كل المجالات، والناس عادة يتفوقون في مجال ويتأخرون في غيره.", "blocks": [{"type": "ans", "s": "لأنها سيرة", "e": "يوم القيامة.", "core": true}, {"type": "wajh", "s": "وهو أعظم", "e": "في غيره."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "ندرس اليوم سيره رجل هو اعظم"},
+ {"id": "c02", "sectionId": "s1", "level": 2, "anchor": "على قدر العظمة", "pattern": "method", "q": "ما القاعدة التي تحدد مقدار اهتمامنا بالسيرة النبوية؟", "a": "على قدر عظمة النبي ﷺ يجب أن يكون اهتمامنا بسيرته وبكل دقيقة مرت في قصته.", "blocks": [{"type": "rule", "s": "على قدر", "e": "في قصته.", "core": true}], "marks": [{"t": "focus", "w": "القاعدة"}], "review": "", "src": "وعلى قدر هذه العظمه يجب ان"},
+ {"id": "c03", "sectionId": "s1", "level": 6, "anchor": "مجالات تفوقه", "pattern": "calm", "q": "في أي المجالات تفوّق النبي ﷺ على غيره؟", "a": "في كل المجالات مطلقًا. في عبادته، ومعاملاته، وشجاعته، وكرمه، وحلمه، وزهده، وحكمته، وذكائه، وتواضعه.", "blocks": [{"type": "ans", "s": "في كل", "e": "المجالات مطلقًا.", "core": true}, {"type": "wajh", "s": "في عبادته،", "e": "وذكائه، وتواضعه."}], "marks": [{"t": "focus", "w": "أي المجالات"}], "review": "", "src": "تفوق في عبادته في معاملاته في"},
+ {"id": "c04", "sectionId": "s1", "level": 3, "anchor": "خلق عظيم", "pattern": "quran", "q": "﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾\nما الذي تدل عليه هذه الآية من مقام النبي ﷺ؟", "a": "أن الله العظيم الكريم وصف خُلقه ﷺ بأنه عظيم. فتخيّل أي خُلق هذا الذي يصفه الله الكبير المتعال بالعظمة.", "blocks": [{"type": "ans", "s": "أن الله", "e": "بأنه عظيم.", "core": true}, {"type": "wajh", "s": "فتخيّل أي", "e": "المتعال بالعظمة."}], "marks": [{"t": "focus", "w": "ما الذي تدل"}], "review": "", "src": "وانك لعلى خلق عظيم تخيل ان"},
+ {"id": "c05", "sectionId": "s1", "level": 3, "anchor": "القسم بحياته", "pattern": "quran", "q": "﴿لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ﴾\nما الذي تدل عليه من مقامه ﷺ؟", "a": "أن الله أقسم بحياة النبي ﷺ. رجل أقسم الله عز وجل بحياته.", "blocks": [{"type": "ans", "s": "أن الله", "e": "النبي ﷺ.", "core": true}, {"type": "wajh", "s": "رجل أقسم", "e": "وجل بحياته."}], "marks": [{"t": "focus", "w": "ما الذي تدل"}], "review": "", "src": "لعمرك انهم لفي سكرتهم يعمهون رجل"},
+ {"id": "c06", "sectionId": "s1", "level": 2, "anchor": "الشفاعة للحساب", "pattern": "calm", "q": "شفاعة النبي ﷺ يوم القيامة للحساب: ما علاقتها بشفاعة سائر الأنبياء؟", "a": "لن يحاسب الله الخلائق إلا بعد أن يشفع لهم النبي ﷺ. حتى كل نبي لن يشفع لأتباعه المؤمنين به للحساب حتى يشفع لهم هذا الرجل.", "blocks": [{"type": "ans", "s": "لن يحاسب", "e": "النبي ﷺ.", "core": true}, {"type": "wajh", "s": "حتى كل", "e": "هذا الرجل."}], "marks": [{"t": "focus", "w": "ما علاقتها"}], "review": "", "src": "الرجل الذي لن يحاسب الله عز"},
+ {"id": "c07", "sectionId": "s1", "level": 2, "anchor": "النجاة باتباعه", "pattern": "calm", "q": "ما النتيجة المترتبة على معرفة سيرة النبي ﷺ واتباعها، وعلى جهلها ومخالفتها؟", "a": "المعرفة والاتباع نجاة في الدنيا والآخرة. لن ندخل الجنة إلا خلفه، ولن نُروى يوم القيامة إلا من يده وحوضه، ومن جهل طريقته أو خالفها قيل له: «سحقًا سحقًا».", "blocks": [{"type": "ans", "s": "المعرفة والاتباع", "e": "الدنيا والآخرة.", "core": true}, {"type": "wajh", "s": "لن ندخل", "e": "«سحقًا سحقًا»."}], "marks": [{"t": "focus", "w": "النتيجة"}], "review": "", "src": "ان عرفنا سيرته ونهجه وتبعناه فيهما"},
+ {"id": "c08", "sectionId": "s1", "level": 6, "anchor": "ألقابه", "pattern": "calm", "q": "ما الألقاب التي ذكرها الشيخ للنبي ﷺ في مقامه يوم القيامة؟", "a": "الماحي، وأول من يُبعث، وحامل لواء الحمد، وصاحب المقام المحمود. والماحي هو الذي يُمحى به الكفر، وهو صاحب الحوض المورود.", "blocks": [{"type": "ans", "s": "الماحي، وأول", "e": "المقام المحمود.", "core": true}, {"type": "wajh", "s": "والماحي هو", "e": "الحوض المورود."}], "marks": [{"t": "focus", "w": "الألقاب"}], "review": "", "src": "الماء الذي محل به الكفر اول"},
+ {"id": "c09", "sectionId": "s1", "level": 5, "anchor": "المعراج وباب السماء", "pattern": "calm", "q": "في رحلة المعراج: ماذا دار عند باب السماء، وما دلالته؟", "a": "سأل الملك جبريل: من؟ ومن معك؟ أوقد أُذن له؟ ثم فُتح الباب. فدخل النبي ﷺ بجسده مكانًا لم يدخله بشر قبله وهو حي.", "blocks": [{"type": "ans", "s": "سأل الملك", "e": "فُتح الباب.", "core": true}, {"type": "wajh", "s": "فدخل النبي", "e": "وهو حي."}], "marks": [{"t": "focus", "w": "ماذا دار"}], "review": "", "src": "لما صعد رسول الله صلى الله عليه"},
+ {"id": "c10", "sectionId": "s1", "level": 2, "anchor": "منتهى المعراج", "pattern": "calm", "q": "إلى أي حد وصل النبي ﷺ في المعراج، وماذا رأى؟", "a": "وصل إلى مكان لم يصل إليه بشر ولا ملك. تقدّم إلى لقاء الله بعد سدرة المنتهى، ورأى الجنة والنار بعينه لا بعقله فقط.", "blocks": [{"type": "ans", "s": "وصل إلى", "e": "ولا ملك.", "core": true}, {"type": "wajh", "s": "تقدّم إلى", "e": "بعقله فقط."}], "marks": [{"t": "focus", "w": "أي حد"}], "review": "", "src": "الرجل الذي وصل الى مكان لم"},
+ {"id": "c11", "sectionId": "s1", "level": 4, "anchor": "لو تقدمت لاحترقت", "pattern": "calm", "q": "عبارة جبريل «لو تقدمت خطوة لاحترقت» عند سدرة المنتهى: ما حكم ثبوتها بهذا اللفظ؟", "a": "ذكرها الشيخ لبيان مقام النبي ﷺ فوق مقام جبريل. ولا تُعرف بهذا اللفظ في روايات المعراج الصحيحة، وأصل بلوغه ﷺ سدرة المنتهى ثابت.", "blocks": [{"type": "ans", "s": "ذكرها الشيخ", "e": "مقام جبريل.", "core": true}, {"type": "edit", "s": "ولا تُعرف", "e": "المنتهى ثابت."}], "marks": [{"t": "focus", "w": "ما حكم ثبوتها"}], "review": "إضافة تحريرية في الحكم على اللفظ", "src": "جبريل لما وصل الى سدره المنتهى"},
+ {"id": "c12", "sectionId": "s1", "level": 4, "anchor": "بمن يُقارن", "pattern": "compare", "q": "مقارنة عظمة النبي ﷺ: بمن يرفض الشيخ مقارنته، وبمن نقارنه؟", "a": "يرفض مقارنته ببوذا وكونفوشيوس وهتلر ولينين وستالين كما فعل صاحب كتاب «الخالدون مائة». بل نقارنه بنوح وإبراهيم وموسى وعيسى وكل الأنبياء، وبالملائكة أجمعين بل بجبريل.", "blocks": [{"type": "cols", "parts": [{"s": "يرفض مقارنته", "e": "«الخالدون مائة»."}, {"s": "بل نقارنه", "e": "بل بجبريل."}]}], "marks": [{"t": "focus", "w": "بمن"}], "review": "", "src": "نحن لا نقارن عظمه هذا الرجل"},
+ {"id": "c13", "sectionId": "s2", "level": 1, "anchor": "لماذا الآن", "pattern": "calm", "q": "لماذا تكون دراسة السيرة في زماننا أهم من غيره؟", "a": "لما أصاب الأمة من تصدّع وتفكّك وانهيار وانحلال. فهي أزمة خطيرة تمر بها أمة الإسلام، وبين وصف القرآن لها وواقعها تباين كبير.", "blocks": [{"type": "ans", "s": "لما أصاب", "e": "وانهيار وانحلال.", "core": true}, {"type": "wajh", "s": "فهي أزمة", "e": "تباين كبير."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "ليه يا اخواني في زماننا بالذات"},
+ {"id": "c14", "sectionId": "s2", "level": 3, "anchor": "خير أمة", "pattern": "quran", "q": "﴿كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِالْمَعْرُوفِ وَتَنْهَوْنَ عَنِ الْمُنكَرِ وَتُؤْمِنُونَ بِاللَّهِ﴾\nكيف استدل الشيخ بهذه الآية على حال الأمة اليوم؟", "a": "بيّن بها التباين بين وصف الله للأمة وواقعها المتأخر. ثم جعلها دليلًا على أن العيب فينا لا في القرآن، لأن القرآن حق لا باطل فيه.", "blocks": [{"type": "ans", "s": "بيّن بها", "e": "وواقعها المتأخر.", "core": true}, {"type": "wajh", "s": "ثم جعلها", "e": "باطل فيه."}], "marks": [{"t": "focus", "w": "كيف استدل"}], "review": "", "src": "كنتم خير امه اخرجت للناس تامرون"},
+ {"id": "c15", "sectionId": "s2", "level": 3, "anchor": "أمة وسطًا", "pattern": "quran", "q": "﴿وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ﴾\nفي أي موضعين استشهد الشيخ بهذه الآية؟", "a": "في وصف الأمة الذي يباين واقعها، وفي حكمة الوسطية. والوسطية: لا إفراط ولا تفريط، ومقياسها سيرة النبي ﷺ.", "blocks": [{"type": "ans", "s": "في وصف", "e": "حكمة الوسطية.", "core": true}, {"type": "wajh", "s": "والوسطية: لا", "e": "النبي ﷺ."}], "marks": [{"t": "focus", "w": "أي موضعين"}], "review": "", "src": "وكذلك جعلناكم امه وسطا لتكونوا شهداء"},
+ {"id": "c16", "sectionId": "s2", "level": 2, "anchor": "صور التأخر", "pattern": "method", "q": "ما مجالات التأخر التي رصدها الشيخ في واقع الأمة؟", "a": "التأخر العسكري. التأخر الاقتصادي. التأخر العلمي. التأخر في الوحدة. التأخر الأخلاقي.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "التأخر العسكري.", "e": "التأخر العسكري."}, {"s": "التأخر الاقتصادي.", "e": "التأخر الاقتصادي."}, {"s": "التأخر العلمي.", "e": "التأخر العلمي."}, {"s": "التأخر في", "e": "في الوحدة."}, {"s": "التأخر الأخلاقي.", "e": "التأخر الأخلاقي."}]}], "marks": [{"t": "focus", "w": "مجالات"}], "review": "", "src": "تجد تاخر في كل المجالات التي"},
+ {"id": "c17", "sectionId": "s2", "level": 6, "anchor": "التأخر العسكري", "pattern": "calm", "q": "ما مظاهر التأخر العسكري التي ذكر الشيخ أنها تُسمع لأول مرة في التاريخ؟", "a": "دولة تُؤمر بتدمير أسلحتها بنفسها وإلا عوقبت. ودول توقّع ألا تنتج سلاحًا يمتلكه عدوها وتفتخر بذلك، مع أن تسليح معظم الدول الإسلامية أقل من أعدائها.", "blocks": [{"type": "ans", "s": "دولة تُؤمر", "e": "وإلا عوقبت.", "core": true}, {"type": "wajh", "s": "ودول توقّع", "e": "من أعدائها."}], "marks": [{"t": "focus", "w": "التأخر العسكري"}], "review": "", "src": "اول مره اخواني في الله نسمع"},
+ {"id": "c18", "sectionId": "s2", "level": 6, "anchor": "الاقتصادي والعلمي", "pattern": "calm", "q": "ما الذي يجعل التأخر الاقتصادي للأمة «غير مفهوم»، وكيف تُقدَّر الفجوة العلمية؟", "a": "إمكانيات الأمة الضخمة: بترول ومعادن ومنتجات وممرات. والفجوة العلمية بيننا وبين غيرنا يقدّرها الناس بمئات السنين.", "blocks": [{"type": "ans", "s": "إمكانيات الأمة", "e": "ومنتجات وممرات.", "core": true}, {"type": "wajh", "s": "والفجوة العلمية", "e": "بمئات السنين."}], "marks": [{"t": "focus", "w": "غير مفهوم"}], "review": "", "src": "تاخر اقتصادي غير مفهوم مع امكانيات"},
+ {"id": "c19", "sectionId": "s2", "level": 2, "anchor": "الحضارة ليست مادة", "pattern": "method", "q": "هل الحضارة هي الأشياء المادية فقط؟", "a": "لا؛ الحضارة أشياء كثيرة معًا، ومن أهمها الأمور الأخلاقية. كمعاملة السائق لمن بجواره، والجيران، والموظفين مع الجمهور، والرشوة، والإعلام، ومناظر الجامعات.", "blocks": [{"type": "rule", "s": "لا؛ الحضارة", "e": "الأمور الأخلاقية.", "core": true}, {"type": "ex", "s": "كمعاملة السائق", "e": "ومناظر الجامعات."}], "marks": [{"t": "focus", "w": "الأشياء المادية فقط"}], "review": "", "src": "الحضاره مش هي الحاجات الماديه فقط"},
+ {"id": "c20", "sectionId": "s2", "level": 4, "anchor": "العيب فينا", "pattern": "calm", "q": "التباين بين وصف القرآن للأمة وواقعها: على من يقع العيب؟", "a": "العيب فينا نحن لا في القرآن. القرآن حق وصدق، لكننا لم نُحسن تطبيق القرآن وسنة النبي ﷺ فحدث فينا ما حدث.", "blocks": [{"type": "ans", "s": "العيب فينا", "e": "في القرآن.", "core": true}, {"type": "wajh", "s": "القرآن حق", "e": "ما حدث."}], "marks": [{"t": "focus", "w": "على من يقع"}], "review": "", "src": "يبقى العيب مش في القران"},
+ {"id": "c21", "sectionId": "s2", "level": 1, "anchor": "البناء لا الإحباط", "pattern": "calm", "q": "إلى أي شيء دعا الشيخ بعد عرض صور تأخر الأمة؟", "a": "إلى البناء لا إلى الإحباط. إلى إعادة بناء الأمة وترميم صدعها، مع اليقين بأنها ستقوم من جديد كما وعد الله.", "blocks": [{"type": "ans", "s": "إلى البناء", "e": "إلى الإحباط.", "core": true}, {"type": "wajh", "s": "إلى إعادة", "e": "وعد الله."}], "marks": [{"t": "focus", "w": "إلى أي شيء"}], "review": "", "src": "انا لا ادعو اخواني في الله"},
+ {"id": "c22", "sectionId": "s2", "level": 3, "anchor": "إنا لننصر رسلنا", "pattern": "quran", "q": "﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا وَيَوْمَ يَقُومُ الْأَشْهَادُ﴾\nما وجه الاستدلال بها على قيام الأمة؟", "a": "أن النصر وعد من الله في الحياة الدنيا لا يوم القيامة فقط. والله لا يخلف الميعاد، فقيام الأمة يقين لا مجرد أمل.", "blocks": [{"type": "ans", "s": "أن النصر", "e": "القيامة فقط.", "core": true}, {"type": "wajh", "s": "والله لا", "e": "مجرد أمل."}], "marks": [{"t": "focus", "w": "وجه الاستدلال"}], "review": "", "src": "انا لننصر رسلنا والذين امنوا في"},
+ {"id": "c23", "sectionId": "s2", "level": 3, "anchor": "زوى لي الأرض", "pattern": "quran", "q": "حديث: «إن الله زوى لي الأرض… وإن أمتي سيبلغ ملكها ما زُوي لي منها»\nما الذي يدل عليه في واقعنا؟", "a": "أن ملك المسلمين سيبلغ مشارق الأرض ومغاربها حتمًا. وهو وعد الصادق المصدوق ﷺ، فيدعم اليقين بإعادة البناء.", "blocks": [{"type": "ans", "s": "أن ملك", "e": "ومغاربها حتمًا.", "core": true}, {"type": "wajh", "s": "وهو وعد", "e": "بإعادة البناء."}], "marks": [{"t": "focus", "w": "ما الذي يدل"}], "review": "", "src": "ان الله زوى لي الارض مشارقها"},
+ {"id": "c24", "sectionId": "s3", "level": 1, "anchor": "تعليقان على اليقين", "pattern": "calm", "q": "ما التعليقان اللذان علّق بهما الشيخ على اليقين بقيام الأمة؟", "a": "يقين كيقين الصحابة في الأحزاب، والسؤال: أين دورك أنت؟ فاليقين لا يعني انتظار غيرك ليبني الأمة.", "blocks": [{"type": "ans", "s": "يقين كيقين", "e": "دورك أنت؟", "core": true}, {"type": "wajh", "s": "فاليقين لا", "e": "ليبني الأمة."}], "marks": [{"t": "focus", "w": "التعليقان"}], "review": "", "src": "في نقطتين او تعليقين على نقطه"},
+ {"id": "c25", "sectionId": "s3", "level": 6, "anchor": "عدد الأحزاب", "pattern": "calm", "q": "كم كان عدد الأحزاب حول المدينة، ولماذا كان رقمًا ضخمًا؟", "a": "عشرة آلاف رجل. وكانت بنو شيبان تفخر بأنها تزيد على الألف وتقول: «ولن تُغلب ألف من قلة»، فالعشرة آلاف ضائقة شديدة.", "blocks": [{"type": "ans", "s": "عشرة آلاف", "e": "آلاف رجل.", "core": true}, {"type": "wajh", "s": "وكانت بنو", "e": "ضائقة شديدة."}], "marks": [{"t": "focus", "w": "كم"}], "review": "", "src": "والاحزاب متجمعه حول المدينه المنوره 10000"},
+ {"id": "c26", "sectionId": "s3", "level": 5, "anchor": "بشارات الصخرة", "pattern": "method", "q": "ما البشارات الثلاث التي قالها النبي ﷺ وهو يضرب الصخرة في الأحزاب؟", "a": "الأولى: أُعطيت مفاتيح الشام. وإني لأنظر قصورها الحمراء الساعة. الثانية: أُعطيت فارس. وإني لأبصر قصر المدائن الأبيض. الثالثة: أُعطيت مفاتيح اليمن. وإني لأبصر أبواب صنعاء من مكاني.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "الأولى: أُعطيت", "e": "مفاتيح الشام.", "ds": "وإني لأنظر", "de": "الحمراء الساعة."}, {"s": "الثانية: أُعطيت", "e": "أُعطيت فارس.", "ds": "وإني لأبصر", "de": "المدائن الأبيض."}, {"s": "الثالثة: أُعطيت", "e": "مفاتيح اليمن.", "ds": "وإني لأبصر", "de": "من مكاني."}]}], "marks": [{"t": "focus", "w": "البشارات الثلاث"}], "review": "", "src": "يقول بسم الله ثم ضرب ضربه"},
+ {"id": "c27", "sectionId": "s3", "level": 3, "anchor": "المؤمنون والأحزاب", "pattern": "quran", "q": "﴿وَلَمَّا رَأَى الْمُؤْمِنُونَ الْأَحْزَابَ قَالُوا هَٰذَا مَا وَعَدَنَا اللَّهُ وَرَسُولُهُ﴾\nلماذا ازداد المؤمنون إيمانًا مع شدة الضائقة؟", "a": "لأنهم علموا أن نصر الله يأتي بعد اشتداد الأزمات. فهم يعلمون قدر الله وعظمته وقوته، فما زادهم البلاء إلا إيمانًا وتسليمًا.", "blocks": [{"type": "ans", "s": "لأنهم علموا", "e": "اشتداد الأزمات.", "core": true}, {"type": "wajh", "s": "فهم يعلمون", "e": "إيمانًا وتسليمًا."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "ولما راى المؤمنون الاحزاب قالوا هذا"},
+ {"id": "c28", "sectionId": "s3", "level": 3, "anchor": "المنافقون والأحزاب", "pattern": "quran", "q": "﴿وَإِذْ يَقُولُ الْمُنَافِقُونَ وَالَّذِينَ فِي قُلُوبِهِم مَّرَضٌ مَّا وَعَدَنَا اللَّهُ وَرَسُولُهُ إِلَّا غُرُورًا﴾\nعلى أي أساس قيّم المنافقون الموقف؟", "a": "على رؤية الفجوة المادية الواسعة وحدها. بين إمكانيات المسلمين وإمكانيات الأحزاب، ولم يقدّروا قدر الله وعظمته.", "blocks": [{"type": "ans", "s": "على رؤية", "e": "الواسعة وحدها.", "core": true}, {"type": "wajh", "s": "بين إمكانيات", "e": "الله وعظمته."}], "marks": [{"t": "focus", "w": "أي أساس"}], "review": "", "src": "واذ يقول المنافقون والذين في قلوبهم"},
+ {"id": "c29", "sectionId": "s3", "level": 4, "anchor": "مؤمنون ومنافقون", "pattern": "compare", "q": "تقييم الموقف في الأحزاب: ما الفرق بين نظرة المؤمنين ونظرة المنافقين؟", "a": "المؤمنون نظروا إلى قدر الله، فعلموا أن النصر قريب لأن الأزمة اشتدت. أما المنافقون فنظروا إلى الفجوة المادية وحدها، فقالوا: ما وعدنا الله ورسوله إلا غرورًا.", "blocks": [{"type": "cols", "parts": [{"s": "المؤمنون نظروا", "e": "الأزمة اشتدت."}, {"s": "أما المنافقون", "e": "إلا غرورًا."}]}], "marks": [{"t": "focus", "w": "الفرق"}], "review": "", "src": "المسلمون في هذه الدائقه علموا ان"},
+ {"id": "c30", "sectionId": "s3", "level": 2, "anchor": "النصر بعد الأزمة", "pattern": "method", "q": "ما القاعدة التي استنبطها الشيخ من الأحزاب في علاقة الأزمة بالنصر؟", "a": "نصر الله يأتي بعد اشتداد الأزمات. والأزمة في الأمة اليوم اشتدت جدًّا واستحكمت حلقاتها، فسيأتي النصر إن شاء الله.", "blocks": [{"type": "rule", "s": "نصر الله", "e": "اشتداد الأزمات.", "core": true}, {"type": "ex", "s": "والأزمة في", "e": "شاء الله."}], "marks": [{"t": "focus", "w": "القاعدة"}], "review": "", "src": "لان نصر الله عز وجل ياتي"},
+ {"id": "c31", "sectionId": "s3", "level": 3, "anchor": "كل نفس رهينة", "pattern": "quran", "q": "﴿كُلُّ نَفْسٍ بِمَا كَسَبَتْ رَهِينَةٌ﴾ و﴿وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ﴾\nكيف استدل الشيخ بهما على دور الفرد في بناء الأمة؟", "a": "لن يحاسبك الله إلا على تقصيرك أنت. ولو قصّر كل الناس، فلا تنتظر ناسًا من الخارج يبنون الأمة، فهذا من عدل الله.", "blocks": [{"type": "ans", "s": "لن يحاسبك", "e": "تقصيرك أنت.", "core": true}, {"type": "wajh", "s": "ولو قصّر", "e": "عدل الله."}], "marks": [{"t": "focus", "w": "كيف استدل"}], "review": "", "src": "كل نفس اخواني في الله كل"},
+ {"id": "c32", "sectionId": "s3", "level": 4, "anchor": "انتظار الخارج", "pattern": "calm", "q": "ما التصور الخاطئ الذي صحّحه الشيخ في النقطة الثانية من تعليقه على اليقين؟", "a": "انتظار ناس من الخارج يعيدون بناء الأمة. والصواب أن يسأل كل واحد: أين الدور الذي كلّفني الله به لإعادة إعمارها؟", "blocks": [{"type": "ans", "s": "انتظار ناس", "e": "بناء الأمة.", "core": true}, {"type": "wajh", "s": "والصواب أن", "e": "لإعادة إعمارها؟"}], "marks": [{"t": "focus", "w": "التصور الخاطئ"}], "review": "", "src": "احنا كثير جدا بنستنى ناس من"},
+ {"id": "c33", "sectionId": "s4", "level": 4, "anchor": "المناهج المستوردة", "pattern": "calm", "q": "ما المناهج التي ضرب بها الشيخ مثلًا لمحاولات بناء الأمة على غير منهج النبي ﷺ؟", "a": "الاشتراكية، والرأسمالية، والقوانين الفرنسية والإنجليزية والإيطالية. فنجمع من الشرق والغرب ونختلف ونتشاحن، وتمكث دول على الاشتراكية حتى بعد أن تركتها الدول التي اخترعتها.", "blocks": [{"type": "ans", "s": "الاشتراكية، والرأسمالية،", "e": "والإنجليزية والإيطالية.", "core": true}, {"type": "wajh", "s": "فنجمع من", "e": "التي اخترعتها."}], "marks": [{"t": "focus", "w": "المناهج"}], "review": "", "src": "ناخد المنهج الاشتراكي"},
+ {"id": "c34", "sectionId": "s4", "level": 3, "anchor": "حديث العرباض", "pattern": "quran", "q": "حديث العرباض بن سارية: «وإنه من يعش منكم فسيرى اختلافًا كثيرًا…»\nما العلاج الذي أوصى به النبي ﷺ؟", "a": "«فعليكم بسنتي وسنة الخلفاء الراشدين المهديين، عضّوا عليها بالنواجذ». و«إياكم ومحدثات الأمور، فإن كل بدعة ضلالة»؛ والاختلاف الكثير هو مشكلتنا اليوم بين مناهج الشرق والغرب.", "blocks": [{"type": "ans", "s": "«فعليكم بسنتي", "e": "عليها بالنواجذ».", "core": true}, {"type": "wajh", "s": "و«إياكم ومحدثات", "e": "الشرق والغرب."}], "marks": [{"t": "focus", "w": "العلاج"}], "review": "", "src": "فعليكم بسنتي وسنه الخلفاء الراشدين المهديين"},
+ {"id": "c35", "sectionId": "s4", "level": 6, "anchor": "سياق الموعظة", "pattern": "calm", "q": "حديث العرباض بن سارية: كيف وصف الموعظة، وماذا طلب الصحابة؟", "a": "موعظة بليغة وجلت منها القلوب وذرفت منها العيون. فقالوا: كأنها موعظة مودِّع فأوصنا، فأوصاهم بتقوى الله والسمع والطاعة وإن تأمّر عليهم عبد.", "blocks": [{"type": "ans", "s": "موعظة بليغة", "e": "منها العيون.", "core": true}, {"type": "wajh", "s": "فقالوا: كأنها", "e": "عليهم عبد."}], "marks": [{"t": "focus", "w": "كيف وصف"}], "review": "", "src": "وعظنا رسول الله صلى الله عليه"},
+ {"id": "c36", "sectionId": "s4", "level": 1, "anchor": "حتمية دراسة السيرة", "pattern": "method", "q": "لماذا كانت دراسة حياة النبي ﷺ والخلفاء الراشدين أمرًا حتميًّا لمن أراد بناء الأمة؟", "a": "لأن البناء لا يصلح على غير منهجه ﷺ. والوصية عند الاختلاف: «فعليكم بسنتي وسنة الخلفاء الراشدين المهديين».", "blocks": [{"type": "rule", "s": "لأن البناء", "e": "منهجه ﷺ.", "core": true}, {"type": "ex", "s": "والوصية عند", "e": "الراشدين المهديين»."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "من هنا اخواني في الله كانت"},
+ {"id": "c37", "sectionId": "s5", "level": 1, "anchor": "نطاق المجموعة", "pattern": "calm", "q": "ما نطاق هذه المجموعة من محاضرات السيرة، وما الذي ليس من غرضها؟", "a": "العهد المكي من السيرة النبوية. وليس غرضها استقصاء كل واقعة في فترة مكة، فهذا يطول شرحه ويعجز البيان عن وصفه.", "blocks": [{"type": "ans", "s": "العهد المكي", "e": "السيرة النبوية.", "core": true}, {"type": "wajh", "s": "وليس غرضها", "e": "عن وصفه."}], "marks": [{"t": "focus", "w": "نطاق"}], "review": "", "src": "نتحدث عن العهد المكي من السيره"},
+ {"id": "c38", "sectionId": "s5", "level": 2, "anchor": "أسباب عدم الاستقصاء", "pattern": "method", "q": "ما الأسباب الأربعة التي تجعل إحصاء كل وقائع السيرة أمرًا صعبًا؟", "a": "دقة تسجيل حياته ﷺ. التنوع العجيب في حياته. الجيل العظيم الذي عاش معه. عظمة الأحداث التي تحتاج تحليلًا.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "دقة تسجيل", "e": "حياته ﷺ."}, {"s": "التنوع العجيب", "e": "في حياته."}, {"s": "الجيل العظيم", "e": "عاش معه."}, {"s": "عظمة الأحداث", "e": "تحتاج تحليلًا."}]}], "marks": [{"t": "focus", "w": "الأسباب الأربعة"}], "review": "", "src": "لن نستطيع ان نحصي كل ما"},
+ {"id": "c39", "sectionId": "s5", "level": 2, "anchor": "دقة التسجيل", "pattern": "calm", "q": "بماذا تميز تسجيل حياة النبي ﷺ عن حياة أي إنسان؟", "a": "سُجّلت كل لحظة منذ بُعث إلى أن مات. ولم تُسجّل حياة إنسان بهذه الدقة، حتى دخل التسجيل بيته وأدق تفاصيل حياته.", "blocks": [{"type": "ans", "s": "سُجّلت كل", "e": "أن مات.", "core": true}, {"type": "wajh", "s": "ولم تُسجّل", "e": "تفاصيل حياته."}], "marks": [{"t": "focus", "w": "بماذا تميز"}], "review": "", "src": "لم تسجل حياه انسان على وجه"},
+ {"id": "c40", "sectionId": "s5", "level": 3, "anchor": "أسوة حسنة", "pattern": "quran", "q": "﴿لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا﴾\nكيف فسّرت هذه الآية دقة تسجيل السيرة؟", "a": "لأنه ﷺ قدوة كاملة وليس بعده نبي إلى يوم القيامة. فنحن مطالبون باتباعه في كل خطوة، فلزم أن تُنقل كل خطوة.", "blocks": [{"type": "ans", "s": "لأنه ﷺ", "e": "يوم القيامة.", "core": true}, {"type": "wajh", "s": "فنحن مطالبون", "e": "كل خطوة."}], "marks": [{"t": "focus", "w": "كيف فسّرت"}], "review": "", "src": "لانه صلى الله عليه وسلم قدوه"},
+ {"id": "c41", "sectionId": "s5", "level": 2, "anchor": "الاتباع في الرضا والغضب", "pattern": "method", "q": "ما حدود اتباع النبي ﷺ التي يطالَب بها المسلم؟", "a": "اتباعه في كل لحظة من حياته. في رضاه وغضبه، وحزنه وسروره، وحلّه وترحاله؛ فإذا رضي فهو موضع رضانا، وإذا غضب فهو موضع غضبنا.", "blocks": [{"type": "rule", "s": "اتباعه في", "e": "من حياته.", "core": true}, {"type": "ex", "s": "في رضاه", "e": "موضع غضبنا."}], "marks": [{"t": "focus", "w": "حدود"}], "review": "", "src": "مطالبين باتباعه في رضاه صلى الله"},
+ {"id": "c42", "sectionId": "s5", "level": 4, "anchor": "حكمة تعدد الزوجات", "pattern": "calm", "q": "ما الحكمة من تعدد زوجات النبي ﷺ التي ذكرها الشيخ في سياق تسجيل السيرة؟", "a": "أن ينقلن حياته الشخصية الداخلية التي لا يراها غيرهن.", "blocks": [{"type": "ans", "s": "أن ينقلن", "e": "يراها غيرهن.", "core": true}], "marks": [{"t": "focus", "w": "الحكمة"}], "review": "", "src": "ولعل سبحان الله من حكم زواجه"},
+ {"id": "c43", "sectionId": "s5", "level": 4, "anchor": "مطارد ومراسل", "pattern": "compare", "q": "من صور التنوع في حياة النبي ﷺ: ما الفرق بين حاله في الهجرة وحاله في مراسلة الملوك؟", "a": "في الهجرة مطارَد مطلوب الرأس هو وأبو بكر، اثنان يهربان من أهل مكة. وفي وقت آخر يرسل الرسائل إلى كسرى وقيصر والمقوقس وملوك الأرض.", "blocks": [{"type": "cols", "parts": [{"s": "في الهجرة", "e": "أهل مكة."}, {"s": "وفي وقت", "e": "وملوك الأرض."}]}], "marks": [{"t": "focus", "w": "الفرق"}], "review": "", "src": "فتاره يكون مطاردا معرضا للاذى والاضطهاد"},
+ {"id": "c44", "sectionId": "s5", "level": 4, "anchor": "فقير وغني", "pattern": "compare", "q": "من صور التنوع في حياة النبي ﷺ: ما الفرق بين حال فقره وحال غناه؟", "a": "فقير معدم يربط على بطنه حجرين، لا يوقد في بيته نار ثلاثة أهلّة في شهرين. ثم غني تأتيه الأموال من كل الجزيرة، يعطي هذا مئة من الإبل وهذا مئة.", "blocks": [{"type": "cols", "parts": [{"s": "فقير معدم", "e": "في شهرين."}, {"s": "ثم غني", "e": "وهذا مئة."}]}], "marks": [{"t": "focus", "w": "الفرق"}], "review": "", "src": "تاره يكون فقيرا معدما يربط على"},
+ {"id": "c45", "sectionId": "s5", "level": 2, "anchor": "حياة تجمع كل الأحوال", "pattern": "calm", "q": "ما القاعدة التي تجمع صور التنوع في حياة النبي ﷺ؟", "a": "كل تنوّع يمكن أن يحدث في حياة رجل أو أمة حدث في حياته. عاهد وحارب، وافتقر واغتنى، وانتصر وهُزم، وتعامل مع المشركين واليهود والنصارى والمنافقين والمؤمنين.", "blocks": [{"type": "ans", "s": "كل تنوّع", "e": "في حياته.", "core": true}, {"type": "wajh", "s": "عاهد وحارب،", "e": "والمنافقين والمؤمنين."}], "marks": [{"t": "focus", "w": "القاعدة"}], "review": "", "src": "كل تنوع ممكن يحصل في حياه"},
+ {"id": "c46", "sectionId": "s5", "level": 2, "anchor": "العظيم وسط العظماء", "pattern": "method", "q": "لماذا لا تنتهي أحداث السيرة بسبب جيل الصحابة؟", "a": "العظيم وسط الناس الهمل لا تكون له أحداث، ووسط العظماء المتفاعلين لا تنتهي أحداثه. فأبو بكر وحده يحتاج عشرات المجلدات، وكذلك عمر وعثمان وعلي وعائشة وحفصة وصفية، وكلها جزء من السيرة.", "blocks": [{"type": "rule", "s": "العظيم وسط", "e": "تنتهي أحداثه.", "core": true}, {"type": "ex", "s": "فأبو بكر", "e": "من السيرة."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "الانسان العظيم اذا عاش في مجتمع"},
+ {"id": "c47", "sectionId": "s5", "level": 6, "anchor": "حرب رمضان", "pattern": "calm", "q": "بأي حدث معاصر مثّل الشيخ لحاجة الأحداث العظيمة إلى التحليل؟", "a": "بحرب رمضان المباركة في مصر. حدثت قبل ثلاثين سنة وما زال يكتب عنها المحللون؛ فكيف بالسيرة وفي كل سنة منها موقعة ضخمة؟", "blocks": [{"type": "ans", "s": "بحرب رمضان", "e": "في مصر.", "core": true}, {"type": "wajh", "s": "حدثت قبل", "e": "موقعة ضخمة؟"}], "marks": [{"t": "focus", "w": "بأي حدث"}], "review": "", "src": "لما حصل في مصر حرب رمضان"},
+ {"id": "c48", "sectionId": "s5", "level": 6, "anchor": "المواقع سنة بسنة", "pattern": "calm", "q": "ما المواقع التي عدّها الشيخ سنة بسنة في العهد المدني؟", "a": "2هـ بدر، و3هـ أحد وبنو قينقاع، و4هـ بنو النضير. و5هـ الأحزاب وبنو قريظة وبنو المصطلق، وهكذا.", "blocks": [{"type": "ans", "s": "2هـ بدر،", "e": "بنو النضير.", "core": true}, {"type": "wajh", "s": "و5هـ الأحزاب", "e": "المصطلق، وهكذا."}], "marks": [{"t": "focus", "w": "سنة بسنة"}], "review": "", "src": "اثنين هجريه بدر ثلاثه هجريه احد"},
+ {"id": "c49", "sectionId": "s5", "level": 2, "anchor": "معين لا ينضب", "pattern": "method", "q": "ما المقصود بأن السيرة «معين لا ينضب»؟", "a": "في كل زمن يستخرج المفكرون منها الجديد. مع أن آلافًا من المفكرين والمحللين فكّروا في الحدث نفسه قبل ذلك.", "blocks": [{"type": "rule", "s": "في كل", "e": "منها الجديد.", "core": true}, {"type": "ex", "s": "مع أن", "e": "قبل ذلك."}], "marks": [{"t": "focus", "w": "معين لا ينضب"}], "review": "", "src": "السيره اخواني في الله معين لا"},
+ {"id": "c50", "sectionId": "s6", "level": 1, "anchor": "القواعد الأربع", "pattern": "method", "q": "ما القواعد الأربع التي تُطبَّق على كل حدث عند دراسة السيرة؟", "a": "فقه المصدر الثاني للتشريع. التعرّف على شخصيته ﷺ وأنه رسول. تعلّم كيف نحبه ﷺ. تعلّم الحكمة.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "فقه المصدر", "e": "الثاني للتشريع."}, {"s": "التعرّف على", "e": "وأنه رسول."}, {"s": "تعلّم كيف", "e": "نحبه ﷺ."}, {"s": "تعلّم الحكمة.", "e": "تعلّم الحكمة."}]}], "marks": [{"t": "focus", "w": "القواعد الأربع"}], "review": "", "src": "هنحط ان شاء الله في دماغنا"},
+ {"id": "c51", "sectionId": "s6", "level": 2, "anchor": "تعريف السنة", "pattern": "calm", "q": "ما تعريف «السنة المطهرة»؟", "a": "كل قول أو فعل أو تقرير لرسول الله ﷺ.", "blocks": [{"type": "def", "s": "كل قول", "e": "الله ﷺ.", "core": true}], "marks": [{"t": "focus", "w": "تعريف"}], "review": "", "src": "السنه المطهره تعريف كلمه السنه هي"},
+ {"id": "c52", "sectionId": "s6", "level": 2, "anchor": "التقرير", "pattern": "calm", "q": "ما المقصود بـ«التقرير» في تعريف السنة؟", "a": "أن يفعل أحد الصحابة فعلًا فيقرّه رسول الله ﷺ. إما بالسكوت عنه، وإما باستحسانه.", "blocks": [{"type": "def", "s": "أن يفعل", "e": "الله ﷺ.", "core": true}, {"type": "excl", "s": "إما بالسكوت", "e": "وإما باستحسانه."}], "marks": [{"t": "focus", "w": "التقرير"}], "review": "", "src": "تقرير بمعنى ان فعل فعله احد"},
+ {"id": "c53", "sectionId": "s6", "level": 2, "anchor": "مصادر التشريع", "pattern": "method", "q": "ما ترتيب مصادر التشريع في الإسلام؟", "a": "القرآن أولًا بلا جدال، ثم السنة ثانيًا بلا جدال، ولا بديل عنهما. ثم مصادر أخرى اختلف الفقهاء في ترتيبها: الإجماع، والقياس، والاستحسان، والمصالح المرسلة، والاستصحاب، والعرف.", "blocks": [{"type": "rule", "s": "القرآن أولًا", "e": "بديل عنهما.", "core": true}, {"type": "ex", "s": "ثم مصادر", "e": "والاستصحاب، والعرف."}], "marks": [{"t": "focus", "w": "ترتيب"}], "review": "", "src": "لم يختلف احد في ان القران"},
+ {"id": "c54", "sectionId": "s6", "level": 3, "anchor": "لتبين للناس", "pattern": "quran", "q": "﴿وَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ﴾\nما وجه الدلالة على أهمية السيرة؟", "a": "أن القرآن نفسه لا يُفهم من غير السنة والسيرة. والسنة لا تُفهم من غير دراسة السيرة، فالسيرة في غاية الأهمية في التشريع.", "blocks": [{"type": "ans", "s": "أن القرآن", "e": "السنة والسيرة.", "core": true}, {"type": "wajh", "s": "والسنة لا", "e": "في التشريع."}], "marks": [{"t": "focus", "w": "وجه الدلالة"}], "review": "", "src": "وانزلنا اليك الذكرى لتبين للناس ما"},
+ {"id": "c55", "sectionId": "s6", "level": 4, "anchor": "السيرة دين", "pattern": "calm", "q": "هل دراسة السيرة مجرد قراءة لطيفة أو تسلية أو سيرة رجل عظيم؟", "a": "لا؛ نحن ندرس في السيرة دينًا. هو الذي ستقابل به ربك وسيسألك عنه؛ فمن فهمها وطبّقها صحيحًا قابل ربه بوجه حسن وعمل صالح.", "blocks": [{"type": "ans", "s": "لا؛ نحن", "e": "السيرة دينًا.", "core": true}, {"type": "wajh", "s": "هو الذي", "e": "وعمل صالح."}], "marks": [{"t": "focus", "w": "مجرد"}], "review": "", "src": "دراسه السيره مش مجرد شيء لطيف"},
+ {"id": "c56", "sectionId": "s6", "level": 3, "anchor": "حديث الأريكة", "pattern": "quran", "q": "حديث: «يوشك رجل منكم متكئًا على أريكته… فيقول: بيننا وبينكم كتاب الله»\nبماذا ردّ النبي ﷺ على هذه المقالة؟", "a": "«ألا وإن ما حرّم رسول الله مثل الذي حرّم الله». تنبأ ﷺ بطائفة تشكك في السنة وتزعم الاكتفاء بالقرآن، والحديث رواه أبو داود والترمذي.", "blocks": [{"type": "ans", "s": "«ألا وإن", "e": "حرّم الله».", "core": true}, {"type": "wajh", "s": "تنبأ ﷺ", "e": "داود والترمذي."}], "marks": [{"t": "focus", "w": "بماذا ردّ"}], "review": "", "src": "يوشك رجل منكم متكئا على اريكته"},
+ {"id": "c57", "sectionId": "s6", "level": 3, "anchor": "حجية السنة من القرآن", "pattern": "quran", "q": "بأي ثلاث آيات يُرد على من يزعم الاكتفاء بالقرآن دون السنة؟", "a": "﴿مَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ﴾ و﴿فَلَا وَرَبِّكَ لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ﴾ و﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ﴾. وهي من القرآن الذي يؤمنون به، والصحابة ما كانوا يفرّقون أبدًا بين قرآن وسنة.", "blocks": [{"type": "ans", "s": "﴿مَّن يُطِعِ", "e": "الرَّسُولُ فَخُذُوهُ﴾.", "core": true}, {"type": "wajh", "s": "وهي من", "e": "قرآن وسنة."}], "marks": [{"t": "focus", "w": "ثلاث آيات"}], "review": "جواب يجمع ثلاث آيات", "src": "من يطع الرسول فقد اطاع الله"},
+ {"id": "c58", "sectionId": "s6", "level": 3, "anchor": "حتى يحكموك", "pattern": "quran", "q": "﴿فَلَا وَرَبِّكَ لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ﴾\nمن المقصود بالتحكيم في الآية، وعلى أي شيء تدل؟", "a": "تحكيم النبي ﷺ نفسه. فلا إيمان إلا بتحكيمه والتسليم لقضائه بلا حرج، وهذا دليل حجية السنة.", "blocks": [{"type": "ans", "s": "تحكيم النبي", "e": "ﷺ نفسه.", "core": true}, {"type": "wajh", "s": "فلا إيمان", "e": "حجية السنة."}], "marks": [{"t": "focus", "w": "من المقصود"}], "review": "", "src": "فلا وربك لا يؤمنون حتى يحكموك"},
+ {"id": "c59", "sectionId": "s6", "level": 1, "anchor": "أهم شيء في شخصيته", "pattern": "calm", "q": "ما أهم شيء في شخصية النبي ﷺ يجب استحضاره عند كل موقف من السيرة؟", "a": "أنه رسول من عند رب العالمين. فهو في حقيقته ناقل عن رب العزة، فيؤخذ حديثه وسيرته على هذا القدر من العظمة.", "blocks": [{"type": "ans", "s": "أنه رسول", "e": "رب العالمين.", "core": true}, {"type": "wajh", "s": "فهو في", "e": "من العظمة."}], "marks": [{"t": "focus", "w": "أهم شيء"}], "review": "", "src": "اهم حاجه في حياه رسول الله"},
+ {"id": "c60", "sectionId": "s6", "level": 2, "anchor": "لماذا رسول من البشر", "pattern": "calm", "q": "لماذا خاطب الله عباده عن طريق رسول من البشر؟", "a": "لأنه شاء ألا يكلّم عباده في الدنيا كفاحًا. وأبقى ذلك جزاءً ونعيمًا لمن دخل الجنة، واختار محمدًا ﷺ من كل الخلق ليبلّغ عنه.", "blocks": [{"type": "ans", "s": "لأنه شاء", "e": "الدنيا كفاحًا.", "core": true}, {"type": "wajh", "s": "وأبقى ذلك", "e": "ليبلّغ عنه."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "شاء الله عز وجل اخواني في"},
+ {"id": "c61", "sectionId": "s6", "level": 3, "anchor": "وما ينطق عن الهوى", "pattern": "quran", "q": "﴿وَمَا يَنطِقُ عَنِ الْهَوَىٰ ۝ إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ﴾\nما الذي تقرره في التعامل مع السيرة؟", "a": "أن النبي ﷺ ناقل عن ربه، فما يقوله وحي. فالسيرة هي النموذج العملي التطبيقي الذي رسمه الله لخلقه ليقتدوا به.", "blocks": [{"type": "ans", "s": "أن النبي", "e": "يقوله وحي.", "core": true}, {"type": "wajh", "s": "فالسيرة هي", "e": "ليقتدوا به."}], "marks": [{"t": "focus", "w": "ما الذي تقرره"}], "review": "", "src": "وما ينطق عن الهوى ان هو"},
+ {"id": "c62", "sectionId": "s6", "level": 2, "anchor": "فعله مراد الله", "pattern": "method", "q": "إذا ثبت أن النبي ﷺ فعل فعلًا ما، فما حكمه بالنسبة لنا؟", "a": "فهو ما أراده الله منا. والسيرة كالكتالوج، والدليل في الصحراء، والبوصلة في البحر؛ ومن غيرها نهلك لا محالة.", "blocks": [{"type": "rule", "s": "فهو ما", "e": "الله منا.", "core": true}, {"type": "ex", "s": "والسيرة كالكتالوج،", "e": "لا محالة."}], "marks": [{"t": "focus", "w": "فما حكمه"}], "review": "", "src": "لو ثبت فعلا اخواني في الله"},
+ {"id": "c63", "sectionId": "s6", "level": 4, "anchor": "الفرض والنافلة", "pattern": "compare", "q": "صلاة الظهر: هل الفرض وحي والنوافل قبلها وبعدها اجتهاد نبوي؟", "a": "الفرض أربع ركعات شرعه الله. والنافلة قبله وبعده شرعها الله أيضًا وجعلها نافلة، لا من اختراع النبي ﷺ. فكل شيء في الآخر مردّه إلى الله.", "blocks": [{"type": "cols", "parts": [{"s": "الفرض أربع", "e": "شرعه الله."}, {"s": "والنافلة قبله", "e": "النبي ﷺ."}]}, {"type": "alert", "s": "فكل شيء", "e": "إلى الله."}], "marks": [{"t": "focus", "w": "اجتهاد نبوي"}], "review": "", "src": "النوافل الاخواني في الله ليست من"},
+ {"id": "c64", "sectionId": "s6", "level": 2, "anchor": "تعديل الوحي", "pattern": "calm", "q": "إذا اختار النبي ﷺ في حدث ما رأيًا أقل درجة من غيره، فماذا يحدث؟", "a": "ينزل الوحي فيعدّل المسار. ويختار له الأصوب الأكمل الذي يصلح للأمة في زمانه وإلى يوم القيامة، فهو لا يخطو إلا بوحي أو بتعديل من الوحي.", "blocks": [{"type": "ans", "s": "ينزل الوحي", "e": "فيعدّل المسار.", "core": true}, {"type": "wajh", "s": "ويختار له", "e": "من الوحي."}], "marks": [{"t": "focus", "w": "فماذا يحدث"}], "review": "", "src": "لو في حدث من الاحداث اختار"},
+ {"id": "c65", "sectionId": "s6", "level": 1, "anchor": "منزلة حبه", "pattern": "calm", "q": "ما منزلة حب النبي ﷺ من الإيمان؟", "a": "يجب أن يفوق كل حب، وإلا ففي الإيمان خلل. والحديث: «لا يؤمن العبد حتى أكون أحب إليه من أهله وماله والناس أجمعين».", "blocks": [{"type": "ans", "s": "يجب أن", "e": "الإيمان خلل.", "core": true}, {"type": "wajh", "s": "والحديث: «لا", "e": "والناس أجمعين»."}], "marks": [{"t": "focus", "w": "منزلة"}], "review": "", "src": "حب الرسول صلى الله عليه وسلم"},
+ {"id": "c66", "sectionId": "s6", "level": 4, "anchor": "لفظ حلاوة الإيمان", "pattern": "calm", "q": "«أن يكون الله ورسوله أحب إليه مما سواهما»: في أي حديث وردت هذه العبارة؟", "a": "ذكرها الشيخ بصيغة «لا يؤمن أحدكم حتى…». والمعروف أنها في حديث أنس في الصحيحين: «ثلاث من كن فيه وجد حلاوة الإيمان».", "blocks": [{"type": "ans", "s": "ذكرها الشيخ", "e": "أحدكم حتى…».", "core": true}, {"type": "edit", "s": "والمعروف أنها", "e": "حلاوة الإيمان»."}], "marks": [{"t": "focus", "w": "في أي حديث"}], "review": "تصحيح تحريري للفظ الحديث", "src": "لا يؤمن احدكم حتى يكون الله"},
+ {"id": "c67", "sectionId": "s6", "level": 5, "anchor": "الآن يا عمر", "pattern": "method", "q": "حوار عمر بن الخطاب مع النبي ﷺ في المحبة: كيف انتهى، وما عبرته؟", "a": "قال عمر: لأنت أحب إليّ من كل شيء إلا نفسي. فقال ﷺ: لا، حتى أكون أحب إليك من نفسك. فقال عمر: فإنك الآن والله أحب إليّ من نفسي. فقال ﷺ: الآن يا عمر. أي الآن اكتمل الإيمان والصدق مع الله؛ فراجع نفسك: هل تقدّم أحكامه ﷺ في كل حياتك؟", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "قال عمر:", "e": "إلا نفسي."}, {"s": "فقال ﷺ:", "e": "من نفسك."}, {"s": "فقال عمر:", "e": "من نفسي."}, {"s": "فقال ﷺ:", "e": "يا عمر."}]}, {"type": "alert", "s": "أي الآن", "e": "كل حياتك؟"}], "marks": [{"t": "focus", "w": "كيف انتهى"}], "review": "", "src": "قال عمر بن الخطاب يا رسول"},
+ {"id": "c68", "sectionId": "s6", "level": 3, "anchor": "فاتبعوني يحببكم الله", "pattern": "quran", "q": "﴿قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ﴾\nما الذي تقرره في الصدق مع الله؟", "a": "لن تكون صادقًا مع الله في محبته إلا باتباع النبي ﷺ.", "blocks": [{"type": "ans", "s": "لن تكون", "e": "النبي ﷺ.", "core": true}], "marks": [{"t": "focus", "w": "ما الذي تقرره"}], "review": "", "src": "لن تكون صادقا مع الله عز"},
+ {"id": "c69", "sectionId": "s6", "level": 2, "anchor": "المعرفة تولد الحب", "pattern": "method", "q": "كيف تعين دراسة السيرة على حب النبي ﷺ؟", "a": "التعرّف على دقائق الحياة ومواطن العظمة يولّد الحب، والتعرّف السطحي لا يولّده. وكلما عرفته أكثر أحببته أكثر، وكلما أحببته أكثر ازداد إيمانك؛ علاقة تفاعلية.", "blocks": [{"type": "rule", "s": "التعرّف على", "e": "لا يولّده.", "core": true}, {"type": "ex", "s": "وكلما عرفته", "e": "علاقة تفاعلية."}], "marks": [{"t": "focus", "w": "كيف"}], "review": "", "src": "التعرف السطحي على شخصيه ما لا"},
+ {"id": "c70", "sectionId": "s6", "level": 3, "anchor": "منّة البعثة", "pattern": "quran", "q": "﴿لَقَدْ مَنَّ اللَّهُ عَلَى الْمُؤْمِنِينَ إِذْ بَعَثَ فِيهِمْ رَسُولًا مِّنْ أَنفُسِهِمْ﴾\nكيف عدّ الله بعثة النبي ﷺ في هذه الآية؟", "a": "عدّها نعمة ومنّة على المؤمنين. يتلو عليهم آياته ويزكيهم ويعلمهم الكتاب والحكمة بعد أن كانوا في ضلال مبين.", "blocks": [{"type": "ans", "s": "عدّها نعمة", "e": "على المؤمنين.", "core": true}, {"type": "wajh", "s": "يتلو عليهم", "e": "ضلال مبين."}], "marks": [{"t": "focus", "w": "كيف عدّ"}], "review": "", "src": "لقد عد الله عز وجل محمدا"},
+ {"id": "c71", "sectionId": "s6", "level": 3, "anchor": "آية التوبة 24", "pattern": "quran", "q": "﴿قُلْ إِن كَانَ آبَاؤُكُمْ وَأَبْنَاؤُكُمْ… أَحَبَّ إِلَيْكُم مِّنَ اللَّهِ وَرَسُولِهِ وَجِهَادٍ فِي سَبِيلِهِ فَتَرَبَّصُوا﴾\nما خطورة تقديم حب غير النبي ﷺ عليه بحسب الآية؟", "a": "تهديد بأن يكون الإنسان من الفاسقين. فالمسألة ليست ارتفاعًا في قدر الإيمان فقط: ﴿وَاللَّهُ لَا يَهْدِي الْقَوْمَ الْفَاسِقِينَ﴾.", "blocks": [{"type": "ans", "s": "تهديد بأن", "e": "من الفاسقين.", "core": true}, {"type": "wajh", "s": "فالمسألة ليست", "e": "الْقَوْمَ الْفَاسِقِينَ﴾."}], "marks": [{"t": "focus", "w": "خطورة"}], "review": "", "src": "قل ان كان اباؤكم وابناؤكم واخوانكم"},
+ {"id": "c72", "sectionId": "s6", "level": 2, "anchor": "تعريف الحكمة", "pattern": "calm", "q": "ما تعريف «الحكمة» التي نتعلمها من السيرة؟", "a": "أن تعرف كيف تضع الأمر في نصابه، وكيف تفضّل رأيًا على رأي. وحياته ﷺ هي الحكمة بعينها: إذا اختار رأيًا فهو الحكيم، وإذا فعل فعلًا فهو الحكيم.", "blocks": [{"type": "def", "s": "أن تعرف", "e": "على رأي.", "core": true}, {"type": "wajh", "s": "وحياته ﷺ", "e": "فهو الحكيم."}], "marks": [{"t": "focus", "w": "تعريف"}], "review": "", "src": "الحكمه اخي في الله هي ان"},
+ {"id": "c73", "sectionId": "s6", "level": 6, "anchor": "امتلاك القلوب", "pattern": "calm", "q": "ما المثال الأول الذي ذكره الشيخ لحكمة النبي ﷺ، وما الذي يميزه؟", "a": "فن امتلاك القلوب. لم يكن يملك قلوب أصدقائه فقط بل قلوب أعدائه أيضًا، وفصّله الشيخ في اثنتي عشرة محاضرة سابقة.", "blocks": [{"type": "ans", "s": "فن امتلاك", "e": "امتلاك القلوب.", "core": true}, {"type": "wajh", "s": "لم يكن", "e": "محاضرة سابقة."}], "marks": [{"t": "focus", "w": "المثال الأول"}], "review": "", "src": "حكمته صلى الله عليه وسلم في"},
+ {"id": "c74", "sectionId": "s6", "level": 2, "anchor": "حكمة المرحلية", "pattern": "calm", "q": "ما المقصود بـ«حكمة المرحلية»؟", "a": "الاعتراف بفقه الواقع: لكل مرحلة قرارها المناسب. فلا يصح أن يقال: فعل ﷺ كذا في يوم كذا، دون دراسة الملابسات والظروف التي كانت حول الموقف.", "blocks": [{"type": "def", "s": "الاعتراف بفقه", "e": "قرارها المناسب.", "core": true}, {"type": "wajh", "s": "فلا يصح", "e": "حول الموقف."}], "marks": [{"t": "focus", "w": "المرحلية"}], "review": "", "src": "حكمه المرحليه الاعتراف اخواني في الله"},
+ {"id": "c75", "sectionId": "s6", "level": 4, "anchor": "الأصنام بين مرحلتين", "pattern": "compare", "q": "الأصنام في حياة النبي ﷺ: كيف اختلف موقفه منها بين مكة وما بعد الفتح؟", "a": "في مكة طاف ثلاث عشرة سنة بالكعبة وفيها ثلاثمئة وستون صنمًا فما رفع معولًا. وبعد فتح مكة لم يقبل بوجود صنم واحد في جزيرة العرب. وذكر الشيخ بعث خالد إلى الطائف، والمعروف أنه بُعث لهدم العزّى، وأن اللات هدمها المغيرة بن شعبة.", "blocks": [{"type": "cols", "parts": [{"s": "في مكة", "e": "رفع معولًا."}, {"s": "وبعد فتح", "e": "جزيرة العرب."}]}, {"type": "edit", "s": "وذكر الشيخ", "e": "بن شعبة."}], "marks": [{"t": "focus", "w": "كيف اختلف"}], "review": "بلوك تصحيح تحريري", "src": "كان في فتره من فترات حياته"},
+ {"id": "c76", "sectionId": "s6", "level": 4, "anchor": "الرايات الحمر والغامدية", "pattern": "compare", "q": "الزنا في حياة النبي ﷺ: ما الفرق بين موقفه من الرايات الحمر في مكة وموقفه من الغامدية؟", "a": "في مكة عاش ثلاث عشرة سنة وفيها الرايات الحمر فما حطّم خيمة منها. وفي ظرف آخر أصرّ على إقامة الحد على الغامدية لأنها زنت.", "blocks": [{"type": "cols", "parts": [{"s": "في مكة", "e": "خيمة منها."}, {"s": "وفي ظرف", "e": "لأنها زنت."}]}], "marks": [{"t": "focus", "w": "الفرق"}], "review": "", "src": "الرسول صلى الله عليه وسلم كان"},
+ {"id": "c77", "sectionId": "s6", "level": 4, "anchor": "آل ياسر وبنو قينقاع", "pattern": "compare", "q": "رد العدوان في حياة النبي ﷺ: ما الفرق بين موقفه من تعذيب آل ياسر وموقفه من بني قينقاع؟", "a": "مع آل ياسر اكتفى بقوله: «صبرًا آل ياسر فإن موعدكم الجنة»، ولم يرفع سيفًا ولم يأمر أحدًا بقتل أبي جهل. ومع بني قينقاع سيّر جيشًا كاملًا لقتل رجل مسلم واحد بعد كشف عورة امرأة مسلمة.", "blocks": [{"type": "cols", "parts": [{"s": "مع آل", "e": "أبي جهل."}, {"s": "ومع بني", "e": "امرأة مسلمة."}]}], "marks": [{"t": "focus", "w": "الفرق"}], "review": "", "src": "يوما يمر الرسول صلى الله عليه"},
+ {"id": "c78", "sectionId": "s6", "level": 3, "anchor": "صبرًا آل ياسر", "pattern": "quran", "q": "حديث: «صبرًا آل ياسر، فإن موعدكم الجنة»\nفي أي ظرف قاله النبي ﷺ، وماذا يُستفاد منه في فقه المرحلة؟", "a": "قاله وهو يمرّ عليهم يعذَّبون عذابًا أدّى إلى قتل ياسر وسمية. فاكتفى بالتصبير ولم يدفع بالقوة، لأن تلك مرحلة الكف في مكة.", "blocks": [{"type": "ans", "s": "قاله وهو", "e": "ياسر وسمية.", "core": true}, {"type": "wajh", "s": "فاكتفى بالتصبير", "e": "في مكة."}], "marks": [{"t": "focus", "w": "في أي ظرف"}], "review": "", "src": "صبرا ال ياسر فان موعدكم الجنه"},
+ {"id": "c79", "sectionId": "s6", "level": 4, "anchor": "المعاهدة والحرب", "pattern": "compare", "q": "اليهود في حياة النبي ﷺ: لماذا لا يصح الاستدلال بمعاهدته لهم وحدها؟", "a": "في زمن عاهد اليهود. وفي زمن بعده حاربهم. فلا بد من دراسة الظروف والملابسات التي كانت حول المعاهدة قبل الاستدلال بها.", "blocks": [{"type": "cols", "parts": [{"s": "في زمن", "e": "عاهد اليهود."}, {"s": "وفي زمن", "e": "بعده حاربهم."}]}, {"type": "alert", "s": "فلا بد", "e": "الاستدلال بها."}], "marks": [{"t": "focus", "w": "لماذا لا يصح"}], "review": "", "src": "كان في زمن يعاهد اليهود وفي"},
+ {"id": "c80", "sectionId": "s6", "level": 2, "anchor": "لا استدلال دون ملابسات", "pattern": "method", "q": "ما الشرط الذي وضعه الشيخ قبل الاستدلال بفعل من أفعال النبي ﷺ؟", "a": "دراسة الملابسات والظروف التي كانت حول الموقف. فجائز أن يكون الوقت وقت حرب لا معاهدة، أو وقت معاهدة لا حرب؛ والحكمة اختيار القرار المناسب في الوقت المناسب.", "blocks": [{"type": "rule", "s": "دراسة الملابسات", "e": "حول الموقف.", "core": true}, {"type": "ex", "s": "فجائز أن", "e": "الوقت المناسب."}], "marks": [{"t": "focus", "w": "الشرط"}], "review": "", "src": "ما ينفعش تقول الرسول صلى الله"},
+ {"id": "c81", "sectionId": "s6", "level": 2, "anchor": "مراحل القتال", "pattern": "method", "q": "ما مراحل موقف النبي ﷺ من القتال التي ذكرها الشيخ؟", "a": "يومًا يكفّ يده عن القتال. ويومًا يقاتل من قاتله. ويومًا يقاتل كل الكفار.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "يومًا يكفّ", "e": "عن القتال."}, {"s": "ويومًا يقاتل", "e": "من قاتله."}, {"s": "ويومًا يقاتل", "e": "كل الكفار."}]}], "marks": [{"t": "focus", "w": "مراحل"}], "review": "", "src": "الرسول صلى الله عليه وسلم كان يكف"},
+ {"id": "c82", "sectionId": "s6", "level": 2, "anchor": "حكمة التدرج", "pattern": "calm", "q": "ما «حكمة التدرج»، وما أمثلتها في التشريع؟", "a": "التدرج في التربية وفي تغيير المنكر. كتحريم الخمر بالتدرج، وتحريم الربا، والأمر بالجهاد؛ وكل مرحلة نصل إليها نبني عليها مرحلة أخرى.", "blocks": [{"type": "def", "s": "التدرج في", "e": "تغيير المنكر.", "core": true}, {"type": "wajh", "s": "كتحريم الخمر", "e": "مرحلة أخرى."}], "marks": [{"t": "focus", "w": "التدرج"}], "review": "", "src": "حكمه التدرج التدرج في التربيه التدرج"},
+ {"id": "c83", "sectionId": "s6", "level": 2, "anchor": "حكمة الوسطية", "pattern": "calm", "q": "ما «حكمة الوسطية»، وما مقياسها؟", "a": "لا إفراط ولا تفريط. ولكل إنسان تعريف للإفراط والتفريط، فالمقياس سيرة الرسول ﷺ.", "blocks": [{"type": "def", "s": "لا إفراط", "e": "ولا تفريط.", "core": true}, {"type": "wajh", "s": "ولكل إنسان", "e": "الرسول ﷺ."}], "marks": [{"t": "focus", "w": "مقياسها"}], "review": "", "src": "حكمه الوسطيه وكذلك جعلناكم امه وسطا"},
+ {"id": "c84", "sectionId": "s6", "level": 2, "anchor": "أمثلة الوسطية", "pattern": "method", "q": "ما أمثلة التوازن في حياة النبي ﷺ التي ذكرها الشيخ لحكمة الوسطية؟", "a": "يأمر بالزواج ويتزوج، ولا يلهيه عن الجهاد والنفقة والدعوة. يأمر بالعمل ويبارك اليد الخشنة، دون إفراط يضيع حق الله والعباد والأهل والأمة. لا يوقد في بيته النار شهرين، فإذا حضر الطعام أكل من أطيابه. يصلي وينام، ويصوم ويفطر.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "يأمر بالزواج", "e": "والنفقة والدعوة."}, {"s": "يأمر بالعمل", "e": "والأهل والأمة."}, {"s": "لا يوقد", "e": "من أطيابه."}, {"s": "يصلي وينام،", "e": "ويصوم ويفطر."}]}], "marks": [{"t": "focus", "w": "أمثلة"}], "review": "خطوات مترابطة تتجاوز 60 كلمة", "src": "الرسول صلى الله عليه وسلم يامر بالزواج"},
+ {"id": "c85", "sectionId": "s7", "level": 6, "anchor": "مجموعات المراجع", "pattern": "method", "q": "ما مجموعات المراجع التي رجع إليها الشيخ في بحث السيرة؟", "a": "القرآن الكريم وتفاسيره: ابن كثير والقرطبي وفي ظلال القرآن. كتب الأحاديث وشروحها: البخاري وفتح الباري، ومسلم وشرح النووي، والسنن، ومسند أحمد. كتب السيرة: ابن هشام، والرحيق المختوم، وزاد المعاد، وغيرها. كتب الصحابة والتاريخ والفقه والعقيدة والتزكية.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "القرآن الكريم", "e": "ظلال القرآن."}, {"s": "كتب الأحاديث", "e": "ومسند أحمد."}, {"s": "كتب السيرة:", "e": "المعاد، وغيرها."}, {"s": "كتب الصحابة", "e": "والعقيدة والتزكية."}]}], "marks": [{"t": "focus", "w": "مجموعات"}], "review": "", "src": "لكن اهم المراجع التي رجعت اليها"},
+ {"id": "c86", "sectionId": "s7", "level": 4, "anchor": "ابن إسحاق وابن هشام", "pattern": "compare", "q": "سيرة ابن إسحاق وسيرة ابن هشام: ما العلاقة بينهما، وما التنبيه في الاعتماد على ابن هشام؟", "a": "ابن إسحاق كتابه ضاع وليس بين أيدينا. وابن هشام نقل عنه معظم النقل، وهو الذي بقي. لكن في سيرة ابن هشام أحداث كثيرة غير موثقة، فيُدرس كتاب محقق مثل «صحيح سيرة ابن هشام».", "blocks": [{"type": "cols", "parts": [{"s": "ابن إسحاق", "e": "بين أيدينا."}, {"s": "وابن هشام", "e": "الذي بقي."}]}, {"type": "alert", "s": "لكن في", "e": "ابن هشام»."}], "marks": [{"t": "focus", "w": "العلاقة"}], "review": "", "src": "ابن هشام طبعا نقل معظم النقل"},
+ {"id": "c87", "sectionId": "s7", "level": 6, "anchor": "سبل الهدى والرشاد", "pattern": "calm", "q": "من مؤلف «سبل الهدى والرشاد في سيرة خير العباد»، وما حجمها؟", "a": "الإمام محمد بن يوسف الصالحي الشامي من علماء القرن العاشر الهجري. موسوعة في اثني عشر مجلدًا كبيرًا، كل مجلد نحو ثمانمئة صفحة.", "blocks": [{"type": "ans", "s": "الإمام محمد", "e": "العاشر الهجري.", "core": true}, {"type": "wajh", "s": "موسوعة في", "e": "ثمانمئة صفحة."}], "marks": [{"t": "focus", "w": "من مؤلف"}], "review": "", "src": "موسوعه سبل الهدى والرشاد في سيره"},
+ {"id": "c88", "sectionId": "s7", "level": 2, "anchor": "سياسة المجموعة", "pattern": "method", "q": "ما السياسة العامة التي التزمتها هذه المجموعة في دراسة السيرة؟", "a": "تحرّي الصحيح قدر المستطاع، وترك الشيق غير الصحيح. التركيز على استنباط قواعد بناء الأمة والأحداث التي تشبه واقعنا. فقد تُسهب في حدث يُظن صغيرًا، وتختصر حدثًا يُرى كبيرًا، لا تقليلًا منه بل لمنظور المجموعة.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "تحرّي الصحيح", "e": "غير الصحيح."}, {"s": "التركيز على", "e": "تشبه واقعنا."}]}, {"type": "alert", "s": "فقد تُسهب", "e": "لمنظور المجموعة."}], "marks": [{"t": "focus", "w": "السياسة العامة"}], "review": "", "src": "السياسه بتقول اننا نتحرى الصحيح قدر"},
+ {"id": "c89", "sectionId": "s7", "level": 2, "anchor": "تحري الصحيح", "pattern": "calm", "q": "لماذا تعتمد المجموعة على الصحيح وتترك الأحداث الشيقة غير الصحيحة؟", "a": "لأنها تستخرج قواعد هامة لبناء الأمة.", "blocks": [{"type": "ans", "s": "لأنها تستخرج", "e": "لبناء الأمة.", "core": true}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "لان احنا بنخرج قواعد هامه لبناء"},
+ {"id": "c90", "sectionId": "s7", "level": 1, "anchor": "البداية من البعثة", "pattern": "calm", "q": "من أين تبدأ المجموعة التعليق على أحداث السيرة، ولماذا؟", "a": "من البعثة لا من الميلاد. لأن التركيز على الأحداث الهامة في التشريع، والتشريع الإسلامي لم يبدأ إلا بالبعثة.", "blocks": [{"type": "ans", "s": "من البعثة", "e": "من الميلاد.", "core": true}, {"type": "wajh", "s": "لأن التركيز", "e": "إلا بالبعثة."}], "marks": [{"t": "focus", "w": "من أين"}], "review": "", "src": "احنا هنبتدي من بعثه رسول الله"},
+ {"id": "c91", "sectionId": "s7", "level": 6, "anchor": "المحاضرة التالية", "pattern": "calm", "q": "ما موضوع المحاضرة الثانية من مقدمة السيرة، وما الغرض منه؟", "a": "حال العالم كله قبل البعثة. لنعرف قيمة النور الذي جاء به ﷺ، ثم المقارنة بوضعنا الآن لنعلم أن العالم يحتاج الإسلام كما احتاجه زمن البعثة.", "blocks": [{"type": "ans", "s": "حال العالم", "e": "قبل البعثة.", "core": true}, {"type": "wajh", "s": "لنعرف قيمة", "e": "زمن البعثة."}], "marks": [{"t": "focus", "w": "موضوع"}], "review": "", "src": "في المحاضره القادمه ان شاء الله"},
+ {"id": "c92", "sectionId": "s6", "level": 2, "anchor": "عكسية: السنة", "pattern": "calm", "q": "ما المصطلح الذي يُعرَّف بأنه «كل قول أو فعل أو تقرير لرسول الله ﷺ»؟", "a": "السنة المطهرة، وهي المصدر الثاني للتشريع.", "blocks": [{"type": "ans", "s": "السنة المطهرة،", "e": "الثاني للتشريع.", "core": true}], "marks": [{"t": "focus", "w": "المصطلح"}], "review": "", "src": "السنه المطهره تعريف كلمه السنه هي"},
+ {"id": "c93", "sectionId": "s6", "level": 2, "anchor": "عكسية: المرحلية", "pattern": "calm", "q": "ما اسم الحكمة التي تعني «اختيار القرار المناسب في الوقت المناسب بعد دراسة ظروف المرحلة»؟", "a": "حكمة المرحلية، أو فقه الواقع.", "blocks": [{"type": "ans", "s": "حكمة المرحلية،", "e": "فقه الواقع.", "core": true}], "marks": [{"t": "focus", "w": "ما اسم"}], "review": "", "src": "الحكمه في اختيار القرار المناسب في"},
+ {"id": "c94", "sectionId": "s6", "level": 2, "anchor": "تطبيق: المرحلية", "pattern": "method", "q": "تطبيق: لماذا لم يأمر النبي ﷺ الزبير بن العوام أو سعد بن أبي وقاص بقتل أبي جهل الذي كان يعذّب آل ياسر؟", "a": "لأن مرحلة مكة كانت مرحلة كفّ عن القتال. مع وجود مبررات كثيرة كأن يقال: لتمشي الدعوة في مكة؛ ثم قاتل في مرحلة أخرى.", "blocks": [{"type": "rule", "s": "لأن مرحلة", "e": "عن القتال.", "core": true}, {"type": "ex", "s": "مع وجود", "e": "مرحلة أخرى."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "لم يامر الزبير بن العوام او"}
 ];
-
-function downloadAnkiDeck() {
-  let content = ankiCards.map(([q, a]) => {
-    const clean = s => s.replace(/\t/g, ' ').replace(/\r?\n/g, '<br>');
-    return `${clean(q)}\t${clean(a)}`;
-  }).join('\n');
-  const BOM = '\uFEFF';
-  const blob = new Blob([BOM + content], { type: 'text/plain;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = 'بطاقات_أنكي_مقدمة_في_دراسة_السيرة_النبوية.txt';
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-}
 </script>
+<script>
+/* ===== رسم خريطة التوجيه ===== */
+(function(){
+  var M = MAP_DATA[0], box = document.getElementById('mindmap'); if(!box) return;
+  var c = document.createElement('div'); c.className = 'mm-center'; c.textContent = M.center; box.appendChild(c);
+  var br = document.createElement('div'); br.className = 'mm-branches';
+  M.nodes.forEach(function(n, i){
+    var row = document.createElement('div'); row.className = 'mm-node mm-n' + (i + 1);
+    row.style.borderRightColor = 'var(--c' + (i + 1) + ')';
+    var a = document.createElement('a'); a.href = '#' + n.target; a.className = 'mm-main'; a.textContent = n.text; row.appendChild(a);
+    (n.children || []).forEach(function(k){
+      var s = document.createElement('a'); s.href = '#' + k.target; s.className = 'mm-kid'; s.textContent = k.text; row.appendChild(s);
+    });
+    br.appendChild(row);
+  });
+  box.appendChild(br);
+})();
 
+/* ===== الخريطة الختامية: التحريك على اللمس بعد الضغط ===== */
+(function(){
+  var f = document.getElementById('cm-frame'), t = document.getElementById('cm-touch');
+  if(!f || !t) return;
+  t.addEventListener('click', function(){ f.classList.add('live'); });
+  document.addEventListener('touchstart', function(e){ if(!f.contains(e.target)) f.classList.remove('live'); }, {passive:true});
+})();
 
+/* ===== رسم الأسئلة (event delegation، بلا تخزين) ===== */
+(function(){
+  document.querySelectorAll('.qz[data-section]').forEach(function(box){
+    var sec = box.getAttribute('data-section');
+    var items = QUIZ_DATA.filter(function(q){ return q.sectionId === sec; });
+    var head = document.createElement('div'); head.className = 'qz-head';
+    var t = document.createElement('div'); t.className = 'qz-title'; t.textContent = '✦ تثبيت الفهم';
+    var sc = document.createElement('div'); sc.className = 'qz-score'; sc.textContent = 'النتيجة: 0 / ' + items.length;
+    head.appendChild(t); head.appendChild(sc); box.appendChild(head);
+    items.forEach(function(q){
+      var it = document.createElement('div'); it.className = 'qz-item'; it.dataset.id = q.id;
+      var qq = document.createElement('div'); qq.className = 'qz-q'; qq.textContent = q.question; it.appendChild(qq);
+      q.options.forEach(function(o, i){
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'qz-opt'; b.dataset.i = i; b.textContent = o; it.appendChild(b);
+      });
+      var ex = document.createElement('div'); ex.className = 'qz-exp'; ex.textContent = q.explanation; it.appendChild(ex);
+      var rt = document.createElement('button'); rt.type = 'button'; rt.className = 'qz-retry'; rt.textContent = 'أعد المحاولة'; it.appendChild(rt);
+      box.appendChild(it);
+    });
+    function score(){ sc.textContent = 'النتيجة: ' + box.querySelectorAll('.qz-item.right').length + ' / ' + items.length; }
+    box.addEventListener('click', function(e){
+      var el = e.target, it = el.closest('.qz-item'); if(!it) return;
+      var q = QUIZ_DATA.find(function(x){ return x.id === it.dataset.id; });
+      if(el.classList.contains('qz-opt') && !it.classList.contains('done')){
+        var i = +el.dataset.i;
+        el.classList.add(i === q.correctIndex ? 'ok' : 'no');
+        if(i !== q.correctIndex) it.querySelectorAll('.qz-opt')[q.correctIndex].classList.add('ok');
+        it.classList.add('done'); if(i === q.correctIndex) it.classList.add('right');
+        score();
+      } else if(el.classList.contains('qz-retry')){
+        it.classList.remove('done', 'right');
+        it.querySelectorAll('.qz-opt').forEach(function(b){ b.classList.remove('ok', 'no'); });
+        score();
+      }
+    });
+  });
+})();
+
+/* ===== شريط التقدم ===== */
+window.addEventListener('scroll', function(){
+  var h = document.documentElement;
+  document.getElementById('prog').style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+});
+
+/* ===== زرّا «📝 اختبار» و«🧠 خريطة» خارج منطقة السحب في الشريط العلوي ===== */
+(function(){
+  function study(){var r=document.querySelector('.topbar .ilm-nav-top .ist-row'),dst=document.getElementById('tb-study');if(!r||!dst)return;dst.innerHTML='';dst.appendChild(r);}
+  function run(){study();var tb=document.querySelector('.topbar');if(tb&&window.MutationObserver)new MutationObserver(study).observe(tb,{childList:true,subtree:true});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+
+</script>
+<script src="../ilm-anki.js" data-series="السيرة النبوية" data-lecture="01"></script>
+<script>
+/* ===== واجهة البطاقات: العرض والتصدير من ilm-anki.js وحدها (9-ص) ===== */
+(function(){
+  var SEC = {"s1": "صاحب السيرة", "s2": "حال الأمة", "s3": "اليقين ودورك", "s4": "بناء الأمة", "s5": "نطاق المجموعة", "s6": "القواعد الأربع", "s7": "المراجع والسياسة"};
+  var filter = '', idx = 0, ak = document.getElementById('ak');
+  function view(){ return filter ? CARDS_DATA.filter(function(c){ return c.sectionId === filter; }) : CARDS_DATA; }
+  function render(){
+    var v = view(); if(!v.length) return;
+    if(idx >= v.length) idx = 0; if(idx < 0) idx = v.length - 1;
+    var c = v[idx];
+    ak.classList.remove('on');
+    document.getElementById('ak-deck').textContent = 'الرزمة: ' + ILM_ANKI.deck(c) + ' · ' + ILM_ANKI.tags(c);
+    document.getElementById('ak-front').innerHTML = ILM_ANKI.front(c);
+    document.getElementById('ak-back').innerHTML = ILM_ANKI.back(c);
+    document.getElementById('ak-counter').textContent = (idx + 1) + ' / ' + v.length;
+  }
+  function go(d){ idx += d; render(); }
+  var fb = document.getElementById('filters');
+  function mk(key, label){
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.dataset.f = key;
+    b.addEventListener('click', function(){ filter = key; idx = 0; fb.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x.dataset.f === key); }); render(); });
+    fb.appendChild(b); return b;
+  }
+  mk('', 'الكل (' + CARDS_DATA.length + ')').classList.add('on');
+  Object.keys(SEC).forEach(function(k){ mk(k, SEC[k] + ' (' + CARDS_DATA.filter(function(c){ return c.sectionId === k; }).length + ')'); });
+  ak.addEventListener('click', function(e){ if(e.target.closest('a')) return; ak.classList.toggle('on'); });
+  ak.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); ak.classList.toggle('on'); } });
+  document.getElementById('ak-next').addEventListener('click', function(){ go(1); });
+  document.getElementById('ak-prev').addEventListener('click', function(){ go(-1); });
+  document.getElementById('ak-dl').addEventListener('click', function(){
+    try { ILM_ANKI.download(CARDS_DATA); } catch(err){ alert(err.message); }
+  });
+  document.addEventListener('keydown', function(e){
+    var t = e.target && e.target.tagName; if(t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
+    if(e.key === 'ArrowLeft') go(1); if(e.key === 'ArrowRight') go(-1);
+  });
+  document.getElementById('cards-count').textContent = CARDS_DATA.length + ' بطاقة مراجعة';
+  render();
+})();
+
+</script>
+<script src="../ilm-study.js"></script>
+<script>IlmStudy.mountLecture("seerah_01","seerah");</script>
+<script src="../ilm-highlight.js" data-lecture-id="seerah_01"></script>
 <!-- سِفر السيرة: زر تعليم الدرس كمقروء (يتزامن مع التطبيق الرئيسي) -->
 <style>
 #serraDone{position:fixed;bottom:18px;left:18px;z-index:9999;font-family:'Cairo','IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:14px;font-weight:600;padding:10px 16px;border-radius:999px;border:1.5px solid #A9792C;background:#FBF6E9;color:#7C5A20;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);transition:.2s}
@@ -734,5 +1016,6 @@ function downloadAnkiDeck() {
   }
 })();
 </script>
+
 </body>
 </html>
