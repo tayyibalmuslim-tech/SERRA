@@ -25,8 +25,10 @@ window.SERRA_SOURCES = {
     "built": true
    },
    "4": {
-    "t": "بدء الوحي",
-    "f": "lessons/04-بدء-الوحي.html"
+    "t": "بدء الوحي: من غار حراء إلى «قم فأنذر»",
+    "f": "lessons/04-بدء-الوحي.html",
+    "id": "seerah_04",
+    "built": true
    },
    "5": {
     "t": "الدعوة سرًا",
