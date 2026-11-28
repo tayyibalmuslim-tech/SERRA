@@ -1,0 +1,36 @@
+/* ===== إضافات سِفر السيرة ===== */
+.cover .kicker a{color:inherit;text-decoration:none}
+.box.story{background:#f6f4f9;border-color:#ddd8e6}
+.box .tag{background:var(--night2)}
+.box.fixb .tag{background:var(--fix)}
+.box.addb .tag{background:var(--add)}
+.num-steps{display:grid;gap:8px;margin:12px 0}
+.num-steps .ns{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.num-steps .ns>b{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--night2);color:#fff;font-size:13px}
+.cmp-row.c3{grid-template-columns:1fr 1.4fr 1.4fr}
+@media (max-width:640px){.cmp-row.c3{grid-template-columns:1fr}}
+.refs-list{columns:2 260px;column-gap:24px;margin:8px 0}
+.refs-list .rg{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 10px}
+.refs-list .rg b{display:block;color:var(--night2);font-size:14.5px;margin-bottom:2px}
+.refs-list .rg div{font-size:15px;line-height:1.9}
+figure.mapfig{margin:16px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px}
+figure.mapfig img{display:block;width:100%;height:auto;border-radius:10px}
+.figcap{font-size:14px;color:var(--muted);text-align:center;margin-top:6px}
+/* صندوق «ما أضافته المحاضرة» */
+.contrib{margin:30px 0 0;background:var(--paper);border:1px solid var(--line);border-right:4px solid var(--night2);border-radius:16px;padding:16px 18px}
+.contrib .ct-h{font-family:'Amiri',serif;font-size:24px;color:var(--night);margin-bottom:6px}
+.contrib .ct-g{margin:8px 0}
+.contrib .ct-g b{display:inline-block;font-size:13px;color:#fff;background:var(--night2);border-radius:999px;padding:1px 12px;margin-bottom:4px}
+.contrib a{display:inline-block;margin:3px 0 3px 6px;padding:2px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-size:14.5px}
+.contrib a:hover{border-color:var(--night2)}
+.contrib .ct-n{font-size:13.5px;color:var(--muted);margin-top:8px}
+/* شريط التنقل السفلي */
+body .ilm-nav-bottom{margin:24px auto}
+body .ilm-nav-bar .inv-row{display:flex;gap:8px;flex-wrap:wrap}
+body .ilm-nav-bar .inv-link{flex:1 1 180px;display:flex;flex-direction:column;text-decoration:none}
+body .ilm-nav-bar .inv-disabled{flex:1 1 180px;display:flex;align-items:center;justify-content:center;padding:10px}
+body .ilm-nav-top .inv-link{flex:0 0 auto}
+/* زر «علّم الدرس كمقروء» لا يغطي البطاقات على الهاتف */
+@media (max-width:620px){#serraDone{bottom:10px;left:10px;font-size:13px;padding:8px 12px}}
+.tb-links a.tb-pn{border-color:var(--star);color:var(--star)}
+.topbar .ilm-nav-top[hidden]{display:none!important}

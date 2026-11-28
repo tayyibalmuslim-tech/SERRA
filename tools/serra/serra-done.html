@@ -1,0 +1,31 @@
+<!-- سِفر السيرة: زر تعليم الدرس كمقروء (يتزامن مع التطبيق الرئيسي) -->
+<style>
+#serraDone{position:fixed;bottom:18px;left:18px;z-index:9999;font-family:'Cairo','IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:14px;font-weight:600;padding:10px 16px;border-radius:999px;border:1.5px solid #A9792C;background:#FBF6E9;color:#7C5A20;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);transition:.2s}
+#serraDone.on{background:#3F5D42;border-color:#3F5D42;color:#fff}
+#serraBack{position:fixed;bottom:18px;right:18px;z-index:9999;font-family:'Cairo','IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:14px;font-weight:600;padding:10px 16px;border-radius:999px;border:1.5px solid #A9792C;background:#FBF6E9;color:#7C5A20;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+@media print{#serraDone,#serraBack{display:none}}
+</style>
+<button id="serraDone" type="button"></button>
+<script>
+(function(){
+  var KEY='seerah_v1';
+  var m=decodeURIComponent(location.pathname).match(/(\d{2})-[^\/]*\.html$/);
+  var btn=document.getElementById('serraDone');
+  if(!m){btn.remove();return;}
+  var n=parseInt(m[1],10);
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'null')||{};}catch(e){return {};}}
+  function paint(){var u=load();var on=(u.done||[]).indexOf(n)>-1;btn.classList.toggle('on',on);btn.textContent=on?'✓ أنهيت هذا الدرس':'علّم الدرس كمقروء';}
+  btn.onclick=function(){
+    var u=load();u.done=u.done||[];var i=u.done.indexOf(n);
+    if(i>-1)u.done.splice(i,1);else u.done.push(n);
+    u.dirty=true;
+    try{localStorage.setItem(KEY,JSON.stringify(u));}catch(e){}
+    paint();
+  };
+  paint();
+  if(!document.querySelector('a[href^="../index.html"]')){
+    var a=document.createElement('a');a.id='serraBack';a.href='../index.html#lessons';a.textContent='→ سِفر السيرة';
+    document.body.appendChild(a);
+  }
+})();
+</script>
