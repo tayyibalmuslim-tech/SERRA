@@ -36,7 +36,7 @@ def lecture_files():
 def _bounds(a, cur, seg):
     """حدّا بلوك (s, e) كلمات من seg نفسها، تُحاكي slice() في ilm-anki.js بالضبط."""
     w = seg.split()
-    for k in range(2, len(w) + 1):
+    for k in range(min(2, len(w)), len(w) + 1):
         s = ' '.join(w[:min(k, len(w))]); e = ' '.join(w[-min(k, len(w)):])
         i = a.find(s, cur)
         if i < 0: continue
@@ -198,7 +198,7 @@ def page(L, nav):
     for i, q in enumerate(L.QUIZ, 1):
         d = dict(id='q%02d' % i); d.update(q); quiz.append(d)
     base = open(os.path.join(HERE, 'base.css'), encoding='utf-8').read()
-    sec_css = '\n'.join('.p%d .sec-head{background:linear-gradient(135deg,var(--c%d),var(--c%db,var(--c%d)))}\n.p%d h3{border-color:var(--c%d);color:var(--c%d)}' % (i, i, i, i, i, i, i) for i in range(1, 9))
+    sec_css = '\n'.join('.p%d .sec-head{background:linear-gradient(135deg,var(--c%d),var(--c%db,var(--c%d)))}\n.p%d h3{border-color:var(--c%d);color:var(--c%d)}' % (i, i, i, i, i, i, i) for i in range(1, 13))
     toc_links = ''.join('<a href="#%s">%s</a>' % (s, t) for s, t, _ in L.SECTIONS)
     toc = ''.join('<a class="l" href="#%s"><b style="background:var(--c%d)">%s</b>%s</a>' % (s, i + 1, n, full) + ''.join('<a class="s" href="#%s">%s</a>' % (a, b) for a, b in L.SUBTOC.get(s, []))
                   for i, (s, n, full) in enumerate((x[0], x[2], L.SECTION_TITLES[x[0]]) for x in L.SECTIONS))

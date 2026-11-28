@@ -51,10 +51,12 @@
       var per = PERIODS.filter(function (p) { return p.id === e.per; })[0]; if (!per) return;
       var ne = { id: e.id, t: e.t, d: e.d, s: e.s, n: e.n, g: e.g, src: e.src, ppl: e.ppl || [], refs: [ref(c, e.sec)], add: [], alt: [],
         ben: (e.ben || []).map(function (b) { return { id: b.id, t: b.t, tags: b.tags, refs: [ref(c, b.sec)] }; }) };
-      var at = per.ev.map(function (x) { return x.id; }).indexOf(e.after);
-      per.ev.splice(at < 0 ? per.ev.length : at + 1, 0, ne); EVI[ne.id] = ne;
+      var ids = per.ev.map(function (x) { return x.id; });
+      var pos = e.before ? ids.indexOf(e.before) : (ids.indexOf(e.after) < 0 ? -1 : ids.indexOf(e.after) + 1);
+      per.ev.splice(pos < 0 ? per.ev.length : pos, 0, ne); EVI[ne.id] = ne;
     });
     (c.evRefs || []).forEach(function (r) { var e = EVI[r.ev]; if (e) e.refs.push(ref(c, r.sec)); });
+    (c.pRefs || []).forEach(function (r) { var p = PI[r.p]; if (p) p.refs.push(ref(c, r.sec)); });
     (c.evAdd || []).forEach(function (a) {
       var e = EVI[a.ev]; if (!e) return;
       var ex = e.add.filter(function (x) { return x.id === a.id; })[0];
