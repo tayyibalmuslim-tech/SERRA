@@ -2,611 +2,942 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>الدرس السادس | الجهر بالدعوة وبداية المواجهة</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدعوة جهرًا: من الأقربين إلى حرب الإعلام | المرحلة المكية — المحاضرة 06: الجهر بالدعوة · الأقربون، والصفا، وموانع الإيمان، والمحاولات السلمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../anki/final.css">
 <style>
-  :root{
-    --gold:#b8860b;
-    --gold-light:#d4a017;
-    --brown-dark:#3b2a1a;
-    --brown:#5a4632;
-    --green:#1f4d3a;
-    --green-light:#2e7052;
-    --cream:#faf6ee;
-    --paper:#fffdf8;
-    --ink:#2b2118;
-    --border:#e2d3b0;
-    --shadow: 0 4px 18px rgba(59,42,26,.10);
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{
-    font-family:'Cairo',sans-serif;
-    background:var(--cream);
-    color:var(--ink);
-    line-height:1.9;
-    padding-bottom:60px;
-  }
-  header{
-    background:linear-gradient(135deg,var(--brown-dark),var(--brown) 60%,var(--green));
-    color:#fdf6e3;
-    padding:50px 20px 40px;
-    text-align:center;
-    position:relative;
-    overflow:hidden;
-    border-bottom:6px solid var(--gold);
-  }
-  header::before{
-    content:"";
-    position:absolute;inset:0;
-    background:repeating-linear-gradient(45deg,rgba(212,160,23,.06) 0 2px,transparent 2px 40px);
-    pointer-events:none;
-  }
-  header .badge{
-    display:inline-block;
-    background:rgba(212,160,23,.18);
-    border:1px solid var(--gold-light);
-    color:var(--gold-light);
-    padding:6px 18px;
-    border-radius:30px;
-    font-size:.85rem;
-    margin-bottom:14px;
-    font-weight:700;
-  }
-  header h1{
-    font-family:'Amiri',serif;
-    font-size:2.5rem;
-    margin-bottom:10px;
-    text-shadow:0 2px 8px rgba(0,0,0,.3);
-  }
-  header p.desc{
-    font-size:1.05rem;
-    max-width:700px;
-    margin:0 auto;
-    color:#f0e6cc;
-  }
-  .top-anki{
-    margin-top:22px;
-  }
-  .btn-anki{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    background:var(--gold);
-    color:#2b2118;
-    font-weight:700;
-    padding:12px 26px;
-    border:none;
-    border-radius:10px;
-    cursor:pointer;
-    font-family:'Cairo',sans-serif;
-    font-size:1rem;
-    box-shadow:0 4px 12px rgba(0,0,0,.25);
-    transition:.2s;
-  }
-  .btn-anki:hover{background:var(--gold-light);transform:translateY(-2px);}
+/* القالب المشترك لصفحات سِفر السيرة — مأخوذ من قالب «البناء المنهجي» (آلية 5.13.1). الهوية (المتغيرات) لكل محاضرة في ملفها. */
+/* ===== هوية «سماء التفكر»: غلاف ليلي نجمي، ومتن عاجي هادئ =====
+   ألوان الأقسام بعيدة عن الألوان الدلالية المحجوزة (5-ب):
+   1 العلم بالله نيلي · 2 الإيمان بالنبي ﷺ فيروزي غامق · 3 العبودية رصاصي
+   4 اليوم الآخر بُنّي ترابي · 5 الثمرات ليلي مع ذهبي فاتح للزخرفة فقط */
+:root{
+  --bg:#faf8f3; --paper:#fffefa; --ink:#1f2433; --muted:#596074; --line:#e4dfd2;
+  --night:#141c38; --night2:#263463; --star:#f3d58a; --goldbg:#f7efd9; --goldbd:#e3d3a6;
+  --c1:#2b3a75; --c1s:#e9ecf7;
+  --c2:#106a7a; --c2s:#e3f1f3;
+  --c3:#4b4f63; --c3s:#ecedf2;
+  --c4:#6b4f3a; --c4s:#f3ece6;
+  --c5:#1f2a4f; --c5s:#eceff7;
+  --fix:#b45309; --fixs:#fdf0e4;
+  --add:#3d5a80; --adds:#eaf0f7;
+  --sem-aya:#23733f; --sem-name:#8f1d21; --sem-sahabi:#8a5a00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;font-size:17.5px;line-height:1.95;text-align:right}
+a{color:var(--c1)}
+.wrap{max-width:800px;margin:0 auto;padding:0 18px}
 
-  nav.toc{
-    max-width:900px;
-    margin:-25px auto 40px;
-    background:var(--paper);
-    border:1px solid var(--border);
-    border-radius:16px;
-    box-shadow:var(--shadow);
-    padding:24px 28px;
-    position:relative;
-    z-index:5;
-  }
-  nav.toc h2{
-    font-family:'Amiri',serif;
-    color:var(--green);
-    font-size:1.3rem;
-    margin-bottom:14px;
-    border-bottom:2px solid var(--gold-light);
-    padding-bottom:8px;
-  }
-  nav.toc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
-  nav.toc a{
-    color:var(--brown);
-    text-decoration:none;
-    font-weight:600;
-    display:block;
-    padding:8px 12px;
-    border-radius:8px;
-    transition:.2s;
-  }
-  nav.toc a:hover{background:var(--cream);color:var(--green);padding-right:18px;}
+/* شريط علوي */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(20,28,56,.97);color:#fff}
+.topbar-in{max-width:1180px;margin:0 auto;padding:7px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tb-title{font-family:'Reem Kufi',sans-serif;font-size:15px;color:var(--star)}
+.tb-links{display:flex;gap:4px;flex-wrap:wrap}
+.tb-links a{color:#e6e9f5;text-decoration:none;font-size:12.5px;padding:3px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.tb-links a:hover{background:rgba(243,213,138,.18)}
+.progress{height:3px;background:var(--star);width:0}
 
-  main{max-width:900px;margin:0 auto;padding:0 20px;}
-  section{
-    background:var(--paper);
-    border:1px solid var(--border);
-    border-radius:16px;
-    padding:30px;
-    margin-bottom:28px;
-    box-shadow:var(--shadow);
-    scroll-margin-top:20px;
-  }
-  section h2{
-    font-family:'Amiri',serif;
-    color:var(--green);
-    font-size:1.6rem;
-    margin-bottom:18px;
-    display:flex;
-    align-items:center;
-    gap:10px;
-    border-bottom:3px solid var(--gold-light);
-    padding-bottom:12px;
-  }
-  section h2 .icon{font-size:1.5rem;}
-  section h3{
-    color:var(--brown-dark);
-    font-size:1.2rem;
-    margin:20px 0 10px;
-  }
-  p{margin-bottom:14px;}
+/* الغلاف */
+.cover{color:#fff;text-align:center;padding:52px 18px 42px;
+  background:
+   radial-gradient(1.5px 1.5px at 12% 22%,#fff 50%,transparent 51%),
+   radial-gradient(1px 1px at 28% 68%,#fff 50%,transparent 51%),
+   radial-gradient(1.5px 1.5px at 44% 14%,#f3d58a 50%,transparent 51%),
+   radial-gradient(1px 1px at 63% 40%,#fff 50%,transparent 51%),
+   radial-gradient(2px 2px at 78% 18%,#fff 50%,transparent 51%),
+   radial-gradient(1px 1px at 88% 62%,#f3d58a 50%,transparent 51%),
+   radial-gradient(1px 1px at 6% 80%,#fff 50%,transparent 51%),
+   radial-gradient(1.5px 1.5px at 52% 84%,#fff 50%,transparent 51%),
+   radial-gradient(1px 1px at 35% 38%,#fff 50%,transparent 51%),
+   radial-gradient(ellipse at 50% 120%,#3b4c8a 0%,transparent 60%),
+   linear-gradient(180deg,var(--night) 0%,var(--night2) 100%)}
+.kicker{font-family:'Reem Kufi',sans-serif;color:var(--star);font-size:15px}
+.series{font-size:13.5px;color:#c6cde6;margin-top:4px}
+.cover h1{font-family:'Amiri',serif;font-size:clamp(36px,6vw,44px);margin:12px 0 6px;line-height:1.35}
+.cover .sub{font-size:16px;color:#dfe4f4;max-width:640px;margin:0 auto;line-height:1.9}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto;color:var(--star);max-width:300px}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--star),transparent)}
 
-  .definition-box{
-    background:#f4ede0;
-    border-right:5px solid var(--gold);
-    padding:16px 20px;
-    border-radius:10px;
-    margin:16px 0;
-  }
-  .definition-box strong{color:var(--brown-dark);}
+/* بطاقة المصدر + الفيديو */
+.srcbar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 6px;font-size:13.5px;color:var(--muted)}
+.srcbar span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+details.video{margin:14px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+details.video summary{cursor:pointer;font-weight:700;color:var(--c1);min-height:32px}
+.vid{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;margin-top:10px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
-  .quote-block, .evidence-block{
-    background:#eef6f0;
-    border-right:5px solid var(--green);
-    padding:16px 20px;
-    border-radius:10px;
-    margin:16px 0;
-    font-family:'Amiri',serif;
-    font-size:1.15rem;
-    color:var(--brown-dark);
-  }
-  .evidence-block .ref{
-    display:block;
-    margin-top:8px;
-    font-family:'Cairo',sans-serif;
-    font-size:.9rem;
-    color:var(--green-light);
-    font-weight:700;
-  }
+/* لوحة التوجيه */
+.orient{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+.orient .oq{font-family:'Amiri',serif;font-size:24px;color:var(--night);line-height:1.6}
+.orient .olab{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--night2);border-radius:999px;padding:1px 12px;margin-bottom:6px}
+.orient .oidea{margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--goldbg);border:1px solid var(--goldbd)}
+.orient .oidea small{display:block;font-size:12.5px;color:var(--muted)}
+.orient .orow{margin-top:10px;font-size:15.5px;color:var(--muted)}
 
-  .key-point{
-    background:linear-gradient(90deg,#fdf6e3,#faf6ee);
-    border:1px dashed var(--gold);
-    padding:14px 18px;
-    border-radius:10px;
-    margin:14px 0;
-    position:relative;
-    padding-right:44px;
-  }
-  .key-point::before{
-    content:"★";
-    position:absolute;
-    right:14px;top:14px;
-    color:var(--gold);
-    font-size:1.2rem;
-  }
+/* الخريطة الذهنية (MAP_DATA) */
+.mindmap{display:flex;align-items:stretch;gap:14px;margin-top:16px}
+.mm-center{flex:0 0 150px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:16px;background:var(--night);color:var(--star);font-family:'Reem Kufi',sans-serif;font-size:18px;padding:12px}
+.mm-branches{flex:1;display:flex;flex-direction:column;gap:8px}
+.mm-node{display:flex;flex-wrap:wrap;align-items:center;gap:6px;border-right:4px solid var(--c1);background:#fff;border-radius:10px;padding:7px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-left:1px solid var(--line)}
+.mm-node a{text-decoration:none;color:var(--ink)}
+.mm-main{font-weight:800}
+.mm-kid{font-size:14px;padding:2px 10px;border-radius:999px;background:var(--c1s)}
+.mm-n1{border-right-color:var(--c1)} .mm-n2{border-right-color:var(--c2)} .mm-n3{border-right-color:var(--c3)} .mm-n4{border-right-color:var(--c4)} .mm-n5{border-right-color:var(--c5)}
 
-  .warning-box{
-    background:#fbe9e7;
-    border-right:5px solid #b3402e;
-    padding:16px 20px;
-    border-radius:10px;
-    margin:16px 0;
-  }
-  .warning-box strong{color:#8a2f22;}
+/* الفهرس */
+.toc{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 22px;margin:22px 0}
+.toc .ttl{font-family:'Reem Kufi',sans-serif;color:var(--night);font-size:18px;margin-bottom:4px}
+.toc a{display:block;text-decoration:none;color:var(--ink);line-height:2}
+.toc a.l{font-weight:800}
+.toc a.s{padding-right:26px;font-size:15px;color:var(--muted)}
+.toc b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font-size:12px;margin-left:6px}
 
-  .flow-card{
-    background:var(--cream);
-    border:1px solid var(--border);
-    border-radius:10px;
-    padding:14px 18px;
-    margin:10px 0;
-    display:flex;
-    gap:14px;
-    align-items:flex-start;
-  }
-  .flow-card .num{
-    background:var(--green);
-    color:#fff;
-    min-width:34px;height:34px;
-    border-radius:50%;
-    display:flex;align-items:center;justify-content:center;
-    font-weight:700;
-    flex-shrink:0;
-  }
+/* الأقسام */
+section.part{margin:48px 0 30px}
+.sec-head{display:flex;gap:14px;align-items:center;border-radius:16px;padding:14px 20px;color:#fff;margin-bottom:16px}
+.sec-head .num{font-family:'Reem Kufi',sans-serif;font-size:32px;line-height:1;color:var(--star)}
+.sec-head small{display:block;font-size:13px;opacity:.88}
+.sec-head h2{margin:0;font-family:'Amiri',serif;font-size:clamp(27px,4vw,32px);line-height:1.4;font-weight:700}
+.p0 .sec-head{background:linear-gradient(135deg,var(--night),var(--night2))}
+.p1 .sec-head{background:linear-gradient(135deg,var(--c1),#3f509c)}
+.p2 .sec-head{background:linear-gradient(135deg,var(--c2),#1b8597)}
+.p3 .sec-head{background:linear-gradient(135deg,var(--c3),#646a83)}
+.p4 .sec-head{background:linear-gradient(135deg,var(--c4),#8a684d)}
+.p5 .sec-head{background:linear-gradient(135deg,var(--c5),#33406c)}
+h3{font-family:'Amiri',serif;font-size:24px;margin:28px 0 8px;padding-right:12px;border-right:4px solid var(--line);line-height:1.5}
+.p0 h3{border-color:var(--night2);color:var(--night2)}
+.p1 h3{border-color:var(--c1);color:var(--c1)}
+.p2 h3{border-color:var(--c2);color:var(--c2)}
+.p3 h3{border-color:var(--c3);color:var(--c3)}
+.p4 h3{border-color:var(--c4);color:var(--c4)}
+.p5 h3{border-color:var(--c5);color:var(--c5)}
+h4{font-size:19px;margin:22px 0 4px;color:var(--ink)}
+p{margin:8px 0}
+ul.pl,ol.pl{margin:6px 0;padding-right:22px}
+ul.pl li,ol.pl li{margin:4px 0}
+.where,.next{font-size:15px;border-radius:10px;padding:7px 12px;margin:10px 0;background:var(--goldbg);border:1px dashed var(--goldbd)}
+.where b,.next b{color:var(--night2)}
 
-  .action-card{
-    background:#eaf3ea;
-    border-right:5px solid var(--green-light);
-    padding:16px 20px;
-    border-radius:10px;
-    margin:16px 0;
-  }
+blockquote.q{font-family:'Amiri',serif;font-size:22px;line-height:2;background:var(--paper);border:1px solid var(--line);border-right:4px solid #4f8f68;border-radius:10px;margin:12px 0;padding:10px 18px}
+blockquote.q .ref{display:block;font-family:'Cairo',sans-serif;font-size:13.5px;color:var(--muted)}
+blockquote.poem{border-right-color:var(--c3)}
+.aya{font-family:'Amiri',serif;font-size:1.12em}
+main .sem-aya,main .sem-hadith{font-weight:400}
 
-  table.comparison-table{
-    width:100%;
-    border-collapse:collapse;
-    margin:16px 0;
-    font-size:.95rem;
-  }
-  table.comparison-table th{
-    background:var(--green);
-    color:#fff;
-    padding:10px;
-    text-align:right;
-  }
-  table.comparison-table td{
-    padding:10px;
-    border-bottom:1px solid var(--border);
-  }
-  table.comparison-table tr:nth-child(even){background:#f7f2e6;}
+/* الصناديق */
+.box{border-radius:12px;padding:12px 16px;margin:16px 0;border:1px solid var(--line);background:var(--paper)}
+.box .tag{display:inline-block;font-size:12.5px;font-weight:800;padding:1px 10px;border-radius:999px;margin-bottom:4px;color:#fff}
+.box.key{background:var(--goldbg);border-color:var(--goldbd)} .box.key .tag{background:#7a6324}
+.box.def{background:var(--c1s);border-color:#c5cde9} .box.def .tag{background:var(--c1)}
+.box.fixb{background:var(--fixs);border-color:#efc79f} .box.fixb .tag{background:var(--fix)}
+.box.addb{background:var(--adds);border-color:#c3d0e2} .box.addb .tag{background:var(--add)}
+.box.story{background:#f6f4f9;border-color:#ddd8e6} .box.story .tag{background:var(--c3)}
 
-  .story-box{
-    background:#fdf9ef;
-    border:2px solid var(--gold-light);
-    border-radius:12px;
-    padding:20px;
-    margin:16px 0;
-  }
-  .story-box h4{color:var(--brown-dark);margin-bottom:8px;font-family:'Amiri',serif;font-size:1.15rem;}
+/* الهياكل (div فقط — لا تدخل في فهرسة الهايلايت) */
+.struct-cap{font-size:13px;font-weight:800;color:var(--muted);margin:16px 0 6px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:12px 0}
+.chain span{padding:6px 16px;border-radius:999px;background:var(--c2s);color:var(--c2);font-weight:800;border:1px solid #bcdde2}
+.chain i{font-style:normal;color:var(--muted)}
+.cmp{display:grid;gap:8px;margin:12px 0}
+.cmp-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cmp-h{font-size:13px;font-weight:800;color:#fff;background:var(--night2);border-radius:8px;padding:4px 10px}
+.cmp-c{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.cmp-c.aya{font-family:'Amiri',serif;font-size:19px}
+.tree{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;margin:16px 0}
+.tree .root{display:block;width:max-content;max-width:100%;margin:0 auto 12px;padding:7px 22px;border-radius:12px;background:var(--c1);color:#fff;font-weight:800;text-align:center}
+.tree .branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+.tree .br{border:1px solid var(--line);border-top:4px solid var(--c3);border-radius:10px;padding:10px;text-align:center;background:#fff}
+.tree .br .bt{display:block;color:var(--c3);font-weight:800;font-size:16.5px}
+.tree .br .arr{color:var(--muted);font-size:13px;margin:2px 0}
+.tree .br .res{display:inline-block;margin:2px;padding:2px 10px;border-radius:999px;background:var(--c3s);font-size:14px}
+.tree .foot{text-align:center;color:var(--muted);font-size:14px;margin-top:10px}
+.argument{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:14px 0;background:#fff}
+.argument .ar{display:flex;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.argument .ar:last-child{border-bottom:0}
+.argument .al{flex:0 0 92px;font-size:13px;font-weight:800;color:var(--c3)}
+.argument .av{flex:1}
 
-  footer{
-    max-width:900px;
-    margin:30px auto 0;
-    text-align:center;
-    background:linear-gradient(135deg,var(--brown-dark),var(--green));
-    color:#fdf6e3;
-    padding:36px 24px;
-    border-radius:16px;
-    box-shadow:var(--shadow);
-  }
-  footer p{font-family:'Amiri',serif;font-size:1.15rem;margin-bottom:18px;}
+/* الخلاصة */
+.sum{border-radius:14px;padding:14px 18px;margin:20px 0;background:var(--night);color:#eef1fa}
+.sum .st{font-family:'Reem Kufi',sans-serif;color:var(--star);font-size:16px;margin-bottom:4px}
+.sum ul{margin:0;padding-right:22px}
+.sum li{margin:3px 0}
 
-  @media(max-width:700px){
-    nav.toc ul{grid-template-columns:1fr;}
-    header h1{font-size:1.8rem;}
-  }
+/* أسئلة تثبيت الفهم (div/button فقط) */
+.qz{background:#f2f3f8;border:1px solid #dadded;border-radius:16px;padding:16px 18px;margin:24px 0}
+.qz-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.qz-title{font-family:'Reem Kufi',sans-serif;color:var(--night2);font-size:17px}
+.qz-score{font-size:13.5px;font-weight:800;color:var(--night2);background:#fff;border:1px solid #dadded;border-radius:999px;padding:2px 12px}
+.qz-item{background:#fff;border:1px solid #e3e5ef;border-radius:12px;padding:12px 14px;margin:10px 0}
+.qz-q{font-weight:800;margin-bottom:8px}
+.qz-opt{display:block;width:100%;min-height:44px;text-align:right;font-family:'Cairo',sans-serif;font-size:15.5px;line-height:1.7;padding:8px 14px;margin:6px 0;border-radius:10px;border:1px solid #cfd3e3;background:#fafbfe;color:var(--ink);cursor:pointer;white-space:normal}
+.qz-opt:hover{border-color:var(--night2)}
+.qz-opt.ok{background:#e4f1e7;border-color:#7fb38f}
+.qz-opt.no{background:#f8e7e4;border-color:#d79b90}
+.qz-exp{display:none;margin-top:6px;padding:8px 12px;border-radius:10px;background:var(--goldbg);font-size:15px}
+.qz-item.done .qz-exp{display:block}
+.qz-item.done .qz-opt{pointer-events:none}
+.qz-retry{display:none;font-family:'Cairo',sans-serif;font-size:13px;margin-top:6px;padding:4px 14px;min-height:34px;border-radius:999px;border:1px solid var(--night2);background:transparent;color:var(--night2);cursor:pointer}
+.qz-item.done .qz-retry{display:inline-block}
+
+/* البطاقات */
+#anki{background:linear-gradient(180deg,var(--night),var(--night2));color:#fff;padding:42px 0 50px;margin-top:40px}
+#anki .ah{font-family:'Amiri',serif;font-size:30px;text-align:center;margin:0}
+#anki .asub{text-align:center;color:#c6cde6;font-size:14px;margin:4px 0 14px}
+.filters{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:16px}
+.filters button{font-family:'Cairo',sans-serif;font-size:13px;min-height:34px;padding:4px 12px;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer}
+.filters button.on{background:var(--star);color:var(--night);border-color:var(--star);font-weight:800}
+.ak{max-width:720px;margin:0 auto;overflow-wrap:break-word;background:#fff;border-radius:18px;padding:22px 24px;color:#26352e;box-shadow:0 10px 30px rgba(0,0,0,.3);cursor:pointer}
+.ak .deckcap{font-size:12px;color:#66766f;margin-bottom:10px;border-bottom:1px dashed #e1e0d8;padding-bottom:6px;overflow-wrap:anywhere;word-break:break-word}
+.ak .ak-back{display:none;margin-top:16px;padding-top:16px;border-top:1px solid #e1e0d8}
+.ak.on .ak-back{display:block}
+.ak .hint{margin-top:10px;font-size:12.5px;color:#66766f;text-align:center}
+.ak.on .hint{display:none}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:16px}
+.ctrl button{font-size:20px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer}
+.counter{font-family:'Reem Kufi',sans-serif;color:var(--star)}
+.dl{display:block;margin:18px auto 0;font-family:'Cairo',sans-serif;font-weight:800;min-height:44px;padding:10px 24px;border-radius:999px;border:0;background:var(--star);color:var(--night);cursor:pointer}
+.dl-note{text-align:center;font-size:12.5px;color:#aab3d4;margin-top:8px}
+
+footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 16px 80px;line-height:1.9}
+
+@media (max-width:640px){
+  body{font-size:17px}
+  .mindmap{flex-direction:column}
+  .mm-center{flex-basis:auto}
+  .cmp-row{grid-template-columns:1fr}
+  .argument .ar{flex-direction:column;gap:2px}
+  .argument .al{flex-basis:auto}
+  blockquote.q{font-size:20px}
+  .ak{padding:16px 14px}
+}
+
+/* ===== شريط التنقل (ilm-nav.js) — فاتح وهادئ بهوية المحاضرة ===== */
+body .ilm-nav-bar{max-width:800px;margin:18px auto;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:none;font-family:'Cairo',sans-serif;color:var(--ink)}
+body .ilm-nav-bar:before{color:var(--muted);font-size:12.5px;font-weight:700;margin-bottom:10px}
+body .ilm-nav-bar .inv-row{gap:8px}
+body .ilm-nav-bar .inv-link{background:#fff;border:1px solid var(--line);border-right:4px solid var(--c1);border-radius:12px;color:var(--ink);padding:10px 14px;min-height:44px;box-shadow:none}
+body .ilm-nav-bar .inv-link:hover{background:var(--c1s);border-color:var(--c1);transform:none}
+body .ilm-nav-bar .inv-day{color:var(--c1);font-size:12px;font-weight:800}
+body .ilm-nav-bar .inv-ttl{color:var(--ink);font-family:'Amiri',serif;font-size:18px;line-height:1.5}
+body .ilm-nav-bar .inv-subj{color:var(--muted)}
+body .ilm-nav-bar .inv-subj-other{color:#7a6324}
+body .ilm-nav-bar .inv-disabled{background:transparent;border:1px dashed var(--line);color:#a3a7b3;border-radius:12px;min-height:44px;opacity:1}
+body .ilm-nav-bar .inv-jump{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+body .ilm-nav-bar .inv-jump label{color:var(--muted)}
+body .ilm-nav-bar select{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:10px;min-height:44px;font-family:'Cairo',sans-serif}
+body .ilm-nav-bar select:focus{border-color:var(--c1);box-shadow:0 0 0 3px var(--c1s)}
+@media(max-width:620px){body .ilm-nav-bar{margin:14px 12px}body .ilm-nav-bar .inv-link{text-align:right}}
+/* تنبيه الذكاء الاصطناعي: شريط رفيع بهوية الصفحة */
+.ai-note{background:var(--night);color:#e9dcb3;font-size:12.5px;line-height:1.7;text-align:center;padding:6px 14px;border-bottom:1px solid rgba(243,213,138,.25)}
+/* صندوق الإتمام: مدمج في المتن تحت الغلاف */
+#ilm-completion-box{display:flex;align-items:center;gap:10px;margin:18px 0 0;padding:10px 16px;background:var(--paper);border:1px solid var(--line);border-right:4px solid var(--c1);border-radius:12px;cursor:pointer;user-select:none;font-weight:700}
+#ilm-completion-box input{width:18px;height:18px;accent-color:var(--c1);cursor:pointer;flex-shrink:0}
+#ilm-completion-box span{font-size:14.5px;color:var(--ink)}
+#ilm-completion-box.done{background:var(--c1s);border-color:var(--c1)}
+#ilm-completion-box.done span:after{content:" ✓";color:var(--c1)}
+/* السابق/التالي داخل الفهرس المثبت */
+#nav-top-slot{flex:0 0 auto;display:inline-flex;margin-inline-start:6px}
+body .ilm-nav-top{max-width:none;margin:0;padding:0;background:none;border:0;border-radius:0;box-shadow:none;color:#fff}
+body .ilm-nav-top:before,body .ilm-nav-top .inv-jump,body .ilm-nav-top .inv-subj,body .ilm-nav-top .inv-disabled{display:none}
+body .ilm-nav-top .inv-row{display:flex;gap:6px}
+body .ilm-nav-top .inv-link{flex-direction:row;align-items:center;gap:6px;min-height:30px;padding:2px 12px;border:1px solid var(--star);border-radius:999px;background:rgba(243,213,138,.1);color:var(--star);text-align:center}
+body .ilm-nav-top .inv-link:hover{background:rgba(243,213,138,.22);transform:none}
+body .ilm-nav-top .inv-day{color:var(--star);font-size:12px}
+body .ilm-nav-top .inv-ttl{color:#fff;font-family:'Cairo',sans-serif;font-size:12.5px;font-weight:700}
+@media(max-width:620px){body .ilm-nav-top .inv-ttl{display:none}body .ilm-nav-top .inv-row{display:flex}}
+@media print{.topbar,#anki,.qz,details.video,.dl{display:none}}
+/* ===== الطبقة الدلالية للألوان — آلية العمل 5.11 / بند 5-ب =====
+   أخضر = آية | أحمر = عَلَم (عريض للعلماء) | كهرماني عريض = نبي أو صحابي
+   الأحاديث معطّلة في المحاضرات (data-hadith="off"). */
+.sem-aya{color:var(--sem-aya)}
+.sem-name{color:var(--sem-name)}
+.sem-scholar{font-weight:700}
+.sem-sahabi{color:var(--sem-sahabi);font-weight:700}
+.quran,.aya,.ayah,.ayat,.quran *{color:var(--sem-aya)}
+@media print{.sem-aya,.sem-name,.sem-sahabi{color:#000}}
+/* ===== إضافات 5.12: رابط الخريطة الختامية + قسمها (خارج منطقة الهايلايت) ===== */
+.mm-more{margin-top:12px;font-size:14.5px}
+.mm-more a{text-decoration:none;font-weight:800;color:var(--night2)}
+.cmap{max-width:1100px;margin:46px auto 0;padding:20px 18px 22px;background:var(--paper);border:1px solid var(--line);border-radius:20px}
+.cmap .cm-h{font-family:'Amiri',serif;font-size:30px;color:var(--night);margin:0 0 4px}
+.cmap .cm-sub{font-size:15px;color:var(--muted);margin:0 0 12px;line-height:1.8}
+.cm-frame{position:relative;height:min(76vh,760px);min-height:420px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f4f0e4}
+.cm-frame iframe{display:block;width:100%;height:100%;border:0}
+.cm-touch{display:none;z-index:2;position:absolute;inset:auto 0 0 0;margin:0 auto 14px;width:max-content;align-items:center;gap:6px;font-family:'Cairo',sans-serif;font-size:15px;font-weight:800;color:#fff;background:rgba(20,28,56,.88);border:0;border-radius:12px;padding:8px 16px;cursor:pointer}
+.cm-frame:not(.live)::after{content:"";position:absolute;inset:46px 0 0 0;display:none}
+.cm-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.cm-full{font-size:14px;font-weight:800;text-decoration:none;background:var(--night);color:#fff;border-radius:10px;padding:4px 14px}
+@media (pointer:coarse){.cm-frame:not(.live) .cm-touch{display:flex}.cm-frame:not(.live)::after{display:block}}
+.cm-frame.live{outline:3px solid var(--star);outline-offset:-3px}
+@media (max-width:580px){.cmap{margin:36px 8px 0;padding:16px 10px 18px}.cm-frame{height:72vh}}
+@media print{.cmap{display:none}}
+/* ===== شريط علوي مضغوط: سطر واحد، والروابط تتحرك أفقيًا ===== */
+.topbar-in{flex-wrap:nowrap;padding:4px 12px;gap:10px}
+.tb-title{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;min-width:0;max-width:32%}
+.tb-links{flex-wrap:nowrap;overflow-x:auto;flex:1 1 auto;min-width:0;justify-content:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tb-links::-webkit-scrollbar{display:none}
+.tb-links a{flex:0 0 auto;white-space:nowrap;font-size:12px;padding:2px 9px}
+#nav-top-slot{display:flex;flex:0 0 auto}
+body .ilm-nav-top .inv-row{flex-wrap:nowrap;gap:4px}
+body .ilm-nav-top .inv-link{min-height:24px;padding:1px 9px;font-size:12px;white-space:nowrap}
+body .ilm-nav-top .inv-ttl{font-family:'Cairo',sans-serif;font-size:12px;line-height:1.4}
+body .ilm-nav-top .inv-day{font-size:11px}
+@media (max-width:620px){.tb-title{display:none}.topbar-in{padding:4px 8px}}
+/* أزرار «📝 اختبار» و«🧠 خريطة» (ilm-study.js) داخل الشريط العلوي: في نفس السطر، بشكل الحبوب الصغيرة */
+body .ilm-nav-top{display:flex;align-items:center;gap:4px;flex-wrap:nowrap}
+body .ilm-nav-top .ist-row{order:2;margin:0;gap:4px;flex-wrap:nowrap}
+body .ilm-nav-top .ist-btn,body .ilm-nav-top .ist-btn:hover{flex:0 0 auto;flex-direction:row;min-width:0;padding:1px 9px;min-height:24px;line-height:1.4;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.28)!important;border-radius:999px!important}
+body .ilm-nav-top .ist-btn b{font-size:12px;font-weight:700;color:#e6e9f5!important}
+body .ilm-nav-top .ist-btn small{display:none}
+body .ilm-nav-top .ist-test.tried{border-color:var(--star)!important}
+body .ilm-nav-top .ist-test.full{border-color:#9fd3b4!important}
+/* زرار الاختبار والخريطة مثبتين في طرف الشريط العلوي خارج منطقة السحب */
+#tb-study{flex:0 0 auto;display:flex}
+#tb-study:empty{display:none}
+#tb-study .ist-row{display:flex!important;margin:0;gap:4px;flex-wrap:nowrap}
+#tb-study .ist-btn,#tb-study .ist-btn:hover{flex:0 0 auto;flex-direction:row;min-width:0;padding:1px 10px;min-height:26px;line-height:1.4;background:var(--star)!important;border:1px solid var(--star)!important;border-radius:999px!important}
+#tb-study .ist-btn b{font-size:12px;font-weight:800;color:var(--night)!important}
+#tb-study .ist-btn small{display:none}
+#tb-study .ist-map,#tb-study .ist-map:hover{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.35)!important}
+#tb-study .ist-map b{color:#fff!important}
+/* جدول بثلاثة أعمدة عند الحاجة */
+.cmp-row.c3{grid-template-columns:1fr 1.4fr 1.4fr}
+@media (max-width:640px){.cmp-row.c3{grid-template-columns:1fr}}
+.num-steps{display:grid;gap:8px;margin:12px 0}
+.num-steps .ns{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.num-steps .ns b{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--night2);color:#fff;font-size:13px}
+
+.p1 .sec-head{background:linear-gradient(135deg,var(--c1),var(--c1b,var(--c1)))}
+.p1 h3{border-color:var(--c1);color:var(--c1)}
+.p2 .sec-head{background:linear-gradient(135deg,var(--c2),var(--c2b,var(--c2)))}
+.p2 h3{border-color:var(--c2);color:var(--c2)}
+.p3 .sec-head{background:linear-gradient(135deg,var(--c3),var(--c3b,var(--c3)))}
+.p3 h3{border-color:var(--c3);color:var(--c3)}
+.p4 .sec-head{background:linear-gradient(135deg,var(--c4),var(--c4b,var(--c4)))}
+.p4 h3{border-color:var(--c4);color:var(--c4)}
+.p5 .sec-head{background:linear-gradient(135deg,var(--c5),var(--c5b,var(--c5)))}
+.p5 h3{border-color:var(--c5);color:var(--c5)}
+.p6 .sec-head{background:linear-gradient(135deg,var(--c6),var(--c6b,var(--c6)))}
+.p6 h3{border-color:var(--c6);color:var(--c6)}
+.p7 .sec-head{background:linear-gradient(135deg,var(--c7),var(--c7b,var(--c7)))}
+.p7 h3{border-color:var(--c7);color:var(--c7)}
+.p8 .sec-head{background:linear-gradient(135deg,var(--c8),var(--c8b,var(--c8)))}
+.p8 h3{border-color:var(--c8);color:var(--c8)}
+.p9 .sec-head{background:linear-gradient(135deg,var(--c9),var(--c9b,var(--c9)))}
+.p9 h3{border-color:var(--c9);color:var(--c9)}
+.p10 .sec-head{background:linear-gradient(135deg,var(--c10),var(--c10b,var(--c10)))}
+.p10 h3{border-color:var(--c10);color:var(--c10)}
+.p11 .sec-head{background:linear-gradient(135deg,var(--c11),var(--c11b,var(--c11)))}
+.p11 h3{border-color:var(--c11);color:var(--c11)}
+.p12 .sec-head{background:linear-gradient(135deg,var(--c12),var(--c12b,var(--c12)))}
+.p12 h3{border-color:var(--c12);color:var(--c12)}
+/* ===== إضافات سِفر السيرة ===== */
+.cover .kicker a{color:inherit;text-decoration:none}
+.box.story{background:#f6f4f9;border-color:#ddd8e6}
+.box .tag{background:var(--night2)}
+.box.fixb .tag{background:var(--fix)}
+.box.addb .tag{background:var(--add)}
+.num-steps{display:grid;gap:8px;margin:12px 0}
+.num-steps .ns{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.num-steps .ns>b{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--night2);color:#fff;font-size:13px}
+.cmp-row.c3{grid-template-columns:1fr 1.4fr 1.4fr}
+@media (max-width:640px){.cmp-row.c3{grid-template-columns:1fr}}
+.refs-list{columns:2 260px;column-gap:24px;margin:8px 0}
+.refs-list .rg{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 10px}
+.refs-list .rg b{display:block;color:var(--night2);font-size:14.5px;margin-bottom:2px}
+.refs-list .rg div{font-size:15px;line-height:1.9}
+figure.mapfig{margin:16px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px}
+figure.mapfig img{display:block;width:100%;height:auto;border-radius:10px}
+.figcap{font-size:14px;color:var(--muted);text-align:center;margin-top:6px}
+/* صندوق «ما أضافته المحاضرة» */
+.contrib{margin:30px 0 0;background:var(--paper);border:1px solid var(--line);border-right:4px solid var(--night2);border-radius:16px;padding:16px 18px}
+.contrib .ct-h{font-family:'Amiri',serif;font-size:24px;color:var(--night);margin-bottom:6px}
+.contrib .ct-g{margin:8px 0}
+.contrib .ct-g b{display:inline-block;font-size:13px;color:#fff;background:var(--night2);border-radius:999px;padding:1px 12px;margin-bottom:4px}
+.contrib a{display:inline-block;margin:3px 0 3px 6px;padding:2px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-size:14.5px}
+.contrib a:hover{border-color:var(--night2)}
+.contrib .ct-n{font-size:13.5px;color:var(--muted);margin-top:8px}
+/* شريط التنقل السفلي */
+body .ilm-nav-bottom{margin:24px auto}
+body .ilm-nav-bar .inv-row{display:flex;gap:8px;flex-wrap:wrap}
+body .ilm-nav-bar .inv-link{flex:1 1 180px;display:flex;flex-direction:column;text-decoration:none}
+body .ilm-nav-bar .inv-disabled{flex:1 1 180px;display:flex;align-items:center;justify-content:center;padding:10px}
+body .ilm-nav-top .inv-link{flex:0 0 auto}
+/* زر «علّم الدرس كمقروء» لا يغطي البطاقات على الهاتف */
+@media (max-width:620px){#serraDone{bottom:10px;left:10px;font-size:13px;padding:8px 12px}}
+.tb-links a.tb-pn{border-color:var(--star);color:var(--star)}
+.topbar .ilm-nav-top[hidden]{display:none!important}
+
+</style>
+<style id="identity">
+/* هوية «صوت على الصفا»: صخر الصفا في ضوء الظهيرة ونداء يتسع — ألوان الأقسام بعيدة عن الألوان الدلالية (5-ب) */
+:root{
+  --bg:#f6f4ef; --paper:#fffdf8; --ink:#201f1c; --muted:#5f5a52; --line:#e5dfd3;
+  --rock1:#3b3a3f; --rock2:#76706a; --sun:#f0c674; --goldbg:#f7eedb; --goldbd:#e5cfa0;
+  --c1:#3b5170; --c1b:#516b92; --c1s:#e8ecf2;
+  --c2:#5a4a39; --c2b:#7a6551; --c2s:#f2ece5;
+  --c3:#2f5b6a; --c3b:#417788; --c3s:#e5eff2;
+  --c4:#4b4f66; --c4b:#646a88; --c4s:#ebecf2;
+  --c5:#5b3f4f; --c5b:#7a576b; --c5s:#f2e9ee;
+  --c6:#3d5560; --c6b:#53717e; --c6s:#e7eef1;
+  --c7:#5d5530; --c7b:#7c7242; --c7s:#f2f0e2;
+  --c8:#3f4a72; --c8b:#566398; --c8s:#e9ebf4;
+  --c9:#45606a; --c9b:#5c7e8a; --c9s:#e8f0f2;
+  --c10:#5a4566; --c10b:#775d87; --c10s:#efe9f3;
+  --fix:#b45309; --fixs:#fdf0e4; --add:#3d5a80; --adds:#eaf0f7;
+  --sem-aya:#23733f; --sem-name:#8f1d21; --sem-sahabi:#8a5a00;
+}
+.cover{background:
+  radial-gradient(circle at 70% 26%,rgba(240,198,116,.65) 0,rgba(240,198,116,.18) 9%,transparent 22%),
+  radial-gradient(ellipse at 50% 120%,rgba(240,198,116,.10) 0,transparent 50%),
+  linear-gradient(168deg,transparent 60%,rgba(30,29,33,.6) 60.4%),
+  linear-gradient(180deg,var(--rock1) 0%,var(--rock2) 100%)}
+.topbar{background:rgba(48,47,52,.97)}
+.qz{background:#f2f1ee;border-color:#dedbd3}
+.cm-touch{background:rgba(48,47,52,.9)}
 </style>
 </head>
-<body>
-<div style="background:#FFF3CD;border-bottom:2px solid #E0A800;color:#664D03;padding:10px 16px;font-family:'IBM Plex Sans Arabic','Tahoma',sans-serif;font-size:13.5px;line-height:1.7;text-align:center;direction:rtl" role="note">
-⚠️ <strong>تنبيه:</strong> هذا المحتوى تم إعداده بمساعدة الذكاء الاصطناعي وقد يحتوي على أخطاء في الشرح والتحليل، يُرجى المراجعة والتحقق خاصة في المسائل الشرعية.
+<body data-lecture-id="seerah_06">
+<div class="ai-note" role="note">⚠️ أُعدّ هذا المحتوى بمساعدة الذكاء الاصطناعي، وقد يحتوي أخطاء، ويُرجى مراجعته.</div>
+<div class="topbar"><div class="topbar-in"><div class="tb-title">السيرة النبوية — المحاضرة 06</div><div class="tb-links"><a href="../index.html#lessons">⌂ الدروس</a><a href="#orient">التوجيه</a><a href="#s1">الأقربون</a><a href="#s2">دعوة الطعام</a><a href="#s3">الصفا</a><a href="#s4">نصرة أبي طالب</a><a href="#s5">موانع الإيمان</a><a href="#s6">قانون الحرب</a><a href="#s7">الشمس والشعلة</a><a href="#s8">تشويه الداعية</a><a href="#s9">تشويه الدعوة</a><a href="#s10">الإلهاء</a><a href="#cmap">الخريطة</a><a href="#anki">البطاقات</a><a class="tb-pn" href="05-الدعوة-سرًا.html" title="الدعوة سرًا">→ السابق</a><a class="tb-pn" href="07-تربية-الثبات.html" title="تربية الثبات">التالي ←</a></div><div id="tb-study"></div></div><div class="progress" id="prog"></div><div class="ilm-nav-bar ilm-nav-top" hidden></div></div>
+<header class="cover"><div class="kicker">سِفر السيرة · سلسلة السيرة النبوية — د. راغب السرجاني</div><div class="series">المرحلة المكية — المحاضرة 06: الجهر بالدعوة · الأقربون، والصفا، وموانع الإيمان، والمحاولات السلمية</div><h1>الدعوة جهرًا: من الأقربين إلى حرب الإعلام</h1><div class="sub">دعوة الأقربين على الطعام، وموقفا أبي طالب وأبي لهب، ونداء الصفا، وثمانية موانع للإيمان، وقانون حرب الدعوات الصحيحة، ثم تحييد أبي طالب وحرب الإعلام بمحاورها الثلاثة.</div><div class="orn"><i></i><b>✦</b><i></i></div></header>
+<div class="wrap">
+<div class="srcbar"><span>نوع المادة: تفريغ محاضرة</span><span>المسار: محاضرات (إعادة تنظيم بلا حذف)</span><span id="cards-count">بطاقات المراجعة</span><span>استمع للمحاضرة أولًا، ثم اقرأ الملف</span></div>
+<div class="orient" id="orient">
+  <div class="olab">السؤال المركزي</div>
+  <div class="oq">«كيف أعلن رسول الله ﷺ دعوته، ولماذا رفضها أهل مكة وهم يوقنون بصدقه، وكيف بدأت حربهم عليها؟»</div>
+  <div class="oidea"><small>الفكرة المحورية — صياغة تحريرية</small>الجهر تدرّج: الأقربون ثم قريش ثم الناس، مع الإعراض عن الصدام. وأهل مكة استيقنوا الحق وجحدوه لموانع تتكرر في كل زمان: التقاليد والجبن والقبلية والكبر والسيادة والمال والشهوات وانغلاق الفكر. والدعوات الصحيحة لا بد أن تُحارب؛ فبدأت قريش بالسلم: تحييد الناصر، ثم الإعلام يشوّه الداعية والدعوة ويلهي الناس.</div>
+  <div class="orow"><b>ترتيب السير:</b> الأقربون ← الطعام ← الصفا ← انفجار مكة ← الموانع ← القانون ← تحييد أبي طالب ← الإعلام: الداعية، الدعوة، الإلهاء.</div>
+  <div class="mindmap" id="mindmap"></div>
+  <div class="mm-more"><a href="#cmap">🧠 الخريطة الذهنية التفصيلية لمحتوى المحاضرة (للمراجعة) ↓</a></div>
 </div>
-
-
-<header>
-  <span class="badge">سلسلة السيرة النبوية — الدرس السادس</span>
-  <h1>الجهر بالدعوة وبداية المواجهة</h1>
-  <p class="desc">من إنذار العشيرة الأقربين إلى إعلان الدعوة لكل قريش، ومحاولات أهل الباطل الأولى لوقف المد الإسلامي</p>
-  <div class="top-anki">
-    <button class="btn-anki" onclick="downloadAnkiDeck()">🗂️ حمّل بطاقات أنكي</button>
+<div class="toc"><div class="ttl">محتويات الملف</div><a class="l" href="#s1"><b style="background:var(--c1)">١</b>من السر إلى الجهر: ابدأ بالأقربين</a><a class="l" href="#s2"><b style="background:var(--c2)">٢</b>دعوة الطعام: مرّتان وموقفان</a><a class="s" href="#t-abutalib">أبو طالب</a><a class="s" href="#t-abulahab">أبو لهب</a><a class="l" href="#s3"><b style="background:var(--c3)">٣</b>على الصفا: «فإني نذير لكم»</a><a class="s" href="#t-isda">فاصدع وأعرض</a><a class="l" href="#s4"><b style="background:var(--c4)">٤</b>انفجار مكة، ونصرة أبي طالب</a><a class="l" href="#s5"><b style="background:var(--c5)">٥</b>موانع الإيمان عند أهل مكة</a><a class="s" href="#t-man-taqalid">التقاليد والجبن</a><a class="s" href="#t-man-qabaliyya">القبلية</a><a class="s" href="#t-man-kibr">الكبر</a><a class="s" href="#t-man-hukm">السيادة والمال</a><a class="s" href="#t-man-shahawat">الشهوات</a><a class="s" href="#t-man-ghaba">انغلاق الفكر</a><a class="l" href="#s6"><b style="background:var(--c6)">٦</b>الدعوات الصحيحة لا بد أن تُحارب</a><a class="l" href="#s7"><b style="background:var(--c7)">٧</b>تحييد الناصر: «ترون هذه الشمس؟»</a><a class="l" href="#s8"><b style="background:var(--c8)">٨</b>تشويه صورة الداعية: مؤتمر الوليد</a><a class="l" href="#s9"><b style="background:var(--c9)">٩</b>تشويه الدعوة ذاتها</a><a class="l" href="#s10"><b style="background:var(--c10)">١٠</b>شغل الناس بالباطل: النضر بن الحارث</a><a class="s" href="#t-ramadan">قديمة حديثة</a><a class="l" href="#cmap"><b style="background:var(--night2)">🧠</b>الخريطة الذهنية للمحاضرة</a><a class="l" href="#serra-contrib"><b style="background:var(--night2)">⊕</b>ما أضافته المحاضرة إلى التطبيق</a><a class="l" href="#anki"><b style="background:var(--night2)">❈</b>بطاقات المراجعة</a></div>
+</div>
+<main class="wrap" data-ilm-highlight-zone>
+<!-- ==================== 1. من السر إلى الجهر ==================== -->
+<section class="part p1" id="s1">
+  <div class="sec-head"><div class="num">١</div><div><small>القسم الأول — التحوّل</small><h2>من السر إلى الجهر: ابدأ بالأقربين</h2></div></div>
+  <div class="where"><b>أين نحن:</b> في الدرس السابق: الدعوة السرية نحو <strong>ثلاث سنوات</strong>، بلغ في آخرها عدد المسلمين نحو <strong>60</strong> من الرجال والنساء.</div>
+  <p>صار من المتعذر على أهل مكة أن يستأصلوا الإسلام: صعب أن يُقتل ستون رجلًا وامرأة، وبالذات أنهم <strong>من قبائل مختلفة ومعظمهم من الأشراف</strong>. هنا أذن الله لرسوله ﷺ بالجهر، فدخلت الدعوة <strong>مرحلة جديدة</strong>: أعلن ﷺ دعوته، بينما ظل بقية المسلمين في السر ما استطاعوا — <strong>تدرّج واضح</strong>.</p>
+  <p>ثم إنه لم يؤمر أن يبلّغ الناس جميعًا أولًا، بل أُمر أن يبلّغ <strong>أقاربه</strong> دون بقية الناس — تدرّج آخر:</p>
+  <blockquote class="q"><span class="sem-aya">﴿وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ﴾</span> <span class="ref">[الشعراء: 214]</span></blockquote>
+  <div class="struct-cap">لماذا الأقربون بالذات؟ ثلاثة أسباب</div>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div><strong>حب فطري</strong> للداعية: ليست بينه وبينهم حواجز قبلية أو عنصرية، فالإجابة أقرب.</div></div>
+    <div class="ns"><b>٢</b><div><strong>حمية قبلية</strong> تدافع عنه: لو آمنت عائلته — وبالذات إن كانت كبيرة — صارت عضدًا له في دعوته.</div></div>
+    <div class="ns"><b>٣</b><div><strong>مسؤولية أولى</strong> على الداعية: «كلكم راعٍ وكلكم مسؤول عن رعيته»؛ ومن هنا أهمية صلة الرحم ودعوة الأقربين. تخيّل الداعية يُحارب في عقر داره: زوجته أو ابنه أو أبوه يعوق مسيرته — كارثة.</div></div>
   </div>
-</header>
-
-<nav class="toc">
-  <h2>محتويات الدرس</h2>
-  <ul>
-    <li><a href="#sec1">١. من السرية إلى الجهر بالدعوة</a></li>
-    <li><a href="#sec2">٢. لماذا الأقربون أولاً؟</a></li>
-    <li><a href="#sec3">٣. دعوة بني هاشم على الطعام</a></li>
-    <li><a href="#sec4">٤. موقف أبي طالب وموقف أبي لهب</a></li>
-    <li><a href="#sec5">٥. النداء العام على جبل الصفا</a></li>
-    <li><a href="#sec6">٦. الأمر الإلهي: فاصدع بما تؤمر</a></li>
-    <li><a href="#sec7">٧. لماذا لم يؤمن أهل مكة؟ (موانع الإيمان)</a></li>
-    <li><a href="#sec8">٨. خطة الوليد بن المغيرة الإعلامية</a></li>
-    <li><a href="#sec9">٩. خلاصة الدرس</a></li>
-  </ul>
-</nav>
-
-<main>
-
-<section id="sec1">
-  <h2><span class="icon">📜</span> من السرية إلى الجهر بالدعوة</h2>
-  <p>استمرت مرحلة الدعوة السرية في مكة حوالي ثلاث سنوات، وبلغ عدد المسلمين في آخرها نحو ستين فردًا، من قبائل مختلفة ومعظمهم من الأشراف. كان من المتعذر أن يستأثر الإسلام بكامله سرًّا وهو يتوسع بهذا الشكل، فأذن الله عز وجل لرسوله صلى الله عليه وسلم بالجهر بالدعوة.</p>
-
-  <div class="key-point">
-    <strong>ملحوظة مهمة:</strong> في بداية مرحلة الجهر، أعلن الرسول صلى الله عليه وسلم دعوته بينما ظل بقية المسلمين في سرية ما استطاعوا. هذا تدرج واضح ومقصود في توصيل الدعوة للناس، فلم يُطلب من كل المسلمين الجهر دفعة واحدة.
+  <div class="box key"><span class="tag">نقطة بنائية</span><div><strong>دعوة الأقربين أهم من دعوة الناس عامة.</strong></div></div>
+  <div class="cmp">
+    <div class="cmp-row"><div class="cmp-h"><span class="sem-name sem-sahabi">لوط</span> عليه السلام</div><div class="cmp-h"><span class="sem-name sem-sahabi">شعيب</span> عليه السلام</div></div>
+    <div class="cmp-row"><div class="cmp-c">لم تكن له عائلة قوية، فقال لقوم يراودونه عن ضيفه: <span class="sem-aya">﴿لَوْ أَنَّ لِي بِكُمْ قُوَّةً أَوْ آوِي إِلَىٰ رُكْنٍ شَدِيدٍ﴾</span> [هود: 80].</div><div class="cmp-c">كانت له عائلة كبيرة، فقال قومه: <span class="sem-aya">﴿وَلَوْلَا رَهْطُكَ لَرَجَمْنَاكَ ۖ وَمَا أَنتَ عَلَيْنَا بِعَزِيزٍ﴾</span> [هود: 91].</div></div>
   </div>
-
-  <div class="flow-card">
-    <div class="num">١</div>
-    <div>الرسول صلى الله عليه وسلم أُمر أن يبلغ من حوله من الأقربين أولاً — تدرج في دائرة التبليغ.</div>
-  </div>
-  <div class="flow-card">
-    <div class="num">٢</div>
-    <div>نزلت الآية الكريمة: <strong>"وأنذر عشيرتك الأقربين"</strong> — بداية مرحلة الإنذار الخاص بالعشيرة.</div>
-  </div>
-  <div class="flow-card">
-    <div class="num">٣</div>
-    <div>ثم توسعت الدائرة لاحقًا لتشمل قريش كلها، ثم الناس أجمعين.</div>
-  </div>
+  <p>وقال <span class="sem-name sem-sahabi">رسول الله ﷺ</span> تعليقًا على قول <span class="sem-name sem-sahabi">لوط</span>: «<strong>رحمة الله على <span class="sem-name sem-sahabi">لوط</span>، لقد كان يأوي إلى ركن شديد</strong>» — يعني إلى الله — ثم قال: «<strong>فما بعث الله بعده من نبي إلا في ثروة من قومه</strong>». فليس عيبًا أن يحتمي الإنسان بقومه وعشيرته <strong>ما دام لا يتنازل عن شيء من عقيدته ودينه</strong>.</p>
+  <div class="qz" data-section="s1"></div>
+  <div class="sum"><div class="st">خلاصة القسم الأول</div><ul>
+    <li>بلغ المسلمون نحو 60 من قبائل مختلفة أكثرهم أشراف، فتعذّر استئصالهم، فأُذن بالجهر.</li>
+    <li>أعلن ﷺ وحده، وبقي المسلمون في السر: تدرّج.</li>
+    <li>أُمر أولًا بإنذار عشيرته الأقربين: للحب الفطري، والحمية القبلية، والمسؤولية الأولى.</li>
+    <li>دعوة الأقربين أهم من دعوة الناس عامة؛ <span class="sem-name sem-sahabi">لوط</span> بلا ركن، و<span class="sem-name sem-sahabi">شعيب</span> له رهط.</li>
+    <li>الاحتماء بالقوم جائز ما دام بلا تنازل عن الدين.</li>
+  </ul></div>
 </section>
 
-<section id="sec2">
-  <h2><span class="icon">🤝</span> لماذا الأقربون بالذات؟</h2>
-  <p>حدد الشيخ عدة أسباب لبدء الدعوة بالأقارب قبل غيرهم، وهي دروس تنطبق على أي داعية في أي عصر:</p>
+<!-- ==================== 2. الطعامان ==================== -->
+<section class="part p2" id="s2">
+  <div class="sec-head"><div class="num">٢</div><div><small>القسم الثاني — الأقربون</small><h2>دعوة الطعام: مرّتان وموقفان</h2></div></div>
+  <p>تحرك ﷺ بسرعة: <strong>دعا 45 رجلًا من أهله إلى طعام</strong> — رقم ضخم — لأن الطعام ترقّ فيه القلوب وفيه ألفة ومودة؛ يأكلون أولًا ثم يبلّغهم.</p>
+  <div class="box story"><span class="tag">المرة الأولى</span><div>قبل أن يتكلم ﷺ قام <span class="sem-name">أبو لهب</span> فقال: «<strong>هؤلاء هم عمومتك وبنو عمك فتكلم ودع الصّباة، واعلم أنه ليس لقومك بالعرب قاطبة طاقة</strong>»، ثم أتبعها بكلام شديد: «<strong>فما رأيت أحدًا جاء على بني أبيه بشرٍّ مما جئت به</strong>».</div></div>
+  <p>إذن كان <span class="sem-name">أبو لهب</span> يسمع بأمر الإسلام ولم يعترض قبل ذلك — لأن المسلمين كانوا يكتفون بعبادات فردية في بيوتهم. <strong>أهل الباطل لا يمانعون أن تعبد ما تشاء في بيتك دون تدخل في المجتمع</strong>؛ أما أن يجمع محمد ﷺ الناس ويسفّه ما يعبدون ويحكّم الله في أمورهم فهذا ما يرفضونه.</p>
+  <div class="box key"><span class="tag">حكمة نبوية</span><div><strong>سكت ﷺ</strong> ولم يدعُ ولم يجادل أبا لهب: الجو مشحون والخلاف قريب، وليس من الحكمة إلقاء الدعوة في هذا الجو، و<span class="sem-name">أبو لهب</span> عمه وله أتباع. فليجمعهم في ميعاد آخر <strong>يبادر هو فيه بالكلام</strong>.</div></div>
+  <p>ثم جمعهم مرة ثانية على الطعام — والدعوة مكلّفة: <strong>الداعية يعطي لا يأخذ، يساعد لا يطلب المساعدة، يخدم لا يطلب الخدمة</strong>. وبادر هذه المرة بالكلام:</p>
+  <blockquote class="q">«الحمد لله أحمده وأستعينه وأؤمن به وأتوكل عليه، وأشهد أن لا إله إلا الله وحده لا شريك له. ثم قال: <strong>إن الرائد لا يكذب أهله</strong>، والله الذي لا إله إلا هو إني رسول الله إليكم خاصة وإلى الناس عامة، والله <strong>لتموتنّ كما تنامون، ولتُبعثنّ كما تستيقظون، ولتُحاسبنّ بما تعملون، وإنها الجنة أبدًا أو النار أبدًا</strong>».</blockquote>
+  <div class="box addb"><span class="tag">إضافة تحريرية</span><div>هذه الخطبة وما قبلها من كلام <span class="sem-name">أبي لهب</span> يذكرها بعض أهل السير والتاريخ (كابن الأثير في الكامل)، وفي أسانيدها ضعف؛ وأصل جمع <span class="sem-name sem-sahabi">النبي ﷺ</span> لبني <span class="sem-name">عبد المطلب</span> على الطعام وارد عن <span class="sem-name sem-sahabi">علي</span> رضي الله عنه.</div></div>
+  <p>خطاب قصير جدًّا لكنه <strong>جمع الكليات الأساسية للعقيدة</strong>: التوحيد — وأين اللات والعزى وهبل ومناة؟ — والرسالة، والبعث، والحساب، والجنة والنار؛ وكأنه <strong>أعلن الحرب على آلهة قريش والمستفيدين منها</strong>. فنتج موقفان متباينان:</p>
 
-  <div class="key-point">حب فطري: الأقارب يحبون الداعية حبًا فطريًا، وليست بينهم وبينه حواجز قبلية أو عنصرية، فالإجابة منهم أقرب.</div>
-  <div class="key-point">حماية قبلية: إيمان العائلة القريبة يعطي الداعية قوة وسندًا، خصوصًا في مجتمع قبلي كمكة.</div>
-  <div class="key-point">مسؤولية أولى: دعوة الأقارب مسؤولية شرعية سابقة على دعوة الناس عامة، فـ"كلكم راعٍ وكلكم مسؤول عن رعيته".</div>
+  <h3 id="t-abutalib">موقف <span class="sem-name sem-sahabi">أبي طالب</span>: نصرة بلا إيمان</h3>
+  <p><span class="sem-name sem-sahabi">أبو طالب</span> الذي أحبه حبًّا يفوق حب أولاده وكفله بعد جده <span class="sem-name">عبد المطلب</span>، موقفه <strong>من أكبر علامات الاستفهام في التاريخ</strong>: وقف بجواره بكل طاقاته ولم يدخل في دينه؛ أخذ كل تبعات الدين الشاقة — تضحية وبذل وتعب وسهر — ولم يستمتع بأحلى ما فيه: الإيمان.</p>
+  <blockquote class="q">«ما أحبّ إلينا معاونتك، وأقبلنا لنصيحتك، وأشد تصديقنا لحديثك… <strong>فامضِ لما أُمرت به</strong>، فوالله لا أزال أحوطك وأمنعك، <strong>غير أن نفسي لا تطاوعني على فراق دين <span class="sem-name">عبد المطلب</span></strong>».</blockquote>
+  <div class="box fixb"><span class="tag">تناقض بشع</span><div>«فامضِ لما أُمرت به» تعني أنه يعلم أن الله أمره، وأنه صادق لا يكذب؛ ثم يقول: نفسي لا تطاوعني على فراق دين <span class="sem-name">عبد المطلب</span>! الحاجز: <strong>التقاليد</strong> — تقديس رأي الآباء والأجداد والعائلات ولو خالف الحق — جريمة وراء مصائب كثيرة.</div></div>
+  <blockquote class="q"><span class="sem-aya">﴿إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ﴾</span> <span class="ref">[القصص: 56]</span></blockquote>
 
-  <div class="warning-box">
-    <strong>خطر عدم استجابة الأقارب:</strong> لو حارب الداعية في عقر داره — زوجته تعوقه، ابنه يعارضه — كانت كارثة تُضعف مسيرة الدعوة كلها. لذلك كانت دعوة الأقربين نقطة بناء أساسية لا يمكن تجاوزها.
-  </div>
-
-  <h3>مقارنة: موقف لوط عليه السلام وموقف شعيب عليه السلام</h3>
-  <p>ضرب الشارح مثالين قرآنيين يوضحان أهمية السند القبلي/الأسري للداعية:</p>
-  <table class="comparison-table">
-    <tr><th>الموقف</th><th>التفاصيل</th><th>الدرس المستفاد</th></tr>
-    <tr>
-      <td>لوط عليه السلام</td>
-      <td>لما جاءه قومه يريدون ضيفه، قال: "لو أن لي بكم قوة أو آوي إلى ركن شديد" — لم يكن له عشيرة قوية تحميه.</td>
-      <td>ليس عيبًا أن يحتمي الإنسان بقومه أو عشيرته، بشرط ألا يتنازل عن شيء من عقيدته ودينه.</td>
-    </tr>
-    <tr>
-      <td>شعيب عليه السلام</td>
-      <td>قال له قومه: "ولولا رهطك لرجمناك وما أنت علينا بعزيز" — كانت له عشيرة كبيرة تحميه فعلًا.</td>
-      <td>السند القبلي/الأسري قوة حقيقية للداعية، ويوضح أن الله يُري أنبياءه أسبابًا مادية للحماية أيضًا.</td>
-    </tr>
-  </table>
-
-  <div class="evidence-block">
-    قال رسول الله صلى الله عليه وسلم تعليقًا على موقف أبي طالب، ما معناه أنه كان "يأوي إلى ركن شديد" — وهو الله عز وجل، ثم إلى العشيرة.
-    <span class="ref">— من كلام الشارح الشيخ راغب السرجاني</span>
-  </div>
+  <h3 id="t-abulahab">موقف <span class="sem-name">أبي لهب</span>: عداء من أول يوم</h3>
+  <p>قام <span class="sem-name">أبو لهب</span> مصرًّا على عدائه: «<strong>هذه والله السوأة، خذوا على يديه قبل أن يأخذ غيركم</strong>». فقال <span class="sem-name sem-sahabi">أبو طالب</span>: «<strong>والله لنمنعنّه ما بقينا</strong>». فصار لأهل <span class="sem-name sem-sahabi">النبي ﷺ</span> موقفان: <strong>مدافع يتزعمه <span class="sem-name sem-sahabi">أبو طالب</span>، ومهاجم يتزعمه <span class="sem-name">أبو لهب</span></strong>.</p>
+  <div class="qz" data-section="s2"></div>
+  <div class="sum"><div class="st">خلاصة القسم الثاني</div><ul>
+    <li>دعا ﷺ 45 من أهله إلى طعام، فسبقه <span class="sem-name">أبو لهب</span> بالكلام والتهديد.</li>
+    <li>أهل الباطل لا يمانعون العبادة الفردية، ويرفضون الدين الذي يتدخل في المجتمع.</li>
+    <li>سكت ﷺ حكمةً، ثم جمعهم ثانية وبادر بخطبة جمعت كليات العقيدة.</li>
+    <li>الداعية يعطي لا يأخذ، ويخدم لا يطلب الخدمة.</li>
+    <li><span class="sem-name sem-sahabi">أبو طالب</span>: «فامضِ لما أُمرت به… غير أن نفسي لا تطاوعني على فراق دين عبد المطلب» — حاجزه التقاليد.</li>
+    <li><span class="sem-name">أبو لهب</span>: «خذوا على يديه»؛ فكان موقفان: مدافع ومهاجم.</li>
+  </ul></div>
 </section>
 
-<section id="sec3">
-  <h2><span class="icon">🍽️</span> دعوة بني هاشم على الطعام</h2>
-  <p>لما نزلت الآية "وأنذر عشيرتك الأقربين"، تحرك الرسول صلى الله عليه وسلم بسرعة، فدعا خمسة وأربعين رجلًا من بني عبد المطلب إلى طعام قبل أن يكلمهم بأمر الدعوة.</p>
-
-  <div class="definition-box">
-    <strong>لماذا الطعام أولاً؟</strong> الدعوة إلى الطعام قبل الكلام تُرقّق القلوب وتهيئها للاستماع؛ فالداعية الحق يعطي ليأخذ، ويخدم قبل أن يطلب.
+<!-- ==================== 3. الصفا ==================== -->
+<section class="part p3" id="s3">
+  <div class="sec-head"><div class="num">٣</div><div><small>القسم الثالث — قريش</small><h2>على الصفا: «فإني نذير لكم»</h2></div></div>
+  <p>ثم جاءت الأوامر بتوسيع الدائرة إلى <strong>قريش كلها بكل بطونها</strong>. وقف ﷺ على جبل الصفا ينادي: «يا بني فهر، يا بني عدي…» — بني هاشم وبني مخزوم وكل البطون — حتى اجتمعوا، وكان الرجل إذا لم يستطع أن يخرج أرسل رسولًا لينظر ما هو. قال <span class="sem-name sem-sahabi">ابن عباس</span> في رواية <span class="sem-name sem-scholar">البخاري</span>: «<strong>فجاء <span class="sem-name">أبو لهب</span> وقريش</strong>» — يخصّه بالذكر لموقفه في هذا الحدث.</p>
+  <blockquote class="q">«<strong>أرأيتكم لو أخبرتكم أن خيلًا بالوادي تريد أن تغير عليكم، أكنتم مصدّقيّ؟</strong>» قالوا: نعم، <strong>ما جرّبنا عليك إلا صدقًا</strong>. قال: «<strong>فإني نذير لكم بين يدي عذاب شديد</strong>». <span class="ref">[<span class="sem-name sem-scholar">البخاري</span> — عن <span class="sem-name sem-sahabi">ابن عباس</span>]</span></blockquote>
+  <div class="box key"><span class="tag">إقامة الحجة</span><div>خبر خيل بالوادي أمر خطير يحتاج إلى تثبّت، ومع ذلك يصدّقونه لأنهم يعتقدون تمامًا أنه لا يكذب. <strong>فإذا صدّقتم إنذاري بخيل وأعداء، فيجب أن تصدّقوا إنذاري بعذاب شديد</strong> إن بقيتم على عبادة الأوثان.</div></div>
+  <p>ولم يسكت <span class="sem-name">أبو لهب</span>: «<strong>تبًّا لك سائر اليوم، ألهذا جمعتنا؟</strong>»، فنزلت: <span class="sem-aya">﴿تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ﴾</span> [المسد: 1].</p>
+  <div class="cmp">
+    <div class="cmp-row"><div class="cmp-h">مانع <span class="sem-name sem-sahabi">أبي طالب</span></div><div class="cmp-h">مانع <span class="sem-name">أبي لهب</span></div></div>
+    <div class="cmp-row"><div class="cmp-c"><strong>التقاليد</strong>: «نفسي لا تطاوعني على فراق دين عبد المطلب».</div><div class="cmp-c"><strong>الجبن الشديد</strong>: «ليس لقومك بالعرب طاقة»؛ لا مانع عنده أن يقف بجوار القوي ولو خالف الحق، وأن يخذل ابن أخيه.</div></div>
   </div>
 
-  <div class="story-box">
-    <h4>قصة اللقاء الأول: مبادرة أبي لهب</h4>
-    <p>قبل أن يتكلم النبي صلى الله عليه وسلم، وقف أبو لهب وقال: "هؤلاء عمومتك وبنو عمك، فتكلم، واعلم أنه ليس لقومك بالعرب طاقة إذا كان أبو لهب باقٍ معك". ورغم هذا الكلام الظاهر، لم يكن أبو لهب قد اعترض على الإسلام من قبل، ولا اعترض أحد من قريش سابقًا، لأن المسلمين كانوا حتى تلك اللحظة يكتفون بعبادات فردية داخل بيوتهم دون أن يتدخلوا في المجتمع. المشكلة بدأت عندما أراد النبي أن يجمع الناس، ويدعوهم إلى دينه، ويسفّه ما يعبدون من دون الله، ويطلب تحكيم شرع الله في أمورهم — وهذا ما رفضه أهل مكة.</p>
-    <p>ثم أضاف أبو لهب كلامًا آخر يهدد فيه، فقال: "ما رأيت أحدًا جاء على بني أبيه بشرّ مما جئتَ به". ولم يرد الرسول صلى الله عليه وسلم عليه، ولم يدخل في جدل معه — وهي حكمة نبوية بالغة، لأن الجو كان مشحونًا والخلاف قريب، فلم يكن من الحكمة إشعال المواجهة في هذا الظرف تحديدًا.</p>
+  <h3 id="t-isda">«فاصدع بما تؤمر وأعرض عن المشركين»</h3>
+  <div class="chain"><span>الأقارب</span><i>←</i><span>قريش</span><i>←</i><span>كل الناس</span></div>
+  <blockquote class="q"><span class="sem-aya">﴿فَاصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ﴾</span> <span class="ref">[الحجر: 94]</span></blockquote>
+  <div class="argument">
+    <div class="ar"><div class="al">الأمر الأول</div><div class="av"><strong>إعلان الدعوة للناس كافة</strong> مع خطورة ذلك.</div></div>
+    <div class="ar"><div class="al">الأمر الثاني</div><div class="av"><strong>الإعراض عن المشركين</strong> بمعنى عدم قتالهم؛ وفيه معنى ضمني: سيحاول المشركون قدر استطاعتهم إيقاف الدعوة — كما أشار ورقة — وعليه ﷺ أن <strong>يتجنب الصدام تمامًا</strong> حتى لو حدث كيد وتعذيب بل وقتل.</div></div>
   </div>
-
-  <div class="key-point">
-    بادر الرسول صلى الله عليه وسلم في اللقاء الثاني بالكلام قبل أن يتكلم أبو لهب أو غيره، فقال ما معناه: "الحمد لله، أحمده وأستعينه وأومن به وأتوكل عليه، وأشهد أن لا إله إلا الله وحده لا شريك له" — وهذا كلام في منتهى الخطورة في مكة في ذلك الوقت لأنه إعلان صريح ببطلان كل الآلهة التي يعبدونها.
-  </div>
-
-  <div class="quote-block">
-    "إن الرائد لا يكذب أهله، والله الذي لا إله إلا هو إني رسول الله إليكم خاصة وإلى الناس عامة، والله لتموتُنّ كما تنامون، ولتُبعثُنّ كما تستيقظون، ولتُحاسبُنّ بما تعملون، وإنها الجنة أبدًا أو النار أبدًا"
-    <span class="ref">— خطاب النبي صلى الله عليه وسلم في دعوة بني هاشم</span>
-  </div>
-  <p>هذا الخطاب القصير جمع الكليات الأساسية للعقيدة (التوحيد، البعث، الحساب، الجزاء)، وأعلن بشكل ضمني الحرب على كل نظام التكريس الديني القائم والمستفيدين منه، فكان عميق الدلالة رغم بساطته الظاهرة.</p>
+  <p>أمران متلازمان طوال مرحلة الجهر في مكة؛ ظروف مرحلة دقيقة جدًّا.</p>
+  <div class="qz" data-section="s3"></div>
+  <div class="sum"><div class="st">خلاصة القسم الثالث</div><ul>
+    <li>وقف ﷺ على الصفا ونادى بطون قريش: «أكنتم مصدّقيّ؟» — «ما جرّبنا عليك إلا صدقًا».</li>
+    <li>أقام الحجة: من يصدّق إنذاره بالخيل يلزمه تصديق إنذاره بالعذاب.</li>
+    <li>قال <span class="sem-name">أبو لهب</span>: «تبًّا لك»، فنزلت سورة المسد؛ ومانعه الجبن، ومانع <span class="sem-name sem-sahabi">أبي طالب</span> التقاليد.</li>
+    <li>تدرج الإعلان: الأقارب ثم قريش ثم الناس.</li>
+    <li><span class="sem-aya">﴿فَاصْدَعْ… وَأَعْرِضْ﴾</span>: إعلان للناس كافة، مع تجنب الصدام تمامًا في هذه المرحلة.</li>
+  </ul></div>
 </section>
 
-<section id="sec4">
-  <h2><span class="icon">⚔️</span> موقف أبي طالب وموقف أبي لهب</h2>
-  <p>بعد هذا الخطاب حدث موقفان متناقضان تمامًا من أقارب الرسول صلى الله عليه وسلم:</p>
-
-  <h3>موقف أبي طالب: المدافع رغم الكفر</h3>
-  <div class="story-box">
-    <h4>كلام أبي طالب الكامل</h4>
-    <p>قام أبو طالب فقال: "ما أحبّ إلينا معاونتك، وأقبلنا لنصيحتك، وأشدّ صديقنا لحديثك، وهؤلاء بنو أبيك مجتمعون، وإنما أنا أحدهم، غير أني أسرعهم إلى ما تحب" — يقصد أسرعهم إلى نصرتك. ثم أكمل: "والله لا أزال أحوطك وأمنعك، غير أن نفسي لا تطاوعني على فراق دين عبد المطلب".</p>
-  </div>
-
-  <div class="key-point">
-    الملاحظ في كلام أبي طالب: هو يقر بأن هذا رسول من عند الله، وأنه صادق فيما يقول، ولم يأتِ بهذا الكلام من عنده — ومع ذلك لا يستطيع ترك دين آبائه! هذا تناقض بشري واضح، والسبب الحقيقي وراءه هو <strong>التقاليد</strong> — تقديس رأي الآباء والأجداد حتى وإن خالف الحق.
-  </div>
-
-  <div class="warning-box">
-    <strong>خطر التمسك بالتقاليد على حساب الحق:</strong> هذه الجريمة (تقديس الموروث الأسري فوق الحق) وراء مصائب كثيرة عبر التاريخ، حدثت مع أبي طالب وحدثت لكثير ممن ساروا على نهج آبائهم بدل نهج الرسول صلى الله عليه وسلم.
-  </div>
-
-  <h3>موقف أبي لهب: العداء المصرّ</h3>
-  <p>على الجانب الآخر، أصرّ أبو لهب على عداءه، وقال: "هذا والله السوء، خذوا على يديه قبل أن يأخذ غيركم". فرد عليه أبو طالب: "والله لأمنعنّه ما بقينا". وهكذا اتضح موقفان: موقف مدافع يتزعمه أبو طالب، وموقف مهاجم يتزعمه أبو لهب.</p>
-
-  <table class="comparison-table">
-    <tr><th>الموقف</th><th>أبو طالب</th><th>أبو لهب</th></tr>
-    <tr><td>الموقف من الدعوة</td><td>لم يؤمن، لكنه دافع ونصر الرسول صلى الله عليه وسلم</td><td>لم يؤمن، وحرّض قريشًا على قتاله وإيذائه</td></tr>
-    <tr><td>الدافع</td><td>صلة الرحم، وإدراك أن ابن أخيه صادق</td><td>الحسد، وحماية موقعه ومصالحه في مكة</td></tr>
-    <tr><td>النتيجة في الدنيا</td><td>حمى الدعوة سنوات طويلة رغم بقائه كافرًا</td><td>أصبح رمزًا للعداء، ونزل فيه قرآن يذمه</td></tr>
-  </table>
+<!-- ==================== 4. الانفجار ==================== -->
+<section class="part p4" id="s4">
+  <div class="sec-head"><div class="num">٤</div><div><small>القسم الرابع — رد الفعل</small><h2>انفجار مكة، ونصرة <span class="sem-name sem-sahabi">أبي طالب</span></h2></div></div>
+  <p>صدع ﷺ بما أُمر، فحدث <strong>انفجار في مكة</strong>: غضب واستنكار ورفض، واجتماعات وتخطيطات ومكائد ومؤامرات؛ قامت الدنيا ولم تقعد — <strong>إنها الحرب، الحرب لا هوادة فيها</strong>.</p>
+  <p>والمسلمون لم يعلنوا إسلامهم باستثناء <span class="sem-name sem-sahabi">رسول الله ﷺ</span>، ولا أحد من البشر يدافع عنه في مكة إلا <strong><span class="sem-name sem-sahabi">أبو طالب</span></strong>.</p>
+  <div class="box key"><span class="tag">انتبه لهذا</span><div><strong>قبل ﷺ دفاع <span class="sem-name sem-sahabi">أبي طالب</span> مع كونه كافرًا</strong>: رجل واقعي يقدّر خطورة الموقف، لم يقل: هذا كافر لا يجوز أن أحتمي به؛ لكنه في الوقت نفسه <strong>ما فرّط في كلمة واحدة من الدين</strong>: ما تنازل ولا بدّل ولا غيّر. وكانت <strong>مساعدة غير مشروطة</strong>: لم يفرض <span class="sem-name sem-sahabi">أبو طالب</span> رأيًا، ولم يخطط مستقبلًا للرسول ﷺ أو للمسلمين.</div></div>
+  <div class="qz" data-section="s4"></div>
+  <div class="sum"><div class="st">خلاصة القسم الرابع</div><ul>
+    <li>بعد الصدع انفجرت مكة غضبًا ومؤامرات: حرب لا هوادة فيها.</li>
+    <li>لم يعلن غير <span class="sem-name sem-sahabi">النبي ﷺ</span>، ولم يدافع عنه إلا <span class="sem-name sem-sahabi">أبو طالب</span>.</li>
+    <li>قبل ﷺ نصرة الكافر غير المشروطة دون أي تنازل عن الدين.</li>
+  </ul></div>
 </section>
 
-<section id="sec5">
-  <h2><span class="icon">📢</span> النداء العام على جبل الصفا</h2>
-  <p>بعد إنذار الأقربين، جاءت الأوامر بتوسيع دائرة الدعوة لتشمل كل قريش. فصعد النبي صلى الله عليه وسلم على جبل الصفا ينادي: "يا بني فِهر، يا بني عدي، يا بني هاشم، يا بني مخزوم..." حتى نادى على كل بطون قريش، فاجتمعوا جميعًا — حتى إن من لم يستطع الخروج أرسل من ينوب عنه ليعرف الخبر، لعِظَم الأمر.</p>
+<!-- ==================== 5. موانع الإيمان ==================== -->
+<section class="part p5" id="s5">
+  <div class="sec-head"><div class="num">٥</div><div><small>القسم الخامس — التشخيص</small><h2>موانع الإيمان عند أهل مكة</h2></div></div>
+  <p>لماذا لم يؤمن أهل مكة و<span class="sem-name sem-sahabi">الرسول ﷺ</span> منهم؟ هل لم يفهموا الرسالة؟ لا يعتقد الشيخ هذا مطلقًا، على الأقل عند الغالبية:</p>
+  <blockquote class="q"><span class="sem-aya">﴿وَجَحَدُوا بِهَا وَاسْتَيْقَنَتْهَا أَنفُسُهُمْ ظُلْمًا وَعُلُوًّا﴾</span> <span class="ref">[النمل: 14]</span></blockquote>
+  <p>القرآن معجز وهم أهل اللغة، ويصدّقون تمامًا أنه لا يكذب، حتى الأعداء:</p>
+  <div class="box story"><span class="tag"><span class="sem-name">أُبيّ بن خلف</span></span><div>كان <span class="sem-name">أُبيّ بن خلف</span> يلقى <span class="sem-name sem-sahabi">النبي ﷺ</span> فيقول: إني سأقتلك، فيقول ﷺ: «<strong>بل أنا أقتلك إن شاء الله</strong>». ثم خرج أُبيّ يوم أحد فأصابه ﷺ بخدش خفيف، فرجع يصرخ إلى قومه أنه سيموت، فقالوا: هوّن عليك؛ فقال: «إنه قال لي بمكة: أنا أقتلك، <strong>فوالله لو بصق <span class="sem-name sem-sahabi">علي</span>ّ لقتلني</strong>». أين كان عقلك يا أُبيّ؟</div></div>
+  <div class="box addb"><span class="tag">إضافة تحريرية</span><div>قال الشيخ: بسهم في كتفه. والذي في كتب السيرة أن <span class="sem-name sem-sahabi">النبي ﷺ</span> أخذ <strong>حربة</strong> فطعنه بها في عنقه فخدشه خدشًا غير كبير، فمات في طريق عودته إلى مكة.</div></div>
+  <p>فأهل مكة كانوا يوقنون أن ما جاء به هو الحق؛ فلماذا كذّبوه؟ موانع كثيرة، قد يجتمع في الواحد منها واحد أو اثنان أو ثلاثة:</p>
+  <div class="struct-cap">ثمانية موانع — «سنن في الفطرة النفسية للبشر، نعرفها عشان نعرف نقاومها»</div>
 
-  <div class="story-box">
-    <h4>قصة النداء كما رواها ابن عباس (في صحيح البخاري)</h4>
-    <p>لما اجتمع الناس، قال صلى الله عليه وسلم: "أرأيتكم لو أخبرتكم أن خيلًا بالوادي تريد أن تُغير عليكم، أكنتم مصدّقيّ؟" — وهذا أمر خطير يحتاج تثبتًا، ومع ذلك قالوا: "نعم، ما جرّبنا عليك إلا صدقًا". فقال صلى الله عليه وسلم: "فإني نذير لكم بين يدي عذاب شديد".</p>
+  <h3 id="t-man-taqalid">١· التقاليد — ٢· الجبن</h3>
+  <p>كما سبق في <span class="sem-name sem-sahabi">أبي طالب</span> و<span class="sem-name">أبي لهب</span>.</p>
+
+  <h3 id="t-man-qabaliyya">٣· القبلية</h3>
+  <p>قال <span class="sem-name">أبو جهل</span> من بني مخزوم: «<strong>تنازعنا نحن وبنو عبد مناف الشرف: أطعموا فأطعمنا، وحملوا فحملنا، وأعطوا فأعطينا، حتى إذا تحاذينا على الركب وكنا كفرسي رهان قالوا: منا نبي يأتيه الوحي من السماء! فمتى ندرك هذه؟ والله لا نؤمن به أبدًا ولا نصدقه</strong>».</p>
+  <div class="argument">
+    <div class="ar"><div class="al">الدولة العثمانية</div><div class="av">دخل اليهود والإنجليز لإسقاطها من التفرقة بين المسلمين: <strong>عرب وأتراك</strong>.</div></div>
+    <div class="ar"><div class="al">الجزائر</div><div class="av">دخل الفرنسيون من التفرقة: <strong>عرب وبربر</strong>.</div></div>
+    <div class="ar"><div class="al">المدينة</div><div class="av">دخل <span class="sem-name">شاس بن قيس</span> اليهودي للتفرقة بين الأنصار: <strong>أوس وخزرج</strong>.</div></div>
   </div>
+  <p>التعصب لقبيلة أو قومية أو عرق <strong>من شيم الجاهلية</strong>، وأعداء الأمة يستغلون هذا المدخل منذ القديم إلى اليوم.</p>
 
-  <div class="key-point">
-    <strong>إقامة الحجة:</strong> النبي صلى الله عليه وسلم استخدم هذا الأسلوب لإقامة الحجة على قومه بأنفسهم — سألهم أولًا: أكنتم مصدّقيّ؟ فاعترفوا بصدقه المطلق في كل شؤون الحياة. فكان من المنطقي أن يُصدّقوه في إنذاره بالعذاب أيضًا، ما داموا يثقون في صدقه ثقة تامة.
+  <h3 id="t-man-kibr">٤· الكبر</h3>
+  <blockquote class="q"><span class="sem-aya">﴿وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ﴾</span> <span class="ref">[البقرة: 34] — الكبر يقود إلى الكفر.</span></blockquote>
+  <p>وعرّفه ﷺ: «<strong>الكبر بطر الحق وغمط الناس</strong>» — بطر الحق: تعرف الحق ثم تنكره، وغمط الناس: احتقارهم. ومنه كلام <span class="sem-name">الوليد بن المغيرة</span> الذي حكاه القرآن:</p>
+  <blockquote class="q"><span class="sem-aya">﴿وَقَالُوا لَوْلَا نُزِّلَ هَٰذَا الْقُرْآنُ عَلَىٰ رَجُلٍ مِّنَ الْقَرْيَتَيْنِ عَظِيمٍ﴾</span> <span class="ref">[الزخرف: 31] — القريتان مكة والطائف: يقصدون <span class="sem-name">الوليد بن المغيرة</span> في مكة و<span class="sem-name">عروة بن مسعود الثقفي</span> في الطائف.</span></blockquote>
+  <p>يقيسون العظمة بكثرة الأموال لا بقيم الأخلاق والدين، و<span class="sem-name sem-sahabi">الرسول ﷺ</span> أعظم الخلق. ومن اتصف بالكبر يستحيل أن يتبع الحق، والله بنفسه يصرفه:</p>
+  <blockquote class="q"><span class="sem-aya">﴿سَأَصْرِفُ عَنْ آيَاتِيَ الَّذِينَ يَتَكَبَّرُونَ فِي الْأَرْضِ بِغَيْرِ الْحَقِّ وَإِن يَرَوْا كُلَّ آيَةٍ لَّا يُؤْمِنُوا بِهَا وَإِن يَرَوْا سَبِيلَ الرُّشْدِ لَا يَتَّخِذُوهُ سَبِيلًا وَإِن يَرَوْا سَبِيلَ الْغَيِّ يَتَّخِذُوهُ سَبِيلًا﴾</span> <span class="ref">[الأعراف: 146]</span></blockquote>
+
+  <h3 id="t-man-hukm">٥· الخوف على السيادة — ٦· الخوف على المال</h3>
+  <div class="argument">
+    <div class="ar"><div class="al">السيادة</div><div class="av"><span class="sem-name sem-sahabi">الرسول ﷺ</span> يريد تحكيم الله في أمور العباد، وسيسحب البساط من تحت أقدام الزعماء كـ<span class="sem-name sem-sahabi">أبي سفيان</span> وغيره؛ <strong>الخوف على الحكم معوّق ضخم</strong> عن الدعوات الصالحة.</div></div>
+    <div class="ar"><div class="al">المال</div><div class="av">مكة بلد آمن ومحطّ أنظار العرب والتجارة فيها على أشدها؛ لو حارب العرب محمدًا ﷺ صار البلد بلد فتن، وقد يرفض المشركون القدوم إليها بعد إسلامها، بل قد يحاصرونها اقتصاديًّا — <strong>وقد حدث</strong> بعد سنوات حين أسلم <span class="sem-name sem-sahabi">ثمامة بن أثال</span> فمنع الطعام عن مكة فتأذت أذى شديدًا.</div></div>
   </div>
+  <div class="box addb"><span class="tag">إضافة تحريرية</span><div>وصفه الشيخ بأنه «ملك اليمامة»، والمعروف أن ثمامة كان <strong>سيد أهل اليمامة</strong> من بني حنيفة.</div></div>
 
-  <p>بعد هذا النداء نزلت سورة المسد في أبي لهب، لأنه كان أشد الحاضرين رفضًا وعداءً، فقال: "تبًّا لك، ألهذا جمعتنا؟!"</p>
+  <h3 id="t-man-shahawat">٧· الخوف على الشهوات</h3>
+  <p>الإسلام دعوة إصلاحية إلى الفضيلة ومكارم الأخلاق، وأهل الباطل لا يريدون قيودًا؛ الدعوات التي تمنع الزنا والإباحية والظلم لا بد أن تُحارَب، و<strong>على قدر انغماس الرجل في شهواته يكون حربه للإسلام</strong>.</p>
 
-  <div class="quote-block">
-    "تبّت يدا أبي لهب وتبّ، ما أغنى عنه ماله وما كسب، سيصلى نارًا ذات لهب، وامرأته حمّالة الحطب، في جيدها حبل من مسد"
-    <span class="ref">— سورة المسد</span>
+  <h3 id="t-man-ghaba">٨· الغباء وانغلاق الفكر</h3>
+  <div class="argument">
+    <div class="ar"><div class="al">في التوحيد</div><div class="av">اعتادوا تعدد الآلهة فقالوا: <span class="sem-aya">﴿أَجَعَلَ الْآلِهَةَ إِلَٰهًا وَاحِدًا ۖ إِنَّ هَٰذَا لَشَيْءٌ عُجَابٌ﴾</span> [ص: 5]، والقضية عقلية بحتة: <span class="sem-aya">﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾</span> [الأنبياء: 22]، <span class="sem-aya">﴿إِذًا لَّذَهَبَ كُلُّ إِلَٰهٍ بِمَا خَلَقَ وَلَعَلَا بَعْضُهُمْ عَلَىٰ بَعْضٍ﴾</span> [المؤمنون: 91]. ويناقضون أنفسهم: <span class="sem-aya">﴿قُل لِّمَنِ الْأَرْضُ وَمَن فِيهَا… سَيَقُولُونَ لِلَّهِ﴾</span> [المؤمنون: 84–89]؛ فإن كان الله متصرفًا في كل شيء كما تعترفون، فلماذا تحكّمون غيره؟</div></div>
+    <div class="ar"><div class="al">في الرسول البشر</div><div class="av">أرادوا ملكًا: <span class="sem-aya">﴿وَمَا مَنَعَ النَّاسَ أَن يُؤْمِنُوا إِذْ جَاءَهُمُ الْهُدَىٰ إِلَّا أَن قَالُوا أَبَعَثَ اللَّهُ بَشَرًا رَّسُولًا﴾</span> [الإسراء: 94]، فردّ الله: <span class="sem-aya">﴿قُل لَّوْ كَانَ فِي الْأَرْضِ مَلَائِكَةٌ يَمْشُونَ مُطْمَئِنِّينَ لَنَزَّلْنَا عَلَيْهِم مِّنَ السَّمَاءِ مَلَكًا رَّسُولًا﴾</span> [الإسراء: 95]. لو نزل ملك كيف تقلّده؟ ستقول في كل طاعة: هو ملك وأنا بشر. ولو جاء ملك في صورة بشر لالتبس الأمر: <span class="sem-aya">﴿وَلَوْ جَعَلْنَاهُ مَلَكًا لَّجَعَلْنَاهُ رَجُلًا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ﴾</span> [الأنعام: 9]؛ وقضت حكمة الله أن الملك إذا نزل على قوم كذّبوا نزل بالهلاك: <span class="sem-aya">﴿وَلَوْ أَنزَلْنَا مَلَكًا لَّقُضِيَ الْأَمْرُ ثُمَّ لَا يُنظَرُونَ﴾</span> [الأنعام: 8].</div></div>
+    <div class="ar"><div class="al">في البعث</div><div class="av">يقيسون بمقاييسهم المحدودة: <span class="sem-aya">﴿وَأَقْسَمُوا بِاللَّهِ جَهْدَ أَيْمَانِهِمْ ۙ لَا يَبْعَثُ اللَّهُ مَن يَمُوتُ ۚ بَلَىٰ وَعْدًا عَلَيْهِ حَقًّا﴾</span> [النحل: 38].</div></div>
+    <div class="ar"><div class="al">في القرآن</div><div class="av">اعترضوا على القرآن نفسه وهم أعلم أهل الأرض بالعربية: قالوا شعر، وسحر، وكهانة؛ <span class="sem-aya">﴿فَإِنَّهَا لَا تَعْمَى الْأَبْصَارُ وَلَٰكِن تَعْمَى الْقُلُوبُ الَّتِي فِي الصُّدُورِ﴾</span> [الحج: 46].</div></div>
   </div>
+  <div class="box story"><span class="tag">العظم الرميم</span><div>جاء <span class="sem-name">العاص بن وائل</span> — وفي رواية <span class="sem-name">أُبيّ بن خلف</span> — وفي يده عظم رميم يفتّته ويذروه في الهواء: يا محمد، أتزعم أن الله يبعث هذا؟ فقال ﷺ: «<strong>نعم، يميتك الله ثم يبعثك ثم يحشرك إلى النار</strong>»، ونزلت آيات تخاطب العقول.</div></div>
+  <div class="struct-cap">أدلة البعث في خواتيم سورة يس</div>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div><strong>بدء الخلق</strong>: <span class="sem-aya">﴿قُلْ يُحْيِيهَا الَّذِي أَنشَأَهَا أَوَّلَ مَرَّةٍ ۖ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ﴾</span> [يس: 79].</div></div>
+    <div class="ns"><b>٢</b><div><strong>المتناقضات</strong>: <span class="sem-aya">﴿الَّذِي جَعَلَ لَكُم مِّنَ الشَّجَرِ الْأَخْضَرِ نَارًا﴾</span> [يس: 80] — نار من شجر مليء بالماء.</div></div>
+    <div class="ns"><b>٣</b><div><strong>الأكبر أولى</strong>: <span class="sem-aya">﴿أَوَلَيْسَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ بِقَادِرٍ عَلَىٰ أَن يَخْلُقَ مِثْلَهُم ۚ بَلَىٰ﴾</span> [يس: 81]، و<span class="sem-aya">﴿لَخَلْقُ السَّمَاوَاتِ وَالْأَرْضِ أَكْبَرُ مِنْ خَلْقِ النَّاسِ﴾</span> [غافر: 57].</div></div>
+    <div class="ns"><b>٤</b><div><strong>الخلاصة</strong>: <span class="sem-aya">﴿إِنَّمَا أَمْرُهُ إِذَا أَرَادَ شَيْئًا أَن يَقُولَ لَهُ كُن فَيَكُونُ﴾</span> [يس: 82].</div></div>
+  </div>
+  <div class="qz" data-section="s5"></div>
+  <div class="sum"><div class="st">خلاصة القسم الخامس</div><ul>
+    <li>أهل مكة استيقنوا الحق وجحدوه؛ حتى <span class="sem-name">أُبيّ بن خلف</span> صدّق «بل أنا أقتلك».</li>
+    <li>الموانع: التقاليد، والجبن، والقبلية، والكبر، والخوف على السيادة، والمال، والشهوات، والغباء.</li>
+    <li>القبلية مدخل الأعداء قديمًا وحديثًا: عرب وأتراك، عرب وبربر، أوس وخزرج.</li>
+    <li>الكبر بطر الحق وغمط الناس، ومن تكبر صرفه الله عن آياته.</li>
+    <li>انغلقت عقولهم في التوحيد والرسول البشر والبعث والقرآن، وأدلة القرآن عقلية.</li>
+  </ul></div>
 </section>
 
-<section id="sec6">
-  <h2><span class="icon">🌅</span> الأمر الإلهي: فاصدع بما تؤمر</h2>
-  <p>بعد إنذار الأقارب ثم قريش، جاء الأمر الإلهي بالإعلان العام لكل الناس، في تدرج واضح ومقصود: الأقارب → قريش → كل الناس.</p>
-
-  <div class="evidence-block">
-    قال الله عز وجل: "فاصدع بما تؤمر وأعرض عن المشركين"
-    <span class="ref">— سورة الحجر</span>
-  </div>
-
-  <div class="definition-box">
-    <strong>معنى "فاصدع بما تؤمر":</strong> أي أعلن الدعوة صراحة وجهارًا لكل الناس، دون خوف أو مواربة.
-    <br><strong>معنى "وأعرض عن المشركين":</strong> أي لا تقاتلهم ولا تردّ عليهم بالعنف، حتى لو حدث تعذيب أو قتل — وهذا أمر يتضمن ضمنيًا أن المشركين سيحاولون قدر استطاعتهم إيقاف هذه الدعوة.
-  </div>
-
-  <div class="warning-box">
-    <strong>نتيجة الإعلان العام:</strong> حدث انفجار غضب واستنكار ورفض للدعوة في مكة — اجتماعات ومخططات ومكائد ومؤامرات. المسلمون في مكة، باستثناء الرسول صلى الله عليه وسلم، لم يعلنوا إسلامهم، ولم يدافع عن النبي أحد من البشر علنًا سوى أبي طالب رغم كفره.
-  </div>
-
-  <div class="key-point">
-    <strong>حكمة نبوية:</strong> الرسول صلى الله عليه وسلم قَبِل دفاع أبي طالب رغم كفره، لأنه رجل واقعي يقدّر خطورة الموقف. لم يقل "هذا كافر لا يجوز أن أستعين به"، لكنه في الوقت نفسه لم يتنازل عن كلمة واحدة من الدين، ولم يمارسه شرطًا مقابل الحماية.
-  </div>
+<!-- ==================== 6. سنة الحرب ==================== -->
+<section class="part p6" id="s6">
+  <div class="sec-head"><div class="num">٦</div><div><small>القسم السادس — القانون</small><h2>الدعوات الصحيحة لا بد أن تُحارب</h2></div></div>
+  <p>هذه الموانع وغيرها حجزت الناس عن الإسلام، وبدؤوا يخططون للكيد له: سنة ماضية إلى يوم القيامة.</p>
+  <blockquote class="q"><span class="sem-aya">﴿وَدُّوا لَوْ تَكْفُرُونَ كَمَا كَفَرُوا فَتَكُونُونَ سَوَاءً﴾</span> <span class="ref">[النساء: 89]</span></blockquote>
+  <div class="box key"><span class="tag">احفظوا هذا القانون</span><div><strong>الدعوات الصحيحة لا بد أن تُحارب</strong>، ولا بد أن يجتمع عليها أهل الباطل. قد تُؤجَّل المعركة، وقد تأخذ صورًا مختلفة، <strong>لكن لا بد لها من الحدوث</strong>.</div></div>
+  <p>وسلك الكفار السبيل نفسه الذي سلكه من قبلهم ومن بعدهم، <strong>بخطوات متدرجة تتكرر في كل زمان</strong> مع اختلافات طفيفة:</p>
+  <blockquote class="q"><span class="sem-aya">﴿أَتَوَاصَوْا بِهِ ۚ بَلْ هُمْ قَوْمٌ طَاغُونَ﴾</span> <span class="ref">[الذاريات: 53]</span></blockquote>
+  <p>والمرحلة الأولى من صدّ الدعوة كانت <strong>المحاولات السلمية</strong>: تحييد الأنصار، ثم الإعلام بمحاوره الثلاثة.</p>
+  <div class="qz" data-section="s6"></div>
+  <div class="sum"><div class="st">خلاصة القسم السادس</div><ul>
+    <li>الحرب بين الحق والباطل سنة ماضية: <span class="sem-aya">﴿وَدُّوا لَوْ تَكْفُرُونَ﴾</span>.</li>
+    <li>القانون: الدعوات الصحيحة لا بد أن تُحارب، وقد تُؤجل المعركة أو تتغير صورتها.</li>
+    <li>أساليب الصدّ واحدة في كل زمان: <span class="sem-aya">﴿أَتَوَاصَوْا بِهِ﴾</span>؛ وأولها المحاولات السلمية.</li>
+  </ul></div>
 </section>
 
-<section id="sec7">
-  <h2><span class="icon">❓</span> لماذا لم يؤمن أهل مكة؟ (موانع الإيمان)</h2>
-  <p>يؤكد الشارح أن أهل مكة لم يكونوا غير مقتنعين بصدق الرسالة أو عاجزين عن فهمها — فالقرآن كلام معجز وهم أهل اللغة العربية الأعلم بها في زمانهم. حتى أعداء النبي كانوا يقرّون بصدقه (كموقف أُبيّ بن خلف الذي هدد بقتل النبي، فلما جُرح صرخ وهو يعلم أن تهديد النبي صلى الله عليه وسلم صادق لا محالة). فالمشكلة لم تكن في العقل، بل في موانع نفسية واجتماعية متعددة:</p>
-
-  <div class="flow-card"><div class="num">١</div><div><strong>التقاليد وتقديس الموروث:</strong> كما في موقف أبي طالب، عجز البعض عن ترك دين الآباء والأجداد رغم علمهم بصحة الحق.</div></div>
-  <div class="flow-card"><div class="num">٢</div><div><strong>التعصب القبلي/العرقي:</strong> كموقف أبي جهل الذي كان يتنافس مع بني عبد مناف على الشرف، فلما جاء منهم نبي رفض أن يقبل هذا التفوق ورفض الإيمان عنادًا، رغم إقراره بأن ذلك لا يُدرَك بالمنافسة.</div></div>
-  <div class="flow-card"><div class="num">٣</div><div><strong>الخوف على السيادة والحكم:</strong> النبي يريد تحكيم شرع الله، وهذا يسحب البساط من تحت أقدام زعماء القبائل المتحكمين.</div></div>
-  <div class="flow-card"><div class="num">٤</div><div><strong>الخوف على المصالح المادية والتجارية:</strong> مكة كانت بلد أمن ومحطة تجارية كبرى، وكان بعضهم يخشى أن يتحول البلد الآمن إلى بلد فتن وحروب لو دخل الصراع الديني، فتتضرر التجارة.</div></div>
-  <div class="flow-card"><div class="num">٥</div><div><strong>الخوف على الشهوات والملذات:</strong> الإسلام دعوة إصلاحية تدعو للفضيلة وتحرّم الزنا والفساد، وعلى قدر انغماس الرجل في شهواته كانت حربه للدعوة.</div></div>
-  <div class="flow-card"><div class="num">٦</div><div><strong>عدم استيعاب فكرة التوحيد المطلق:</strong> "أجعل الآلهة إلهًا واحدًا؟ إن هذا لشيء عجاب" — استغربوا عقليًا فكرة إله واحد رغم أن الأدلة العقلية (كالتي في سورة الأنبياء: "لو كان فيهما آلهة إلا الله لفسدتا") كانت واضحة.</div></div>
-  <div class="flow-card"><div class="num">٧</div><div><strong>عدم استيعاب فكرة الرسول البشري:</strong> "ما منع الناس أن يؤمنوا... إلا أن قالوا أبعث الله بشرًا رسولًا؟" — كانوا يتوقعون ملَكًا، ولم يدركوا أن الرسول البشري هو القدوة الممكن الاقتداء بها.</div></div>
-  <div class="flow-card"><div class="num">٨</div><div><strong>عدم استيعاب فكرة البعث بعد الموت:</strong> كموقف العاص بن وائل الذي جاء بعظم رميم يفتته أمام النبي ساخرًا من فكرة الإحياء بعد الموت.</div></div>
-
-  <div class="evidence-block">
-    "أولم ير الإنسان أنا خلقناه من نطفة فإذا هو خصيم مبين؟ وضرب لنا مثلًا ونسي خلقه، قال من يحيي العظام وهي رميم؟ قل يحييها الذي أنشأها أول مرة، وهو بكل خلق عليم"
-    <span class="ref">— سورة يس، أدلة عقلية على البعث</span>
+<!-- ==================== 7. تحييد أبي طالب ==================== -->
+<section class="part p7" id="s7">
+  <div class="sec-head"><div class="num">٧</div><div><small>القسم السابع — المحاولة الأولى</small><h2>تحييد الناصر: «ترون هذه الشمس؟»</h2></div></div>
+  <p>لا يعلن نصرة <span class="sem-name sem-sahabi">رسول الله ﷺ</span> إلا <span class="sem-name sem-sahabi">أبو طالب</span>، فذهبوا إليه: «إن ابن أخيك هذا قد آذانا في نادينا ومسجدنا، فانهَهُ عنا». <strong>تأثر <span class="sem-name sem-sahabi">أبو طالب</span></strong> ولو لدرجة، فقال للنبي ﷺ: إن بني عمك هؤلاء زعموا أنك تؤذيهم في ناديهم ومسجدهم، فانتهِ عن أذاهم.</p>
+  <blockquote class="q">فرفع <span class="sem-name sem-sahabi">رسول الله ﷺ</span> بصره إلى السماء فقال: «<strong>ترون هذه الشمس؟</strong>» قالوا: نعم. قال: «<strong>فما أنا بأقدر على أن أدع ذلك منكم على أن تُشعلوا منها شعلة</strong>». فقال <span class="sem-name sem-sahabi">أبو طالب</span>: «<strong>والله ما كذب ابن أخي قط، فارجعوا راشدين</strong>».</blockquote>
+  <div class="box addb"><span class="tag">إضافة تحريرية</span><div>هذه الرواية (الشمس والشعلة) حسّنها بعض أهل الحديث، وهي غير الرواية المشهورة «لو وضعوا الشمس في يميني والقمر في يساري…» التي في إسنادها ضعف.</div></div>
+  <p>تغيّر <span class="sem-name sem-sahabi">أبو طالب</span> <strong>مئة درجة</strong>: كان قبل قليل متأثرًا بكلام قريش يريد أن يوقفه، فلما رأى ثباته ردّ القوم.</p>
+  <div class="argument">
+    <div class="ar"><div class="al">أثرها في الأتباع</div><div class="av"><strong>صلابة الداعية</strong> وثقته في الله وتعظيمه للأمانة تنتقل انتقالًا طبيعيًّا إلى أتباعه وأحبابه، بل انتقلت إلى <span class="sem-name sem-sahabi">أبي طالب</span> وهو كافر لا يرجو جنة ولا يخاف نارًا؛ فكيف بالمؤمنين؟</div></div>
+    <div class="ar"><div class="al">أثرها في الأعداء</div><div class="av">العدو المدجج بالسلاح صاحب السلطان إذا رأى داعية صلبًا <strong>يتزلزل كيانه ويتضاءل</strong>. كلما رأيت العدو يكثر من الحراسة والجيوش والتحصينات <strong>فاعلم أنه يخاف منك أكثر مما تخاف منه</strong>، فلا تهتز.</div></div>
   </div>
+  <div class="qz" data-section="s7"></div>
+  <div class="sum"><div class="st">خلاصة القسم السابع</div><ul>
+    <li>أول محاولة سلمية: تحييد الناصر الوحيد <span class="sem-name sem-sahabi">أبي طالب</span>، فتأثر وطلب من <span class="sem-name sem-sahabi">النبي ﷺ</span> الكف.</li>
+    <li>«ترون هذه الشمس؟… فما أنا بأقدر على أن أدع ذلك منكم على أن تشعلوا منها شعلة».</li>
+    <li>فقال <span class="sem-name sem-sahabi">أبو طالب</span>: «والله ما كذب ابن أخي قط، فارجعوا راشدين».</li>
+    <li>صلابة الداعية تنتقل إلى أتباعه، وتزلزل عدوه.</li>
+  </ul></div>
 </section>
 
-<section id="sec8">
-  <h2><span class="icon">🎯</span> خطة الوليد بن المغيرة الإعلامية</h2>
-  <p>بعد فشل الوسائل الأولى في إيقاف المد الإسلامي، لجأت قريش إلى حرب إعلامية منظمة بقيادة الوليد بن المغيرة، بالتحالف مع قبائل مختلفة (منهم من كان بينه وبين بني هاشم عداوة قديمة كبني مخزوم). عُقد مؤتمر لمعظم فصائل مكة، وطلب الوليد أن يتفقوا على قول واحد حتى لا يُكذّب بعضهم بعضًا أمام وفود العرب القادمة للحج.</p>
-
-  <div class="story-box">
-    <h4>قصة المؤتمر: كيف اختاروا وصف "ساحر"؟</h4>
-    <p>طلب الوليد من الحاضرين أن يقترحوا وصفًا للنبي صلى الله عليه وسلم، فاقترحوا "كاهن"، فرفض الوليد قائلًا: "ما هو بكاهن، وقد رأيت الكهانة، فما هو بزمزمته ولا سجعه". فاقترحوا "مجنون"، فرفض: "ما هو بمجنون، لقد رأينا الجنون وعرفناه، فما هو بخنقه ولا تخالجه". فاقترحوا "شاعر"، فرفض: "ما هو بشاعر، قد عرفنا الشعر كله برجزه وقريضه، فما هو بالشعر". فاقترحوا "ساحر"، فرفض أيضًا في البداية: "ما هو بساحر، لقد رأينا السحّار وسحرهم، فما هو بنفثه ولا عقده".</p>
-    <p>ثم قال الوليد معترفًا: "والله إن لقوله لحلاوة، وإن أصله لعَذق، وإن فرعه لجَناة، وما أنتم بقائلين من هذا شيئًا إلا عُرف أنه باطل". ومع ذلك، اختار أن يقول: "وإن أقرب القول أن تقولوا ساحر، جاء بقول هو سحر، يفرّق به بين المرء وأبيه، وبين المرء وأخيه، وبين المرء وزوجه، وبين المرء وعشيرته" — وهو يعلم تمامًا أن هذا ليس صحيحًا، لكنها أقرب كذبة يمكن أن تنطلي على الناس.</p>
+<!-- ==================== 8. تشويه الداعية ==================== -->
+<section class="part p8" id="s8">
+  <div class="sec-head"><div class="num">٨</div><div><small>القسم الثامن — الإعلام (١)</small><h2>تشويه صورة الداعية: مؤتمر الوليد</h2></div></div>
+  <p>المحاولة السلمية الثانية — متكررة على مر الزمان والمكان — <strong>الإعلام</strong>، في ثلاثة محاور. أولها: <strong>تشويه صورة الداعية</strong>؛ حرب إعلامية بقيادة <span class="sem-name">الوليد بن المغيرة</span> و<span class="sem-name">أبي لهب</span> وغيرهما — تحالف قبائل مختلفة: <span class="sem-name">أبو لهب</span> من بني هاشم، والوليد من بني مخزوم على عداوتهما، يجتمعان الآن في خطة واحدة. فعقدوا <strong>مؤتمرًا</strong> ضمّ معظم الفصائل المكية.</p>
+  <p>قال الوليد: «يا معشر قريش، إنه قد حضر الموسم، وإن وفود العرب ستقدم عليكم وقد سمعوا بأمر صاحبكم هذا، <strong>فأجمعوا فيه رأيًا واحدًا ولا تختلفوا</strong> فيكذّب بعضكم بعضًا». يحارب الإسلام بذكاء: قول واحد مقنع. قالوا: فقل أنت. قال: بل أنتم قولوا أسمع.</p>
+  <div class="cmp">
+    <div class="cmp-row"><div class="cmp-h">اقتراحهم</div><div class="cmp-h">رد الوليد</div></div>
+    <div class="cmp-row"><div class="cmp-c">كاهن</div><div class="cmp-c">ما هو بكاهن؛ لقد رأينا الكهان، فما هو بزمزمة الكاهن ولا سجعه.</div></div>
+    <div class="cmp-row"><div class="cmp-c">مجنون</div><div class="cmp-c">ما هو بمجنون؛ لقد رأينا الجنون وعرفناه، فما هو بخنقه ولا تخالجه ولا وسوسته.</div></div>
+    <div class="cmp-row"><div class="cmp-c">شاعر</div><div class="cmp-c">ما هو بشاعر؛ عرفنا الشعر كله: رجزه وقريضه ومقبوضه ومبسوطه.</div></div>
+    <div class="cmp-row"><div class="cmp-c">ساحر</div><div class="cmp-c">ما هو بساحر؛ رأينا السحّار وسحرهم، فما هو بنفثه ولا عقده.</div></div>
   </div>
-
-  <div class="key-point">
-    نزل في الوليد بن المغيرة قول الله تعالى يصف حاله النفسية المضطربة بعد أن فكّر وقدّر طويلًا ثم اختار الكذب رغم علمه بالحق: "إنه فكّر وقدّر، فقُتِل كيف قدّر، ثم قُتِل كيف قدّر، ثم نظر، ثم عبس وبسر، ثم أدبر واستكبر، فقال إن هذا إلا سحر يُؤثر، إن هذا إلا قول البشر، سأُصليه سقر" — سورة المدثر.
-  </div>
-
-  <h3>محاور الحرب الإعلامية الثلاثة</h3>
-  <table class="comparison-table">
-    <tr><th>المحور</th><th>الوصف</th><th>أمثلة</th></tr>
-    <tr><td>تشويه صورة الداعية</td><td>الطعن في شخص النبي صلى الله عليه وسلم نفسه</td><td>وصفه بالساحر، الكاهن، المجنون، الشاعر</td></tr>
-    <tr><td>تشويه الدعوة ذاتها</td><td>الطعن في مضمون الرسالة والإسلام كفكرة</td><td>"إن هذا إلا إفك افتراه"، "أساطير الأولين اكتتبها"</td></tr>
-    <tr><td>الإلهاء بالباطل</td><td>شغل الناس بملهيات بديلة تصرفهم عن التفكر في الدعوة</td><td>قصة النضر بن الحارث الذي استورد قصص الفرس وجلب المغنيات ليصرف الناس عن سماع القرآن</td></tr>
-  </table>
-
-  <div class="story-box">
-    <h4>قصة النضر بن الحارث: الإلهاء المنظم</h4>
-    <p>سافر النضر بن الحارث إلى الحيرة في العراق (أكثر من 1400 كيلومتر) وتعلّم أحاديث ملوك الفرس وأساطيرهم المليئة بالتشويق والإثارة، ثم عاد بها إلى مكة ليجلس بجانب مجالس النبي صلى الله عليه وسلم ويحدث الناس بها قائلًا: "والله ما محمد أحسن حديثًا مني". بل زاد على ذلك فاشترى مطربات وراقصات ليلهي بهنّ من يهمّ بالدخول في الإسلام.</p>
-  </div>
-
-  <div class="evidence-block">
-    "ومن الناس من يشتري لهو الحديث ليضلّ عن سبيل الله بغير علم، ويتخذها هزوًا، أولئك لهم عذاب مهين"
-    <span class="ref">— سورة لقمان، نزلت في النضر بن الحارث وأمثاله</span>
-  </div>
-
-  <div class="warning-box">
-    <strong>تحذير للمعاصرين:</strong> يربط الشارح بين خطة النضر بن الحارث القديمة وبين ما يحدث اليوم من إغراق البرامج الترفيهية والمسلسلات والأغاني في المواسم الدينية (كشهر رمضان) لصرف الناس عن التدين الجاد — وهو نفس الأسلوب، بأدوات العصر.
-  </div>
+  <p>«محتاسين»: ما تقولوا نبي أريح لكم! لكن انغلقت العقول. فقال الوليد: «<strong>والله إن لقوله لحلاوة، وإن أصله لعذق، وإن فرعه لجناة</strong>» — العذق النخلة، والجناة ما يُجنى من الثمر — «وما أنتم بقائلين من هذا شيئًا إلا عُرف أنه باطل، <strong>وإن أقرب القول أن تقولوا: ساحر جاء بقول هو سحر، يفرّق به بين المرء وأبيه، وبين المرء وأخيه، وبين المرء وزوجه، وبين المرء وعشيرته</strong>».</p>
+  <div class="box fixb"><span class="tag">نهج متكرر</span><div>عرف أنه يكذب، ومع ذلك شجّع الناس على الكذب ليحاربوا الدعوة: <strong>«أكبر كذبة ممكن تنطلي على الناس»</strong>.</div></div>
+  <blockquote class="q"><span class="sem-aya">﴿ذَرْنِي وَمَنْ خَلَقْتُ وَحِيدًا ۝ وَجَعَلْتُ لَهُ مَالًا مَّمْدُودًا ۝ وَبَنِينَ شُهُودًا ۝ وَمَهَّدتُّ لَهُ تَمْهِيدًا ۝ ثُمَّ يَطْمَعُ أَنْ أَزِيدَ ۝ كَلَّا ۖ إِنَّهُ كَانَ لِآيَاتِنَا عَنِيدًا ۝ سَأُرْهِقُهُ صَعُودًا ۝ إِنَّهُ فَكَّرَ وَقَدَّرَ ۝ فَقُتِلَ كَيْفَ قَدَّرَ ۝ ثُمَّ قُتِلَ كَيْفَ قَدَّرَ ۝ ثُمَّ نَظَرَ ۝ ثُمَّ عَبَسَ وَبَسَرَ ۝ ثُمَّ أَدْبَرَ وَاسْتَكْبَرَ ۝ فَقَالَ إِنْ هَٰذَا إِلَّا سِحْرٌ يُؤْثَرُ ۝ إِنْ هَٰذَا إِلَّا قَوْلُ الْبَشَرِ ۝ سَأُصْلِيهِ سَقَرَ﴾</span> <span class="ref">[المدثر: 11–26]</span></blockquote>
+  <p>تصوير لـ<strong>صراع نفسي داخلي عنيف بين علمه بالحق وإنكاره له</strong>؛ وهكذا نفسية الكافر المضطربة.</p>
+  <div class="box key"><span class="tag">رسالة لكل الدعاة</span><div>مع كل هذا الإعداد والمؤتمر الضخم لم يوفَّقوا، لأن الله بنفسه يحاربهم. كانت الإمكانيات الإعلامية ل<span class="sem-name sem-sahabi">رسول الله ﷺ</span> أقل بكثير، ومع ذلك وصل إلى الناس <strong>لأنه يقول الحق</strong>. <strong>لا يحبطنّك سطوة إعلام المحاربين لدعوة الله</strong>: <span class="sem-aya">﴿وَلَا يَحْسَبَنَّ الَّذِينَ كَفَرُوا سَبَقُوا ۚ إِنَّهُمْ لَا يُعْجِزُونَ﴾</span> [الأنفال: 59].</div></div>
+  <div class="qz" data-section="s8"></div>
+  <div class="sum"><div class="st">خلاصة القسم الثامن</div><ul>
+    <li>المحور الأول للإعلام: تشويه صورة الداعية، بتحالف <span class="sem-name">أبي لهب</span> والوليد رغم عداوة قبيلتيهما.</li>
+    <li>عقد الوليد مؤتمرًا قبل الموسم ليجمعوا على قول واحد مقنع.</li>
+    <li>ردّ الكاهن والمجنون والشاعر والساحر، ثم قال: «إن لقوله لحلاوة»، واختار «ساحر يفرّق بين المرء وأبيه» وهو يعلم كذبه.</li>
+    <li>نزلت <span class="sem-aya">﴿ذَرْنِي وَمَنْ خَلَقْتُ وَحِيدًا﴾</span> تصوّر صراعه النفسي.</li>
+    <li>إعلام الباطل لا يهزم الحق؛ فلا يحبطنّك.</li>
+  </ul></div>
 </section>
 
-<section id="sec9">
-  <h2><span class="icon">🗝️</span> خلاصة الدرس</h2>
-  <div class="action-card">
-    <strong>الدروس المستفادة من هذا الدرس:</strong>
-    <ul style="margin-right:20px;margin-top:10px;">
-      <li>التدرج في الدعوة (الأقارب ← القبيلة ← الناس عامة) منهج نبوي حكيم يُطبَّق في أي عمل دعوي أو إصلاحي.</li>
-      <li>الحكمة في عدم الدخول بجدل مع كل معترض في كل موقف، خاصة في الأجواء المشحونة.</li>
-      <li>موانع الإيمان (تقاليد، تعصب، مصالح، شهوات) موجودة في كل عصر، ومعرفتها تساعد الداعية على فهم من يدعوه.</li>
-      <li>أساليب محاربة الدعوات الإصلاحية (تشويه الداعية، تشويه الفكرة، الإلهاء بالملهيات) متكررة عبر التاريخ ولم تتغير جوهريًا.</li>
-    </ul>
+<!-- ==================== 9. تشويه الدعوة ==================== -->
+<section class="part p9" id="s9">
+  <div class="sec-head"><div class="num">٩</div><div><small>القسم التاسع — الإعلام (٢)</small><h2>تشويه الدعوة ذاتها</h2></div></div>
+  <p>المحور الثاني: <strong>الطعن في أصل الإسلام</strong>، فحتى لو لم يعترض الناس على شخص الداعية فليعترضوا على كلامه:</p>
+  <div class="argument">
+    <div class="ar"><div class="al">في مصدر القرآن</div><div class="av"><span class="sem-aya">﴿إِنْ هَٰذَا إِلَّا إِفْكٌ افْتَرَاهُ وَأَعَانَهُ عَلَيْهِ قَوْمٌ آخَرُونَ﴾</span> [الفرقان: 4]، <span class="sem-aya">﴿وَقَالُوا أَسَاطِيرُ الْأَوَّلِينَ اكْتَتَبَهَا فَهِيَ تُمْلَىٰ عَلَيْهِ بُكْرَةً وَأَصِيلًا﴾</span> [الفرقان: 5] — مع علمهم أنه أمّي لا يقرأ، ولم يغادر مكة إلا قليلًا ولم يغادرها وحده. وادّعوا أن غلامًا نصرانيًّا يعلّمه: <span class="sem-aya">﴿لِّسَانُ الَّذِي يُلْحِدُونَ إِلَيْهِ أَعْجَمِيٌّ وَهَٰذَا لِسَانٌ عَرَبِيٌّ مُّبِينٌ﴾</span> [النحل: 103].</div></div>
+    <div class="ar"><div class="al">في التوحيد</div><div class="av"><span class="sem-aya">﴿أَجَعَلَ الْآلِهَةَ إِلَٰهًا وَاحِدًا ۖ إِنَّ هَٰذَا لَشَيْءٌ عُجَابٌ﴾</span> — صوت عالٍ للباطل يشتت أفكار العوام.</div></div>
+    <div class="ar"><div class="al">في البعث</div><div class="av"><span class="sem-aya">﴿هَلْ نَدُلُّكُمْ عَلَىٰ رَجُلٍ يُنَبِّئُكُمْ إِذَا مُزِّقْتُمْ كُلَّ مُمَزَّقٍ إِنَّكُمْ لَفِي خَلْقٍ جَدِيدٍ ۝ أَفْتَرَىٰ عَلَى اللَّهِ كَذِبًا أَم بِهِ جِنَّةٌ﴾</span> [سبأ: 7–8] — يتهمون بالكذب من كانوا يسمّونه الصادق الأمين.</div></div>
+    <div class="ar"><div class="al">في أخلاق الدين</div><div class="av">«دين يفرّق بين المرء وزوجه وأهله»، وما جاء دين يجمع الناس كالإسلام؛ لكنه يجمعهم على أساس واحد يستوي فيه أهل الأرض: <strong>العقيدة</strong> — وهذا ما تأباه قريش.</div></div>
   </div>
+  <div class="box key"><span class="tag">وفي زماننا</span><div>يتهمون الإسلام بالإرهاب، وما جاء دين يدعو إلى الرحمة مثله؛ وبالجمود الفكري، وما جاء دين يدعو إلى التفكر مثله؛ وبالتخلف العقلي، وما جاء دين يدعو إلى التعلم وعمارة الأرض مثله.</div></div>
+  <div class="qz" data-section="s9"></div>
+  <div class="sum"><div class="st">خلاصة القسم التاسع</div><ul>
+    <li>المحور الثاني: تشويه الدعوة نفسها.</li>
+    <li>طعنوا في مصدر القرآن (إفك، أساطير، غلام أعجمي) مع علمهم أنه أمّي.</li>
+    <li>وفي التوحيد والبعث، واتهموا الصادق الأمين بالكذب، وزعموا أن الدين يفرّق الأهل.</li>
+    <li>واليوم: الإرهاب والجمود والتخلف — والإسلام أبعد الأديان عنها.</li>
+  </ul></div>
+</section>
+
+<!-- ==================== 10. الإلهاء ==================== -->
+<section class="part p10" id="s10">
+  <div class="sec-head"><div class="num">١٠</div><div><small>القسم العاشر — الإعلام (٣)</small><h2>شغل الناس بالباطل: <span class="sem-name">النضر بن الحارث</span></h2></div></div>
+  <p>المحور الثالث <strong>غير مباشر لكنه مؤثر جدًّا</strong>: شغل الناس بالباطل. من الصعب على القلب المنشغل بالباطل، الغارق في اللهو والتفاهة، أن يلتفت إلى دعوة جادة. خطة قديمة: <strong>فنون من الملهيات</strong> لا يبقى معها للناس وقت ولا عقل ولا قلب لدراسة الدين.</p>
+  <p>تولّى هذا «الإعلام المضاد» <span class="sem-name">النضر بن الحارث</span>؛ لن يطعن مباشرة في الإسلام ولا في <span class="sem-name sem-sahabi">الرسول ﷺ</span>، بل يقدّم للناس ما يشغل يومهم وليلتهم.</p>
+  <div class="box story"><span class="tag">خطاب <span class="sem-name">النضر</span></span><div>«يا معشر قريش، والله لقد نزل بكم أمر ما أتيتم له بحيلة بعد؛ قد كان محمد فيكم غلامًا حدثًا أرضاكم فيكم وأصدقكم حديثًا وأعظمكم أمانة، حتى إذا رأيتم في صدغيه الشيب وجاءكم بما جاءكم به قلتم: ساحر! لا والله ما هو بساحر… وقلتم: كاهن… شاعر… مجنون! لا والله ما هو بذلك؛ <strong>يا معشر قريش، فانظروا في شأنكم، فإنه والله لقد نزل بكم أمر عظيم</strong>».</div></div>
+  <div class="box key"><span class="tag">المشكلة التي واجهها</span><div>الدعاة عادةً على صورة طيبة تفوق أهل الباطل: صدق وأمانة وأدب ومروءة وعلم وحسن منطق؛ فيصعب على الناس قبول الطعن في شخص الداعية، ويصعب قبول الطعن في رسالة توافق الفطرة. <strong>فكان الإلهاء عن الحق وسيلة الكفر</strong>.</div></div>
+  <div class="num-steps">
+    <div class="ns"><b>١</b><div>سافر إلى <strong>الحيرة في العراق</strong> — أكثر من 1400 كم — في «بعثة» يتعلم فنًّا جديدًا، باذلًا المال والوقت والجهد والفكر.</div></div>
+    <div class="ns"><b>٢</b><div>تعلّم <strong>أحاديث ملوك الفرس و<span class="sem-name">رستم</span> و<span class="sem-name">إسفنديار</span></strong>: قصص فيها تشويق وإثارة وغموض وصراع ورومانسية وهزل؛ ما يوافق كل ذوق.</div></div>
+    <div class="ns"><b>٣</b><div>عاد بهذا «التنوير» و«الرقي» في زعمه، فإذا جلس <span class="sem-name sem-sahabi">النبي ﷺ</span> مجلسًا جادًّا يذكّر بالله جلس قريبًا منه يحدّث بحديثه الهزلي ويقول: «<strong>والله ما محمد بأحسن حديثًا مني</strong>».</div></div>
+    <div class="ns"><b>٤</b><div>اشترى <strong>مغنيات وراقصات</strong>: كلما سمع أن رجلًا مال قلبه إلى الإسلام سلّطهن عليه يلهينه؛ وكلما نشط ﷺ — في المواسم كالحج — نشط <span class="sem-name">النضر</span>.</div></div>
+  </div>
+  <blockquote class="q"><span class="sem-aya">﴿وَمِنَ النَّاسِ مَن يَشْتَرِي لَهْوَ الْحَدِيثِ لِيُضِلَّ عَن سَبِيلِ اللَّهِ بِغَيْرِ عِلْمٍ وَيَتَّخِذَهَا هُزُوًا ۚ أُولَٰئِكَ لَهُمْ عَذَابٌ مُّهِينٌ ۝ وَإِذَا تُتْلَىٰ عَلَيْهِ آيَاتُنَا وَلَّىٰ مُسْتَكْبِرًا كَأَن لَّمْ يَسْمَعْهَا كَأَنَّ فِي أُذُنَيْهِ وَقْرًا ۖ فَبَشِّرْهُ بِعَذَابٍ أَلِيمٍ﴾</span> <span class="ref">[لقمان: 6–7]</span></blockquote>
+  <blockquote class="q"><span class="sem-aya">﴿إِنَّ الَّذِينَ كَفَرُوا يُنفِقُونَ أَمْوَالَهُمْ لِيَصُدُّوا عَن سَبِيلِ اللَّهِ ۚ فَسَيُنفِقُونَهَا ثُمَّ تَكُونُ عَلَيْهِمْ حَسْرَةً ثُمَّ يُغْلَبُونَ﴾</span> <span class="ref">[الأنفال: 36]</span></blockquote>
+
+  <h3 id="t-ramadan">خطة قديمة حديثة</h3>
+  <div class="argument">
+    <div class="ar"><div class="al">رمضان</div><div class="av">نفهم بها النشاط الإعلامي الرهيب في <strong>شهر رمضان</strong>: أفلام وتمثيليات ومسرحيات وأغانٍ وفيديو كليب و«توك شوز» ورياضة وفوازير، 24 ساعة؛ في أكثر الشهور جدية، حين يكون قلب المؤمن أرقّ، والشياطين مصفدة، والمساجد ملأى — هذه الثورة الإيمانية تلفت أنظار أهل الباطل فيتحركون بنشاط أكبر.</div></div>
+    <div class="ar"><div class="al">فلسطين</div><div class="av">ذكر الشيخ أن اليهود لما رأوا تعاطف الشعب مع الانتفاضة والإصرار على الجهاد فكّروا كما فكّر <span class="sem-name">النضر</span>، فبثّوا مواد إباحية على محطات التلفزيون مجانًا، لأنهم يعلمون أن الشباب إذا انشغلوا باللهو الحرام ابتعدوا عن الله، وإذا ابتعدوا هُزموا. <em>(كما ذكر الشيخ؛ لم نتحقق من تفاصيله.)</em></div></div>
+  </div>
+  <div class="next"><b>الخيط التالي:</b> هل يئست قريش؟ لا؛ ما زال في جعبتها طرق كثيرة خبيثة: كيف خططوا لإنهاء الوجود الإسلامي في مكة؟ وكيف دافع المسلمون عن عقيدتهم؟ وكيف ربّى ﷺ أصحابه على الثبات؟ — في الدرس القادم.</div>
+  <div class="qz" data-section="s10"></div>
+  <div class="sum"><div class="st">خلاصة القسم العاشر</div><ul>
+    <li>المحور الثالث: شغل الناس بالباطل، غير مباشر لكنه مؤثر جدًّا.</li>
+    <li><span class="sem-name">النضر</span> نفسه شهد بصدق <span class="sem-name sem-sahabi">النبي ﷺ</span> ونفى عنه السحر والكهانة والشعر والجنون.</li>
+    <li>سافر إلى الحيرة وتعلّم أخبار <span class="sem-name">رستم</span> و<span class="sem-name">إسفنديار</span>، ونافس مجالس <span class="sem-name sem-sahabi">النبي ﷺ</span> بالهزل والمغنيات.</li>
+    <li>نزل فيه وفي أمثاله <span class="sem-aya">﴿وَمِن النَّاسِ مَن يَشْتَرِي لَهْوَ الْحَدِيثِ﴾</span>.</li>
+    <li>الخطة نفسها اليوم: كثافة الملهيات في رمضان؛ فاحذروا.</li>
+  </ul></div>
 </section>
 
 </main>
-
-<footer>
-  <p>اللهم صلِّ وسلم على نبينا محمد، وارزقنا الثبات على الحق كما ثبت أصحابه رضي الله عنهم</p>
-  <button class="btn-anki" onclick="downloadAnkiDeck()">🗂️ حمّل بطاقات أنكي</button>
-</footer>
-
+<!-- الخريطة الذهنية الختامية (7-هـ/ج-ب) — خارج منطقة الهايلايت -->
+<div class="cmap" id="cmap"><div class="cm-h">الخريطة الذهنية للمحاضرة</div><div class="cm-sub">خريطة منطقية من اليمين إلى اليسار: اضغط على أي عنوان يظهر شرحه ومثاله، وعلى الرقم الذي بجواره لطيّ الفرع أو فتحه. للتكبير: Ctrl مع عجلة الماوس، أو إصبعان على الهاتف. جرّب أن تطوي الفروع وتتذكّر ما تحتها قبل أن تفتحها.</div><div class="cm-frame" id="cm-frame"><iframe src="../mindmap.html?id=seerah_06&amp;embed=1" title="الخريطة الذهنية للمحاضرة" loading="lazy"></iframe><button type="button" class="cm-touch" id="cm-touch">👆 اضغط هنا لتحريك الخريطة</button></div><div class="cm-tools"><a class="cm-full" href="../mindmap.html?id=seerah_06">⛶ افتح الخريطة بملء الشاشة</a></div></div>
+<!-- إضافات المحاضرة إلى التطبيق (ملحق السيرة 9) — خارج منطقة الهايلايت -->
+<div class="wrap"><div class="contrib" id="serra-contrib"><div class="ct-h">ما أضافته هذه المحاضرة إلى «سِفر السيرة»</div><div class="ct-body" id="ct-body"><div class="ct-g"><b>أحداث جديدة في الخط الزمني</b><div><a href="../index.html#ev=e99">دعوة الأقربين على الطعام</a><a href="../index.html#ev=e100">وفد قريش إلى أبي طالب: الشمس والشعلة</a><a href="../index.html#ev=e101">مؤتمر الوليد بن المغيرة قبل الموسم</a><a href="../index.html#ev=e102">النضر بن الحارث ولهو الحديث</a></div></div><div class="ct-g"><b>أحداث قائمة أُضيف لها مصدر أو سطر أو فائدة</b><div><a href="../index.html#ev=e24">الإنذار على الصفا</a><a href="../index.html#ev=e25">أساليب قريش: من السخرية إلى الحرب النفسية</a></div></div><div class="ct-g"><b>شخصيات جديدة</b><div><a href="../index.html#p=nadr">النضر بن الحارث</a><a href="../index.html#p=ubayy">أُبيّ بن خلف</a><a href="../index.html#p=aswail">العاص بن وائل السهمي</a><a href="../index.html#p=thumama">ثمامة بن أثال</a></div></div><div class="ct-g"><b>شخصيات أُضيفت لها معلومات</b><div><a href="../index.html#p=abutalib">أبو طالب بن عبد المطلب</a><a href="../index.html#p=abulahab">أبو لهب عبد العزّى</a><a href="../index.html#p=abujahl">أبو جهل عمرو بن هشام</a><a href="../index.html#p=walidmughira">walidmughira</a></div></div><div class="ct-n">فوائد جديدة: 11 · هاشتاج جديد: موانع الإيمان وأساليب الصدّ · كل إضافة تحمل شارة «📚 ورد في» تفتح موضعها في هذه المحاضرة.</div></div></div></div>
+<div id="anki"><div class="wrap"><div class="ah">بطاقات المراجعة</div><div class="asub">راجعها بعد يومين من دراسة الملف · اضغط البطاقة لإظهار الجواب · ← → للتنقل</div><div class="filters" id="filters"></div><div class="ak" id="ak" role="button" tabindex="0"><div class="deckcap" id="ak-deck"></div><div id="ak-front"></div><div class="ak-back" id="ak-back"></div><div class="hint">اضغط لإظهار الجواب</div></div><div class="ctrl"><button type="button" id="ak-next" aria-label="التالي">←</button><div class="counter" id="ak-counter"></div><button type="button" id="ak-prev" aria-label="السابق">→</button></div><button class="dl" type="button" id="ak-dl">⬇ تحميل ملف Anki (TSV)</button><div class="dl-note">عند الاستيراد: نوع الملاحظة «أساسي» فقط، واترك خانة «وسم كل الملحوظات» فارغة — لكل بطاقة رزمتها ووسمها.</div></div></div>
+<div class="wrap"><div class="ilm-nav-bar ilm-nav-bottom"><div class="inv-row"><a class="inv-link" href="05-الدعوة-سرًا.html"><span class="inv-day">→ السابق</span><span class="inv-ttl">الدعوة سرًا</span></a><a class="inv-link" href="../index.html#lessons"><span class="inv-day">⌂</span><span class="inv-ttl">دروس السيرة</span></a><a class="inv-link" href="07-تربية-الثبات.html"><span class="inv-day">التالي ←</span><span class="inv-ttl">تربية الثبات</span></a></div></div></div>
+<footer><b>السيرة النبوية — المحاضرة 06: الدعوة جهرًا: من الأقربين إلى حرب الإعلام</b><br>المرحلة المكية — المحاضرة 06: الجهر بالدعوة · الأقربون، والصفا، وموانع الإيمان، والمحاولات السلمية<br>ملف دراسي مبني على تفريغ المحاضرة — أُعدّ بمساعدة الذكاء الاصطناعي، ويُرجى مراجعته</footer>
+<script src="../maps/seerah.js"></script>
 <script>
-const ankiCards = [
-  ["ما تعريف مرحلة الجهر بالدعوة؟", "المرحلة التي انتقلت فيها الدعوة الإسلامية من السرية إلى الإعلان العلني، بدأت بإنذار العشيرة الأقربين ثم توسعت لكل قريش ثم لكل الناس"],
-  ["كم استمرت فترة الدعوة السرية في مكة؟", "حوالي ثلاث سنوات"],
-  ["كم بلغ عدد المسلمين في آخر فترة الدعوة السرية؟", "نحو ستين فردًا"],
-  ["ما أول آية أمرت بالجهر بدعوة الأقارب؟", "وأنذر عشيرتك الأقربين"],
-  ["ما السبب الأول لبدء الدعوة بالأقربين؟", "الحب الفطري؛ فالأقارب يحبون الداعية حبًا فطريًا وليست بينهم حواجز قبلية أو عنصرية"],
-  ["ما السبب الثاني لبدء الدعوة بالأقربين؟", "الحماية القبلية؛ إيمان العائلة يعطي الداعية قوة وسندًا في مجتمع قبلي"],
-  ["ما السبب الثالث لبدء الدعوة بالأقربين؟", "دعوة الأقارب مسؤولية أولى على الداعية، لأن كل راعٍ مسؤول عن رعيته"],
-  ["ماذا قال لوط عليه السلام حين جاء قومه يريدون ضيفه؟", "لو أن لي بكم قوة أو آوي إلى ركن شديد"],
-  ["ماذا قال قوم شعيب له مهددين؟", "ولولا رهطك لرجمناك وما أنت علينا بعزيز"],
-  ["ما الدرس المستفاد من موقفي لوط وشعيب عليهما السلام؟", "ليس عيبًا أن يحتمي الداعية بعشيرته أو قومه، بشرط ألا يتنازل عن شيء من دينه"],
-  ["كم عدد من دعاهم النبي صلى الله عليه وسلم من بني عبد المطلب؟", "خمسة وأربعون رجلًا"],
-  ["لماذا دعا النبي أقاربه إلى الطعام قبل الكلام؟", "لأن الطعام يرقق القلوب ويهيئها للاستماع، والداعية يعطي ليأخذ ويخدم قبل أن يطلب"],
-  ["ماذا قال أبو لهب في اللقاء الأول قبل أن يتكلم النبي؟", "هؤلاء عمومتك وبنو عمك، فتكلم، واعلم أنه ليس لقومك بالعرب طاقة إن كان أبو لهب باقٍ معك"],
-  ["لماذا لم يعترض أحد من قريش على المسلمين قبل الجهر؟", "لأن المسلمين كانوا يكتفون بعبادات فردية في بيوتهم دون تدخل في المجتمع"],
-  ["ماذا قال أبو لهب مهددًا بعد كلامه الأول؟", "ما رأيت أحدًا جاء على بني أبيه بشرّ مما جئتَ به"],
-  ["كيف تعامل النبي صلى الله عليه وسلم مع تهديد أبي لهب الأول؟", "لم يرد عليه ولم يدخل في جدل معه، حكمة منه لأن الجو كان مشحونًا"],
-  ["ماذا قال النبي صلى الله عليه وسلم في اللقاء الثاني قبل أن يبدأ أبو لهب بالكلام؟", "الحمد لله، أحمده وأستعينه وأومن به وأتوكل عليه، وأشهد أن لا إله إلا الله وحده لا شريك له"],
-  ["أكمل خطاب النبي: والله لتموتنّ كما تنامون...", "ولتُبعثُنّ كما تستيقظون، ولتُحاسبُنّ بما تعملون، وإنها الجنة أبدًا أو النار أبدًا"],
-  ["ماذا جمع النبي صلى الله عليه وسلم في هذا الخطاب القصير؟", "الكليات الأساسية للعقيدة: التوحيد، البعث، الحساب، الجزاء"],
-  ["ماذا قال أبو طالب مؤكدًا نصرته للنبي رغم عدم إسلامه؟", "ما أحبّ إلينا معاونتك، وأقبلنا لنصيحتك، وأشدّ صديقنا لحديثك، غير أني أسرعهم إلى ما تحب"],
-  ["ماذا قال أبو طالب عن سبب عدم إسلامه رغم إقراره بصدق النبي؟", "غير أن نفسي لا تطاوعني على فراق دين عبد المطلب"],
-  ["ما السبب الحقيقي وراء تمسك أبي طالب بالكفر رغم علمه بالحق؟", "التقاليد وتقديس رأي الآباء والأجداد حتى وإن خالف الحق"],
-  ["ماذا قال أبو لهب محرضًا قريشًا بعد خطاب النبي؟", "هذا والله السوء، خذوا على يديه قبل أن يأخذ غيركم"],
-  ["كيف رد أبو طالب على تحريض أبي لهب؟", "قال: والله لأمنعنّه ما بقينا"],
-  ["أين وقف النبي صلى الله عليه وسلم لينادي على قريش كلها؟", "على جبل الصفا"],
-  ["ماذا قال النبي عندما اجتمعت قريش على الصفا ليقيم الحجة عليهم؟", "أرأيتكم لو أخبرتكم أن خيلًا بالوادي تريد أن تُغير عليكم، أكنتم مصدّقيّ؟"],
-  ["بماذا أجابت قريش سؤال النبي عن مدى تصديقهم له؟", "نعم، ما جرّبنا عليك إلا صدقًا"],
-  ["ماذا قال النبي بعد أن أقر القوم بصدقه دومًا؟", "فإني نذير لكم بين يدي عذاب شديد"],
-  ["من هو الذي قال للنبي: تبًّا لك، ألهذا جمعتنا؟", "أبو لهب"],
-  ["ما السورة التي نزلت في أبي لهب بعد هذا الموقف؟", "سورة المسد (تبّت يدا أبي لهب وتبّ)"],
-  ["ما تعريف الأمر الإلهي فاصدع بما تؤمر؟", "أمر بإعلان الدعوة صراحة وجهارًا لكل الناس دون خوف أو مواربة"],
-  ["ما معنى وأعرض عن المشركين؟", "عدم قتال المشركين والرد عليهم بالعنف حتى لو حدث تعذيب أو قتل"],
-  ["ما الدليل القرآني على الأمر بالجهر والإعراض عن المشركين؟", "فاصدع بما تؤمر وأعرض عن المشركين - سورة الحجر"],
-  ["من الوحيد الذي دافع عن النبي علنًا في مكة رغم بقائه كافرًا؟", "أبو طالب"],
-  ["ما الدليل العقلي القرآني على وحدانية الله؟", "لو كان فيهما آلهة إلا الله لفسدتا، فسبحان الله رب العرش عما يصفون - سورة الأنبياء"],
-  ["ما موقف العاص بن وائل الذي يظهر إنكاره للبعث؟", "جاء بعظم رميم يفتته أمام النبي ساخرًا ويقول: أتزعم أن الله يبعث هذا؟"],
-  ["ما الدليل القرآني على إمكانية البعث بعد الموت من سورة يس؟", "أولم ير الإنسان أنا خلقناه من نطفة فإذا هو خصيم مبين؟ قل يحييها الذي أنشأها أول مرة وهو بكل خلق عليم"],
-  ["من قاد الحرب الإعلامية ضد النبي صلى الله عليه وسلم؟", "الوليد بن المغيرة"],
-  ["ما الأوصاف التي رفضها الوليد بن المغيرة قبل اختيار وصف ساحر؟", "كاهن، مجنون، شاعر"],
-  ["لماذا اختار الوليد بن المغيرة وصف ساحر رغم علمه ببطلانه؟", "لأنه أقرب كذبة يمكن أن تنطلي على الناس، رغم اعترافه بأن كلام النبي له حلاوة وأصالة"],
-  ["ما الآية التي نزلت في الوليد بن المغيرة تصف حاله النفسية؟", "إنه فكّر وقدّر، فقُتِل كيف قدّر، ثم أدبر واستكبر فقال إن هذا إلا سحر يُؤثر - سورة المدثر"],
-  ["ما المحور الأول من محاور الحرب الإعلامية ضد الدعوة؟", "تشويه صورة الداعية (الطعن في شخص النبي صلى الله عليه وسلم)"],
-  ["ما المحور الثاني من محاور الحرب الإعلامية ضد الدعوة؟", "تشويه الدعوة ذاتها (الطعن في مضمون الرسالة)"],
-  ["ما المحور الثالث من محاور الحرب الإعلامية ضد الدعوة؟", "الإلهاء بالباطل (شغل الناس بملهيات تصرفهم عن الدعوة)"],
-  ["من هو النضر بن الحارث وماذا فعل؟", "رجل من كفار قريش سافر إلى الحيرة بالعراق وتعلم أساطير الفرس وجلب مطربات وراقصات ليلهي بها الناس عن سماع القرآن"],
-  ["ما الآية التي نزلت في النضر بن الحارث وأمثاله؟", "ومن الناس من يشتري لهو الحديث ليضلّ عن سبيل الله بغير علم - سورة لقمان"],
-  ["ما وجه الشبه بين خطة النضر بن الحارث وبعض الظواهر المعاصرة؟", "إغراق البرامج الترفيهية والفنية في المواسم الدينية كرمضان لصرف الناس عن التدين الجاد، بنفس أسلوب الإلهاء القديم"],
-  ["ما الترتيب الصحيح لتدرج دائرة الدعوة في هذا الدرس؟", "الأقارب أولًا، ثم قريش كلها، ثم الناس أجمعين"],
-  ["ماذا قال أهل مكة عندما اقترح عليهم القول اجعل الالهه الها واحدا؟", "إن هذا لشيء عجاب - استغربوا فكرة التوحيد المطلق رغم وضوح أدلتها العقلية"]
+/* MAP_DATA: خريطة التوجيه (7-هـ/ج) + إحالة إلى الخريطة الختامية (7-هـ/ج-ب) */
+const MAP_DATA = [{"id": "map06", "sectionId": "orient", "center": "الدعوة جهرًا", "nodes": [{"text": "الإعلان", "target": "s1", "children": [{"text": "الأقربون", "target": "s2"}, {"text": "الصفا", "target": "s3"}, {"text": "أبو طالب", "target": "s4"}]}, {"text": "لماذا رفضوا", "target": "s5", "children": [{"text": "ثمانية موانع", "target": "s5"}, {"text": "القانون", "target": "s6"}]}, {"text": "الحرب السلمية", "target": "s7", "children": [{"text": "تحييد الناصر", "target": "s7"}, {"text": "تشويه الداعية", "target": "s8"}, {"text": "تشويه الدعوة", "target": "s9"}, {"text": "الإلهاء", "target": "s10"}]}]}, (window.MOAD_MAPS || {})["seerah_06"] || null];
+
+/* QUIZ_DATA — أسئلة تثبيت الفهم (7-ب) */
+const QUIZ_DATA = [{"id": "q01", "sectionId": "s1", "question": "لماذا صار من المتعذر على قريش استئصال المسلمين في آخر المرحلة السرية؟", "options": ["لأنهم هاجروا", "لأنهم صاروا نحو 60 من قبائل مختلفة وأكثرهم من الأشراف", "لأن قريش أسلمت"], "correctIndex": 1, "explanation": "فأُذن بالجهر."}, {"id": "q02", "sectionId": "s1", "question": "أي مما يلي ليس من أسباب البدء بدعوة الأقربين؟", "options": ["الحب الفطري", "الحمية القبلية التي تدافع عن الداعية", "أنهم أكثر الناس علمًا"], "correctIndex": 2, "explanation": "والثالث: المسؤولية الأولى على الداعية."}, {"id": "q03", "sectionId": "s1", "question": "ماذا قال النبي ﷺ عن قول لوط: ﴿أَوْ آوِي إِلَىٰ رُكْنٍ شَدِيدٍ﴾؟", "options": ["«لم يكن له ركن»", "«رحمة الله على لوط، لقد كان يأوي إلى ركن شديد… فما بعث الله بعده نبيًّا إلا في ثروة من قومه»", "«أخطأ لوط»"], "correctIndex": 1, "explanation": "الاحتماء بالقوم جائز بلا تنازل."}, {"id": "q04", "sectionId": "s2", "question": "لماذا دعا النبي ﷺ أقاربه إلى الطعام أولًا؟", "options": ["لأنهم جياع", "لأن الطعام ترقّ فيه القلوب وفيه ألفة ومودة", "لأنها عادة الأعياد"], "correctIndex": 1, "explanation": "يأكلون ثم يبلّغهم."}, {"id": "q05", "sectionId": "s2", "question": "ماذا فعل النبي ﷺ حين سبقه أبو لهب بالكلام والتهديد في المرة الأولى؟", "options": ["ردّ عليه بشدة", "سكت ولم يجادل، ثم جمعهم في ميعاد آخر بادر فيه بالكلام", "ترك دعوة أقاربه"], "correctIndex": 1, "explanation": "الجو مشحون، فليس من الحكمة إلقاء الدعوة."}, {"id": "q06", "sectionId": "s2", "question": "لماذا لم يعترض أبو لهب وقريش على المسلمين قبل الجهر؟", "options": ["لأنهم لم يعرفوا", "لأن المسلمين اكتفوا بعبادات فردية، وأهل الباطل لا يمانعون العبادة دون تدخل في المجتمع", "لأنهم أحبوا الإسلام"], "correctIndex": 1, "explanation": "رفضوا حين دعا الناس وسفّه آلهتهم."}, {"id": "q07", "sectionId": "s2", "question": "ما الذي حال بين أبي طالب والإيمان مع قوله «فامضِ لما أُمرت به»؟", "options": ["الجبن", "التقاليد: «نفسي لا تطاوعني على فراق دين عبد المطلب»", "الكبر"], "correctIndex": 1, "explanation": "تقديس رأي الآباء ولو خالف الحق."}, {"id": "q08", "sectionId": "s3", "question": "كيف أقام النبي ﷺ الحجة على قريش في نداء الصفا؟", "options": ["بالمعجزات", "سألهم: أكنتم مصدّقيّ؟ فلما شهدوا بصدقه أنذرهم بعذاب شديد", "بالقتال"], "correctIndex": 1, "explanation": "من صدّق إنذار الخيل لزمه تصديق إنذار العذاب."}, {"id": "q09", "sectionId": "s3", "question": "ما المانع الذي ذكره الشيخ لأبي لهب؟", "options": ["التقاليد", "الجبن الشديد: «ليس لقومك بالعرب طاقة»", "الفقر"], "correctIndex": 1, "explanation": "لا مانع عنده من الوقوف بجوار القوي."}, {"id": "q10", "sectionId": "s3", "question": "ماذا تعني ﴿وَأَعْرِضْ عَنِ الْمُشْرِكِينَ﴾ في مرحلة الجهر بمكة؟", "options": ["ترك دعوتهم", "عدم قتالهم وتجنب الصدام تمامًا ولو حدث تعذيب", "الهجرة منهم"], "correctIndex": 1, "explanation": "مع إعلان الدعوة للناس كافة."}, {"id": "q11", "sectionId": "s4", "question": "كيف تعامل النبي ﷺ مع نصرة أبي طالب الكافر؟", "options": ["رفضها", "قبلها دون أن يتنازل عن كلمة من الدين", "قبلها بشروط"], "correctIndex": 1, "explanation": "مساعدة غير مشروطة."}, {"id": "q12", "sectionId": "s5", "question": "ماذا تثبت قصة أُبيّ بن خلف عن موقف أهل مكة من النبي ﷺ؟", "options": ["أنهم لم يصدقوه", "أنهم كانوا يوقنون بصدقه حتى أعداؤه", "أنهم خافوا من قوته"], "correctIndex": 1, "explanation": "«لو بصق عليّ لقتلني»."}, {"id": "q13", "sectionId": "s5", "question": "لماذا رفض أبو جهل الإيمان بحسب قوله؟", "options": ["لأنه لم يفهم القرآن", "للتنافس القبلي مع بني عبد مناف: «فمتى ندرك هذه؟»", "لأنه فقير"], "correctIndex": 1, "explanation": "مانع القبلية."}, {"id": "q14", "sectionId": "s5", "question": "كيف عرّف النبي ﷺ الكبر؟", "options": ["حب الثياب الحسنة", "بطر الحق وغمط الناس", "كثرة المال"], "correctIndex": 1, "explanation": "معرفة الحق وإنكاره، واحتقار الناس."}, {"id": "q15", "sectionId": "s5", "question": "تاجر يرفض الحق خوفًا على تجارته. أي مانع هذا، وما مثاله في السيرة؟", "options": ["الكبر، الوليد", "الخوف على المال؛ وقد حاصر ثمامة مكة اقتصاديًّا بعد إسلامه", "الجبن، أبو لهب"], "correctIndex": 1, "explanation": "مكة بلد التجارة."}, {"id": "q16", "sectionId": "s5", "question": "ما الرد العقلي على من أراد رسولًا من الملائكة؟", "options": ["لا رد", "لو نزل ملك ما استطاع البشر أن يقتدوا به، ولو جاء في صورة رجل لالتبس الأمر", "الملائكة لا تنزل"], "correctIndex": 1, "explanation": "﴿وَلَوْ جَعَلْنَاهُ مَلَكًا لَّجَعَلْنَاهُ رَجُلًا﴾."}, {"id": "q17", "sectionId": "s5", "question": "أي مما يلي من أدلة البعث في خواتيم يس؟", "options": ["﴿قُلْ يُحْيِيهَا الَّذِي أَنشَأَهَا أَوَّلَ مَرَّةٍ﴾", "﴿تَبَّتْ يَدَا أَبِي لَهَبٍ﴾", "﴿وَأَنذِرْ عَشِيرَتَكَ﴾"], "correctIndex": 0, "explanation": "ومعه الشجر الأخضر وخلق السماوات."}, {"id": "q18", "sectionId": "s6", "question": "ما القانون الذي طلب الشيخ حفظه؟", "options": ["الدعوات الصحيحة تنتصر بلا معركة", "الدعوات الصحيحة لا بد أن تُحارب، وقد تُؤجل المعركة لكنها تحدث", "أهل الباطل لا يجتمعون"], "correctIndex": 1, "explanation": "﴿أَتَوَاصَوْا بِهِ﴾."}, {"id": "q19", "sectionId": "s7", "question": "ماذا قال النبي ﷺ لوفد قريش عند أبي طالب؟", "options": ["«سأتوقف»", "«ترون هذه الشمس؟ فما أنا بأقدر على أن أدع ذلك منكم على أن تشعلوا منها شعلة»", "«اقتلوني إن شئتم»"], "correctIndex": 1, "explanation": "فقال أبو طالب: ما كذب ابن أخي قط."}, {"id": "q20", "sectionId": "s7", "question": "ما أثر صلابة الداعية في عدوه بحسب الشيخ؟", "options": ["يزداد قوة", "يتزلزل كيانه ويتضاءل، وكثرة حراسته علامة خوفه", "لا أثر"], "correctIndex": 1, "explanation": "فلا تهتز."}, {"id": "q21", "sectionId": "s8", "question": "لماذا عقد الوليد بن المغيرة مؤتمره قبل الموسم؟", "options": ["ليُسلموا", "ليجمعوا على قول واحد في النبي ﷺ فلا يكذّب بعضهم بعضًا أمام وفود العرب", "ليقسموا الأموال"], "correctIndex": 1, "explanation": "حرب إعلامية بذكاء."}, {"id": "q22", "sectionId": "s8", "question": "ماذا قال الوليد عن القرآن حين ردّ اقتراحاتهم؟", "options": ["«إنه شعر»", "«إن لقوله لحلاوة، وإن أصله لعذق، وإن فرعه لجناة»", "«إنه كهانة»"], "correctIndex": 1, "explanation": "ثم اختار «ساحر» وهو يعلم كذبه."}, {"id": "q23", "sectionId": "s8", "question": "ما الرسالة لكل الدعاة من فشل مؤتمر الوليد؟", "options": ["الإعلام لا يهم", "لا يحبطنّك سطوة إعلام المحاربين؛ الحق يصل وإن قلّت الإمكانيات", "قلّد أساليبهم"], "correctIndex": 1, "explanation": "﴿وَلَا يَحْسَبَنَّ الَّذِينَ كَفَرُوا سَبَقُوا﴾."}, {"id": "q24", "sectionId": "s9", "question": "ما المحور الثاني لحرب قريش الإعلامية؟", "options": ["تشويه الداعية", "تشويه الدعوة نفسها والطعن في أصلها", "شغل الناس باللهو"], "correctIndex": 1, "explanation": "إفك، أساطير، غلام أعجمي."}, {"id": "q25", "sectionId": "s9", "question": "ادّعت قريش أن غلامًا نصرانيًّا يعلّم النبي ﷺ. بماذا ردّ القرآن؟", "options": ["﴿لِّسَانُ الَّذِي يُلْحِدُونَ إِلَيْهِ أَعْجَمِيٌّ وَهَٰذَا لِسَانٌ عَرَبِيٌّ مُّبِينٌ﴾", "﴿ذَرْنِي وَمَنْ خَلَقْتُ وَحِيدًا﴾", "﴿فَاصْدَعْ بِمَا تُؤْمَرُ﴾"], "correctIndex": 0, "explanation": "النحل: 103."}, {"id": "q26", "sectionId": "s10", "question": "لماذا لجأ النضر بن الحارث إلى الإلهاء بدل الطعن المباشر؟", "options": ["لأنه أحب الفن", "لأن صورة الداعية الطيبة ورسالته الموافقة للفطرة يصعب الطعن فيهما", "لأن قريش أمرته"], "correctIndex": 1, "explanation": "فشغل الناس بالباطل."}, {"id": "q27", "sectionId": "s10", "question": "من أين جاء النضر بأخبار رستم وإسفنديار؟", "options": ["من الروم", "من الحيرة في العراق", "من اليمن"], "correctIndex": 1, "explanation": "في رحلة بذل فيها مالًا وجهدًا."}, {"id": "q28", "sectionId": "s10", "question": "ما الذي فسّره الشيخ بخطة النضر في زماننا؟", "options": ["كثرة المساجد", "كثافة الملهيات الإعلامية في رمضان", "قلة الكتب"], "correctIndex": 1, "explanation": "حين يزيد الإيمان ينشط أهل الباطل."}];
+
+/* أعلام البطاقات (5-ب/6) */
+const ANKI_NAMES = {"sahabi": ["رسول الله ﷺ", "النبي ﷺ", "الرسول ﷺ", "أبو طالب", "أبي طالب", "ابن عباس", "أبي سفيان", "ثمامة بن أثال", "لوط", "شعيب", "علي"], "scholar": ["البخاري", "ابن الأثير"], "name": ["أبو لهب", "أبي لهب", "أُبيّ بن خلف", "أبو جهل", "شاس بن قيس", "الوليد بن المغيرة", "عروة بن مسعود الثقفي", "العاص بن وائل", "النضر بن الحارث", "النضر", "عبد المطلب", "رستم", "إسفنديار"]};
+
+/* CARDS_DATA — بطاقات Anki (9-ط) · يولّدها ويصدّرها ilm-anki.js (9-ص) */
+const CARDS_DATA = [
+ {"id": "c01", "sectionId": "s1", "level": 6, "anchor": "عدد السرية", "pattern": "calm", "q": "كم بلغ عدد المسلمين في آخر الدعوة السرية، ولماذا تعذّر استئصالهم؟", "a": "نحو 60 من الرجال والنساء. من قبائل مختلفة ومعظمهم من الأشراف، فصعب على قريش قتلهم.", "blocks": [{"type": "ans", "s": "نحو 60", "e": "الرجال والنساء.", "core": true}, {"type": "wajh", "s": "من قبائل", "e": "قريش قتلهم."}], "marks": [{"t": "focus", "w": "كم"}], "review": "", "src": "وبلغ عدد المسلمين في اخر هذه الفتره نحو 60 فردا"},
+ {"id": "c02", "sectionId": "s1", "level": 2, "anchor": "إعلان فرد", "pattern": "calm", "q": "من الذي أعلن الدعوة في أوائل مرحلة الجهر؟", "a": "رسول الله ﷺ وحده، وظل بقية المسلمين في السر ما استطاعوا. تدرّج واضح في توصيل الدعوة.", "blocks": [{"type": "ans", "s": "رسول الله", "e": "ما استطاعوا.", "core": true}, {"type": "wajh", "s": "تدرّج واضح", "e": "توصيل الدعوة."}], "marks": [{"t": "focus", "w": "أعلن"}], "review": "", "src": "اعلن الرسول صلى الله عليه وسلم دعوته بينما ظل بقيه المسلمين في سر"},
+ {"id": "c03", "sectionId": "s1", "level": 3, "anchor": "وأنذر عشيرتك", "pattern": "quran", "q": "﴿وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ﴾ [الشعراء: 214]\nما الذي دلّت عليه في ترتيب الدعوة؟", "a": "أن يبلّغ ﷺ أقاربه أولًا دون بقية الناس: تدرّج في إيصال الدعوة.", "blocks": [{"type": "ans", "s": "أن يبلّغ", "e": "إيصال الدعوة.", "core": true}], "marks": [{"t": "focus", "w": "ترتيب"}], "review": "", "src": "نزلت الايه الكريمه وانذر عشيرتك الاقربين"},
+ {"id": "c04", "sectionId": "s1", "level": 2, "anchor": "لماذا الأقربون", "pattern": "method", "q": "ما الأسباب الثلاثة للبدء بدعوة الأقربين؟", "a": "حب فطري للداعية بلا حواجز، فالإجابة أقرب. حمية قبلية تدافع عنه وتكون عضدًا له. مسؤولية أولى عليه: «كلكم راعٍ وكلكم مسؤول عن رعيته».", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "حب فطري", "e": "فالإجابة أقرب."}, {"s": "حمية قبلية", "e": "عضدًا له."}, {"s": "مسؤولية أولى", "e": "عن رعيته»."}]}], "marks": [{"t": "focus", "w": "الأسباب"}], "review": "", "src": "اولا في حب فطري للداعيه"},
+ {"id": "c05", "sectionId": "s1", "level": 1, "anchor": "نقطة بنائية", "pattern": "calm", "q": "ما النقطة البنائية التي استخرجها الشيخ من الأمر بإنذار العشيرة؟", "a": "دعوة الأقربين أهم من دعوة الناس عامة. تخيّل الداعية يُحارب في عقر داره من زوجته أو ابنه أو أبيه.", "blocks": [{"type": "rule", "s": "دعوة الأقربين", "e": "الناس عامة.", "core": true}, {"type": "wajh", "s": "تخيّل الداعية", "e": "أو أبيه."}], "marks": [{"t": "focus", "w": "النقطة"}], "review": "", "src": "دعوه الاقربين اهم من دعوه الناس عامه"},
+ {"id": "c06", "sectionId": "s1", "level": 3, "anchor": "لوط وشعيب", "pattern": "compare", "q": "كيف استشهد الشيخ بلوط وشعيب عليهما السلام على أهمية العشيرة؟", "a": "لوط: لم تكن له عائلة قوية فقال ﴿لَوْ أَنَّ لِي بِكُمْ قُوَّةً أَوْ آوِي إِلَىٰ رُكْنٍ شَدِيدٍ﴾. شعيب: قال قومه ﴿وَلَوْلَا رَهْطُكَ لَرَجَمْنَاكَ﴾.", "blocks": [{"type": "cols", "parts": [{"s": "لوط: لم", "e": "رُكْنٍ شَدِيدٍ﴾."}, {"s": "شعيب: قال", "e": "رَهْطُكَ لَرَجَمْنَاكَ﴾."}]}], "marks": [{"t": "focus", "w": "لوط"}], "review": "", "src": "ولولا رهتك لرجمناك وما انت علينا بعزيز"},
+ {"id": "c07", "sectionId": "s1", "level": 3, "anchor": "في ثروة من قومه", "pattern": "calm", "q": "ماذا قال النبي ﷺ تعليقًا على قول لوط عليه السلام؟", "a": "«رحمة الله على لوط، لقد كان يأوي إلى ركن شديد». «فما بعث الله بعده من نبي إلا في ثروة من قومه».", "blocks": [{"type": "ans", "s": "«رحمة الله", "e": "ركن شديد».", "core": true}, {"type": "wajh", "s": "«فما بعث", "e": "من قومه»."}], "marks": [{"t": "focus", "w": "قال"}], "review": "", "src": "رحمه الله على لوط لقد كان ياوي ركن شديد"},
+ {"id": "c08", "sectionId": "s1", "level": 4, "anchor": "الاحتماء بالقوم", "pattern": "calm", "q": "هل يعيب الداعيةَ أن يحتمي بقومه وعشيرته؟", "a": "ليس عيبًا ما دام لا يتنازل عن شيء من عقيدته ودينه.", "blocks": [{"type": "ans", "s": "ليس عيبًا", "e": "عقيدته ودينه.", "core": true}], "marks": [{"t": "focus", "w": "يعيب"}], "review": "", "src": "مش عيب ان الانسان يحتمي بقومه"},
+ {"id": "c09", "sectionId": "s2", "level": 5, "anchor": "دعوة الطعام", "pattern": "calm", "q": "كيف بدأ النبي ﷺ دعوة أقاربه بعد نزول ﴿وَأَنذِرْ عَشِيرَتَكَ﴾؟", "a": "دعا 45 رجلًا من أهله إلى طعام. لأن الطعام ترقّ فيه القلوب وفيه ألفة ومودة.", "blocks": [{"type": "ans", "s": "دعا 45", "e": "إلى طعام.", "core": true}, {"type": "wajh", "s": "لأن الطعام", "e": "ألفة ومودة."}], "marks": [{"t": "focus", "w": "بدأ"}], "review": "", "src": "دعا 45 واحد من اهله رقم ضخم"},
+ {"id": "c10", "sectionId": "s2", "level": 3, "anchor": "كلام أبي لهب الأول", "pattern": "calm", "q": "ماذا قال أبو لهب قبل أن يتكلم النبي ﷺ في الطعام الأول؟", "a": "«هؤلاء هم عمومتك… واعلم أنه ليس لقومك بالعرب قاطبة طاقة». ثم: «فما رأيت أحدًا جاء على بني أبيه بشرٍّ مما جئت به».", "blocks": [{"type": "ans", "s": "«هؤلاء هم", "e": "قاطبة طاقة».", "core": true}, {"type": "wajh", "s": "ثم: «فما", "e": "جئت به»."}], "marks": [{"t": "focus", "w": "قال"}], "review": "", "src": "ودع الصبا واعلم انه ليس لقومك بالعرب قاطبه طاقه"},
+ {"id": "c11", "sectionId": "s2", "level": 2, "anchor": "لا يمانع الباطل", "pattern": "calm", "q": "لماذا لم يعترض أهل الباطل على المسلمين قبل الجهر؟", "a": "أهل الباطل لا يمانعون أن تعبد ما تشاء في بيتك دون تدخل في المجتمع. ويرفضون أن تجمع الناس وتسفّه معبوداتهم وتحكّم الله في أمورهم.", "blocks": [{"type": "rule", "s": "أهل الباطل", "e": "في المجتمع.", "core": true}, {"type": "wajh", "s": "ويرفضون أن", "e": "في أمورهم."}], "marks": [{"t": "focus", "w": "يعترض"}], "review": "", "src": "اهل الباطل لا يمانعون ان تعبد ما تشاء في بيتك"},
+ {"id": "c12", "sectionId": "s2", "level": 2, "anchor": "حكمة السكوت", "pattern": "calm", "q": "لماذا سكت النبي ﷺ ولم يجادل أبا لهب في الطعام الأول؟", "a": "لأن الجو مشحون والخلاف قريب، فليس من الحكمة إلقاء الدعوة فيه. وأبو لهب عمه وله أتباع، فجمعهم في ميعاد آخر بادر فيه بالكلام.", "blocks": [{"type": "ans", "s": "لأن الجو", "e": "الدعوة فيه.", "core": true}, {"type": "wajh", "s": "وأبو لهب", "e": "فيه بالكلام."}], "marks": [{"t": "focus", "w": "سكت"}], "review": "", "src": "وهي حكمه نبويه بالغه الظرف غير مواتن"},
+ {"id": "c13", "sectionId": "s2", "level": 2, "anchor": "الداعية يعطي", "pattern": "calm", "q": "ما الدرس من إنفاق النبي ﷺ على إطعام أقاربه مرتين؟", "a": "الداعية يعطي لا يأخذ، ويساعد لا يطلب المساعدة، ويخدم لا يطلب الخدمة. فالدعوة مكلّفة.", "blocks": [{"type": "rule", "s": "الداعية يعطي", "e": "يطلب الخدمة.", "core": true}, {"type": "wajh", "s": "فالدعوة مكلّفة.", "e": "فالدعوة مكلّفة."}], "marks": [{"t": "focus", "w": "الدرس"}], "review": "", "src": "الداعيه يعطي لا ياخذ"},
+ {"id": "c14", "sectionId": "s2", "level": 3, "anchor": "خطبة الطعام الثاني", "pattern": "calm", "q": "بماذا بادر النبي ﷺ في الطعام الثاني؟", "a": "«إن الرائد لا يكذب أهله… إني رسول الله إليكم خاصة وإلى الناس عامة». «لتموتنّ كما تنامون، ولتُبعثنّ كما تستيقظون، ولتُحاسبنّ بما تعملون، وإنها الجنة أبدًا أو النار أبدًا».", "blocks": [{"type": "ans", "s": "«إن الرائد", "e": "الناس عامة».", "core": true}, {"type": "wajh", "s": "«لتموتنّ كما", "e": "النار أبدًا»."}], "marks": [{"t": "focus", "w": "بادر"}], "review": "يذكرها بعض أهل السير وفي أسانيدها ضعف", "src": "ان الرائد لا يكذب اهله"},
+ {"id": "c15", "sectionId": "s2", "level": 2, "anchor": "كليات الخطبة", "pattern": "calm", "q": "ما الذي جمعته خطبة الطعام الثاني على قِصرها؟", "a": "الكليات الأساسية للعقيدة: التوحيد والرسالة والبعث والحساب والجنة والنار. وكأنها إعلان حرب على آلهة قريش والمستفيدين منها.", "blocks": [{"type": "ans", "s": "الكليات الأساسية", "e": "والجنة والنار.", "core": true}, {"type": "wajh", "s": "وكأنها إعلان", "e": "والمستفيدين منها."}], "marks": [{"t": "focus", "w": "جمعته"}], "review": "", "src": "جمع فيه الكليات الاساسيه للعقيده"},
+ {"id": "c16", "sectionId": "s2", "level": 4, "anchor": "علامة استفهام", "pattern": "calm", "q": "لماذا وصف الشيخ موقف أبي طالب بأنه من أكبر علامات الاستفهام في التاريخ؟", "a": "نصره بكل طاقاته ولم يدخل في دينه. أخذ كل تبعات الدين الشاقة ولم يستمتع بأحلى ما فيه: الإيمان.", "blocks": [{"type": "ans", "s": "نصره بكل", "e": "في دينه.", "core": true}, {"type": "wajh", "s": "أخذ كل", "e": "فيه: الإيمان."}], "marks": [{"t": "focus", "w": "استفهام"}], "review": "", "src": "من اكبر علامات الاستفهام في التاريخ"},
+ {"id": "c17", "sectionId": "s2", "level": 3, "anchor": "فامض لما أمرت به", "pattern": "calm", "q": "ماذا قال أبو طالب للنبي ﷺ بعد خطبته؟", "a": "«فامضِ لما أُمرت به، فوالله لا أزال أحوطك وأمنعك». «غير أن نفسي لا تطاوعني على فراق دين عبد المطلب».", "blocks": [{"type": "ans", "s": "«فامضِ لما", "e": "أحوطك وأمنعك».", "core": true}, {"type": "wajh", "s": "«غير أن", "e": "عبد المطلب»."}], "marks": [{"t": "focus", "w": "قال"}], "review": "", "src": "فامض لما امرت به سبحان الله"},
+ {"id": "c18", "sectionId": "s2", "level": 2, "anchor": "مانع أبي طالب", "pattern": "calm", "q": "ما الحاجز بين أبي طالب والإيمان مع يقينه بصدق النبي ﷺ؟", "a": "التقاليد: تقديس رأي الآباء والأجداد ولو خالف الحق. «فامضِ لما أُمرت به» تعني أنه يعلم أن الله أمره؛ فهو تناقض بشع.", "blocks": [{"type": "ans", "s": "التقاليد: تقديس", "e": "خالف الحق.", "core": true}, {"type": "wajh", "s": "«فامضِ لما", "e": "تناقض بشع."}], "marks": [{"t": "focus", "w": "الحاجز"}], "review": "", "src": "التقاليد اخواني في الله تقديس راي الاباء والاجداد"},
+ {"id": "c19", "sectionId": "s2", "level": 3, "anchor": "إنك لا تهدي", "pattern": "quran", "q": "﴿إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ﴾ [القصص: 56]\nفي أي سياق ذكرها الشيخ؟", "a": "في موقف أبي طالب: نصر النبي ﷺ وأحبه ولم يؤمن.", "blocks": [{"type": "ans", "s": "في موقف", "e": "ولم يؤمن.", "core": true}], "marks": [{"t": "focus", "w": "سياق"}], "review": "", "src": "انك لا تهدي"},
+ {"id": "c20", "sectionId": "s2", "level": 5, "anchor": "الموقفان", "pattern": "compare", "q": "ما الموقفان المتباينان لأهل النبي ﷺ بعد خطبة الطعام؟", "a": "مدافع يتزعمه أبو طالب: «والله لنمنعنّه ما بقينا». مهاجم يتزعمه أبو لهب: «هذه والله السوأة، خذوا على يديه قبل أن يأخذ غيركم».", "blocks": [{"type": "cols", "parts": [{"s": "مدافع يتزعمه", "e": "ما بقينا»."}, {"s": "مهاجم يتزعمه", "e": "يأخذ غيركم»."}]}], "marks": [{"t": "focus", "w": "الموقفان"}], "review": "", "src": "هذه والله السوءه خذوا على يده"},
+ {"id": "c21", "sectionId": "s3", "level": 5, "anchor": "نداء الصفا", "pattern": "calm", "q": "كيف جمع النبي ﷺ قريشًا على الصفا؟", "a": "نادى بطونها: «يا بني فهر، يا بني عدي…» حتى اجتمعوا. وكان من لم يستطع الخروج يرسل رسولًا لينظر ما هو.", "blocks": [{"type": "ans", "s": "نادى بطونها:", "e": "حتى اجتمعوا.", "core": true}, {"type": "wajh", "s": "وكان من", "e": "ما هو."}], "marks": [{"t": "focus", "w": "جمع"}], "review": "", "src": "فجعل ينادي يا بني فهره يا بني عدي"},
+ {"id": "c22", "sectionId": "s3", "level": 3, "anchor": "أرأيتكم", "pattern": "calm", "q": "ماذا قال النبي ﷺ لقريش على الصفا، وبم أجابوا؟", "a": "سألهم: أكنتم مصدّقيّ لو أخبرتكم بخيل تغير عليكم؟ قالوا: «ما جرّبنا عليك إلا صدقًا»، فقال: «فإني نذير لكم بين يدي عذاب شديد» (البخاري).", "blocks": [{"type": "ans", "s": "سألهم: أكنتم", "e": "تغير عليكم؟", "core": true}, {"type": "wajh", "s": "قالوا: «ما", "e": "شديد» (البخاري)."}], "marks": [{"t": "focus", "w": "قال"}], "review": "", "src": "ما جربنا عليك الا صدقا"},
+ {"id": "c23", "sectionId": "s3", "level": 2, "anchor": "إقامة الحجة", "pattern": "calm", "q": "كيف أقام النبي ﷺ الحجة على قومه في نداء الصفا؟", "a": "استشهدهم على صدقه أولًا، ثم أنذرهم بالعذاب. فمن صدّق إنذاره بخيل وأعداء — وهو أمر يحتاج تثبتًا — لزمه أن يصدّق إنذاره بعذاب شديد.", "blocks": [{"type": "ans", "s": "استشهدهم على", "e": "أنذرهم بالعذاب.", "core": true}, {"type": "wajh", "s": "فمن صدّق", "e": "بعذاب شديد."}], "marks": [{"t": "focus", "w": "أقام"}], "review": "", "src": "الرسول صلى الله عليه وسلم هنا يقيم الحجه على قومه"},
+ {"id": "c24", "sectionId": "s3", "level": 3, "anchor": "تبت يدا", "pattern": "quran", "q": "ماذا قال أبو لهب على الصفا، وماذا نزل؟", "a": "«تبًّا لك سائر اليوم، ألهذا جمعتنا؟» فنزلت: ﴿تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ﴾.", "blocks": [{"type": "ans", "s": "«تبًّا لك", "e": "ألهذا جمعتنا؟»", "core": true}, {"type": "wajh", "s": "فنزلت: ﴿تَبَّتْ", "e": "لَهَبٍ وَتَبَّ﴾."}], "marks": [{"t": "focus", "w": "نزل"}], "review": "", "src": "تبا لك سائر اليوم جمعتنا"},
+ {"id": "c25", "sectionId": "s3", "level": 4, "anchor": "مانعا العمّين", "pattern": "compare", "q": "ما مانع أبي طالب وما مانع أبي لهب عن الإيمان بحسب الشيخ؟", "a": "أبو طالب: التقاليد. أبو لهب: الجبن الشديد؛ لا مانع عنده أن يقف بجوار القوي ويخذل الحق.", "blocks": [{"type": "cols", "parts": [{"s": "أبو طالب:", "e": "طالب: التقاليد."}, {"s": "أبو لهب:", "e": "ويخذل الحق."}]}], "marks": [{"t": "focus", "w": "مانع"}], "review": "", "src": "المشكله عند ابي لهب كانت الجبن"},
+ {"id": "c26", "sectionId": "s3", "level": 2, "anchor": "تدرج الإعلان", "pattern": "method", "q": "ما مراحل تدرّج إعلان الدعوة في مكة؟", "a": "الأقارب. قريش. كل الناس.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "الأقارب.", "e": "الأقارب."}, {"s": "قريش.", "e": "قريش."}, {"s": "كل الناس.", "e": "كل الناس."}]}], "marks": [{"t": "focus", "w": "مراحل"}], "review": "", "src": "الاقارب ثم قريش ثم كل الناس"},
+ {"id": "c27", "sectionId": "s3", "level": 2, "anchor": "فاصدع وأعرض", "pattern": "quran", "q": "﴿فَاصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ﴾ [الحجر: 94]\nما الأمران المتلازمان فيها طوال مرحلة الجهر؟", "a": "إعلان الدعوة للناس كافة مع خطورة ذلك. الإعراض عن المشركين: عدم قتالهم وتجنب الصدام تمامًا.", "blocks": [{"type": "cols", "parts": [{"s": "إعلان الدعوة", "e": "خطورة ذلك."}, {"s": "الإعراض عن", "e": "الصدام تمامًا."}]}], "marks": [{"t": "focus", "w": "الأمران"}], "review": "", "src": "فاصدع بما تؤمر واعرض عن المشركين"},
+ {"id": "c28", "sectionId": "s3", "level": 4, "anchor": "حتى لو قُتل", "pattern": "calm", "q": "إلى أي حد كان على المسلمين تجنب الصدام في مرحلة الجهر بمكة؟", "a": "حتى لو حدث كيد وتعذيب بل وقتل. ظروف مرحلة دقيقة جدًّا، والمعنى الضمني أن المشركين سيحاولون إيقاف الدعوة.", "blocks": [{"type": "ans", "s": "حتى لو", "e": "بل وقتل.", "core": true}, {"type": "wajh", "s": "ظروف مرحلة", "e": "إيقاف الدعوة."}], "marks": [{"t": "focus", "w": "حد"}], "review": "", "src": "حتى لو حدث كيد وحدث تعذيب بل وحدث قتل"},
+ {"id": "c29", "sectionId": "s4", "level": 5, "anchor": "انفجار مكة", "pattern": "calm", "q": "ماذا حدث في مكة بعد أن صدع النبي ﷺ بالدعوة؟", "a": "انفجار: غضب واستنكار واجتماعات ومكائد ومؤامرات. إنها الحرب لا هوادة فيها.", "blocks": [{"type": "ans", "s": "انفجار: غضب", "e": "ومكائد ومؤامرات.", "core": true}, {"type": "wajh", "s": "إنها الحرب", "e": "هوادة فيها."}], "marks": [{"t": "focus", "w": "حدث"}], "review": "", "src": "حدث انفجار في مكه"},
+ {"id": "c30", "sectionId": "s4", "level": 2, "anchor": "نصرة الكافر", "pattern": "calm", "q": "كيف تعامل النبي ﷺ مع دفاع أبي طالب الكافر عنه؟", "a": "قبله لأنه واقعي يقدّر خطورة الموقف. لكنه ما فرّط في كلمة واحدة من الدين: ما تنازل ولا بدّل ولا غيّر.", "blocks": [{"type": "ans", "s": "قبله لأنه", "e": "خطورة الموقف.", "core": true}, {"type": "alert", "s": "لكنه ما", "e": "ولا غيّر."}], "marks": [{"t": "focus", "w": "دفاع"}], "review": "", "src": "يقبل بدفاع ابي طالب مع كونه كافرا"},
+ {"id": "c31", "sectionId": "s4", "level": 4, "anchor": "غير مشروطة", "pattern": "calm", "q": "ما صفة مساعدة أبي طالب للنبي ﷺ التي جعلتها مقبولة؟", "a": "مساعدة غير مشروطة: لم يفرض رأيًا ولم يخطط مستقبلًا للمسلمين.", "blocks": [{"type": "ans", "s": "مساعدة غير", "e": "مستقبلًا للمسلمين.", "core": true}], "marks": [{"t": "focus", "w": "صفة"}], "review": "", "src": "مساعده غير مشروطه من ابي طالب"},
+ {"id": "c32", "sectionId": "s5", "level": 1, "anchor": "استيقنوا وجحدوا", "pattern": "calm", "q": "هل رفض أهل مكة الإسلام لعدم فهمهم الرسالة؟", "a": "لا؛ كانت واضحة جدًّا وهم أهل اللغة. ﴿وَجَحَدُوا بِهَا وَاسْتَيْقَنَتْهَا أَنفُسُهُمْ ظُلْمًا وَعُلُوًّا﴾ [النمل: 14].", "blocks": [{"type": "ans", "s": "لا؛ كانت", "e": "أهل اللغة.", "core": true}, {"type": "wajh", "s": "﴿وَجَحَدُوا بِهَا", "e": "[النمل: 14]."}], "marks": [{"t": "focus", "w": "فهمهم"}], "review": "", "src": "وجحدوا بها واستيقنتها انفسهم ظلما وعلوا"},
+ {"id": "c33", "sectionId": "s5", "level": 5, "anchor": "أُبيّ بن خلف", "pattern": "calm", "q": "ما قصة أُبيّ بن خلف الدالة على تصديق الأعداء للنبي ﷺ؟", "a": "قال له: سأقتلك، فقال ﷺ: «بل أنا أقتلك إن شاء الله». فلما خدشه يوم أحد صرخ: «فوالله لو بصق عليّ لقتلني». والذي في السيرة أنه طعنه بحربة في عنقه لا بسهم في كتفه.", "blocks": [{"type": "ans", "s": "قال له:", "e": "شاء الله».", "core": true}, {"type": "wajh", "s": "فلما خدشه", "e": "عليّ لقتلني»."}, {"type": "edit", "s": "والذي في", "e": "في كتفه."}], "marks": [{"t": "focus", "w": "قصة"}], "review": "", "src": "فوالله لو بسق علي لقتلني"},
+ {"id": "c34", "sectionId": "s5", "level": 1, "anchor": "ثمانية موانع", "pattern": "method", "q": "ما موانع الإيمان عند أهل مكة كما عدّها الشيخ؟", "a": "التقاليد. الجبن. القبلية. الكبر. الخوف على السيادة. الخوف على المال. الخوف على الشهوات. الغباء وانغلاق الفكر.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "التقاليد.", "e": "التقاليد."}, {"s": "الجبن.", "e": "الجبن."}, {"s": "القبلية.", "e": "القبلية."}, {"s": "الكبر.", "e": "الكبر."}, {"s": "الخوف على", "e": "على السيادة."}, {"s": "الخوف على", "e": "على المال."}, {"s": "الخوف على", "e": "على الشهوات."}, {"s": "الغباء وانغلاق", "e": "وانغلاق الفكر."}]}], "marks": [{"t": "focus", "w": "موانع"}], "review": "قائمة مغلقة: عمود القسم", "src": "من الاسباب التي منعت بعض الناس من دخول الاسلام القبليه"},
+ {"id": "c35", "sectionId": "s5", "level": 2, "anchor": "لماذا نعرفها", "pattern": "calm", "q": "لماذا يدرس الداعية موانع الإيمان عند أهل مكة؟", "a": "لأنها سنن في الفطرة النفسية للبشر تتكرر في كل زمان؛ نعرفها لنعرف كيف نقاومها.", "blocks": [{"type": "ans", "s": "لأنها سنن", "e": "كيف نقاومها.", "core": true}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "نعرفها عشان نعرف نقاوامها ازاي"},
+ {"id": "c36", "sectionId": "s5", "level": 3, "anchor": "قول أبي جهل", "pattern": "calm", "q": "ماذا قال أبو جهل في سبب رفضه الإيمان؟", "a": "تنافسنا مع بني عبد مناف حتى تساوينا، فقالوا: منا نبي! «تنازعنا نحن وبنو عبد مناف الشرف… حتى إذا كنا كفرسي رهان… فمتى ندرك هذه؟ والله لا نؤمن به أبدًا»: مانع القبلية.", "blocks": [{"type": "ans", "s": "تنافسنا مع", "e": "منا نبي!", "core": true}, {"type": "wajh", "s": "«تنازعنا نحن", "e": "مانع القبلية."}], "marks": [{"t": "focus", "w": "قال"}], "review": "", "src": "تنازعنا نحن وبنو عبد مناف الشرف"},
+ {"id": "c37", "sectionId": "s5", "level": 3, "anchor": "مدخل القبلية", "pattern": "method", "q": "ما أمثلة استغلال الأعداء للتعصب القبلي والقومي كما ذكرها الشيخ؟", "a": "الدولة العثمانية: عرب وأتراك. الجزائر: عرب وبربر. المدينة: شاس بن قيس بين الأوس والخزرج.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "الدولة العثمانية:", "e": "الدولة العثمانية:", "ds": "عرب وأتراك.", "de": "عرب وأتراك."}, {"s": "الجزائر:", "e": "الجزائر:", "ds": "عرب وبربر.", "de": "عرب وبربر."}, {"s": "المدينة:", "e": "المدينة:", "ds": "شاس بن", "de": "الأوس والخزرج."}]}], "marks": [{"t": "focus", "w": "أمثلة"}], "review": "", "src": "النقطه التي دخل منها اليهود والانجليز لاسقاط الدوله العثمانيه"},
+ {"id": "c38", "sectionId": "s5", "level": 3, "anchor": "أبى واستكبر", "pattern": "quran", "q": "﴿إِلَّا إِبْلِيسَ أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ﴾ [البقرة: 34]\nما الذي استنبطه الشيخ منها؟", "a": "أن الكبر يقود إلى الكفر.", "blocks": [{"type": "ans", "s": "أن الكبر", "e": "إلى الكفر.", "core": true}], "marks": [{"t": "focus", "w": "استنبطه"}], "review": "", "src": "يعني واضح ان الكبر يقود الى الكفر"},
+ {"id": "c39", "sectionId": "s5", "level": 2, "anchor": "تعريف الكبر", "pattern": "calm", "q": "كيف عرّف النبي ﷺ الكبر، وما معنى طرفيه؟", "a": "«الكبر بطر الحق وغمط الناس». بطر الحق: تعرفه ثم تنكره؛ وغمط الناس: احتقارهم.", "blocks": [{"type": "def", "s": "«الكبر بطر", "e": "وغمط الناس».", "core": true}, {"type": "wajh", "s": "بطر الحق:", "e": "الناس: احتقارهم."}], "marks": [{"t": "focus", "w": "عرّف"}], "review": "", "src": "كبر بطر الحق وغمط الناس"},
+ {"id": "c40", "sectionId": "s5", "level": 3, "anchor": "رجل من القريتين", "pattern": "quran", "q": "﴿وَقَالُوا لَوْلَا نُزِّلَ هَٰذَا الْقُرْآنُ عَلَىٰ رَجُلٍ مِّنَ الْقَرْيَتَيْنِ عَظِيمٍ﴾ [الزخرف: 31]\nمن قصدوا، وما خللهم؟", "a": "الوليد بن المغيرة في مكة وعروة بن مسعود الثقفي في الطائف. يقيسون العظمة بكثرة الأموال لا بالأخلاق والدين.", "blocks": [{"type": "ans", "s": "الوليد بن", "e": "في الطائف.", "core": true}, {"type": "wajh", "s": "يقيسون العظمة", "e": "بالأخلاق والدين."}], "marks": [{"t": "focus", "w": "قصدوا"}], "review": "", "src": "والعظيم في الطائف هو عروه ابن مسعود"},
+ {"id": "c41", "sectionId": "s5", "level": 3, "anchor": "سأصرف عن آياتي", "pattern": "quran", "q": "﴿سَأَصْرِفُ عَنْ آيَاتِيَ الَّذِينَ يَتَكَبَّرُونَ فِي الْأَرْضِ بِغَيْرِ الْحَقِّ﴾ [الأعراف: 146]\nما مصير المتكبر بدلالتها؟", "a": "يستحيل أن يتبع الحق، والله بنفسه يصرفه عن آياته.", "blocks": [{"type": "ans", "s": "يستحيل أن", "e": "عن آياته.", "core": true}], "marks": [{"t": "focus", "w": "مصير"}], "review": "", "src": "ساصرف عن اياتي الذين يتكبرون في الارض بغير الحق"},
+ {"id": "c42", "sectionId": "s5", "level": 4, "anchor": "الخوف على الحكم", "pattern": "calm", "q": "لماذا كان الخوف على السيادة مانعًا لزعماء مكة؟", "a": "لأن الإسلام يحكّم الله في أمور العباد، فيسحب البساط من تحت أقدام الزعماء كأبي سفيان.", "blocks": [{"type": "ans", "s": "لأن الإسلام", "e": "كأبي سفيان.", "core": true}], "marks": [{"t": "focus", "w": "السيادة"}], "review": "", "src": "سيسحب البساط من تحت اقدام الزعماء"},
+ {"id": "c43", "sectionId": "s5", "level": 4, "anchor": "الخوف على المال", "pattern": "calm", "q": "كيف كان الخوف على المال مانعًا من الإسلام في مكة؟", "a": "خافوا أن تتحول مكة الآمنة إلى بلد حروب، وأن يقاطعها المشركون أو يحاصروها. وقد حدث حين أسلم ثمامة بن أثال فمنع الطعام عن مكة.", "blocks": [{"type": "ans", "s": "خافوا أن", "e": "أو يحاصروها.", "core": true}, {"type": "wajh", "s": "وقد حدث", "e": "عن مكة."}], "marks": [{"t": "focus", "w": "المال"}], "review": "", "src": "منع الطعام عن مكه فتاذت مكه"},
+ {"id": "c44", "sectionId": "s5", "level": 2, "anchor": "الشهوات", "pattern": "calm", "q": "ما العلاقة بين الانغماس في الشهوات وحرب الإسلام؟", "a": "على قدر انغماس الرجل في شهواته يكون حربه للإسلام. فالدعوات التي تمنع الزنا والإباحية والظلم لا بد أن تُحارب.", "blocks": [{"type": "rule", "s": "على قدر", "e": "حربه للإسلام.", "core": true}, {"type": "wajh", "s": "فالدعوات التي", "e": "أن تُحارب."}], "marks": [{"t": "focus", "w": "العلاقة"}], "review": "", "src": "على قدر انغماس الرجل في شهواته على قدر حربه للاسلام"},
+ {"id": "c45", "sectionId": "s5", "level": 3, "anchor": "لفسدتا", "pattern": "quran", "q": "﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾ [الأنبياء: 22]\nكيف وصف الشيخ قضية التوحيد بها؟", "a": "قضية عقلية بحتة، ومعها ﴿إِذًا لَّذَهَبَ كُلُّ إِلَٰهٍ بِمَا خَلَقَ﴾.", "blocks": [{"type": "ans", "s": "قضية عقلية", "e": "بِمَا خَلَقَ﴾.", "core": true}], "marks": [{"t": "focus", "w": "وصف"}], "review": "", "src": "لو كان فيهما الهه الا الله لفسدتا"},
+ {"id": "c46", "sectionId": "s5", "level": 3, "anchor": "قل لمن الأرض", "pattern": "quran", "q": "﴿قُل لِّمَنِ الْأَرْضُ وَمَن فِيهَا إِن كُنتُمْ تَعْلَمُونَ ۝ سَيَقُولُونَ لِلَّهِ﴾ [المؤمنون: 84–85]\nما التناقض الذي كشفته عند المشركين؟", "a": "يعترفون بأن الله المتصرف في كل شيء، ثم يحكّمون غيره.", "blocks": [{"type": "ans", "s": "يعترفون بأن", "e": "يحكّمون غيره.", "core": true}], "marks": [{"t": "focus", "w": "التناقض"}], "review": "", "src": "قل لمن الارض ومن فيها ان كنتم تعلمون سيقولون لله"},
+ {"id": "c47", "sectionId": "s5", "level": 3, "anchor": "أبعث الله بشرًا", "pattern": "quran", "q": "﴿وَمَا مَنَعَ النَّاسَ أَن يُؤْمِنُوا إِذْ جَاءَهُمُ الْهُدَىٰ إِلَّا أَن قَالُوا أَبَعَثَ اللَّهُ بَشَرًا رَّسُولًا﴾ [الإسراء: 94]\nما الرد الإلهي عليهم في الآية التالية؟", "a": "﴿قُل لَّوْ كَانَ فِي الْأَرْضِ مَلَائِكَةٌ يَمْشُونَ مُطْمَئِنِّينَ لَنَزَّلْنَا عَلَيْهِم مِّنَ السَّمَاءِ مَلَكًا رَّسُولًا﴾.", "blocks": [{"type": "ans", "s": "﴿قُل لَّوْ", "e": "مَلَكًا رَّسُولًا﴾.", "core": true}], "marks": [{"t": "focus", "w": "الرد"}], "review": "", "src": "الا ان قالوا ابعث الله بشرا رسولا"},
+ {"id": "c48", "sectionId": "s5", "level": 2, "anchor": "لماذا بشر", "pattern": "calm", "q": "لماذا كان الرسول بشرًا لا ملكًا بحسب الشيخ؟", "a": "ليُقتدى به؛ لو كان ملكًا لقال الناس في كل طاعة: هو ملك وأنا بشر. ولو جاء ملك في صورة بشر لالتبس الأمر: ﴿وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ﴾.", "blocks": [{"type": "ans", "s": "ليُقتدى به؛", "e": "وأنا بشر.", "core": true}, {"type": "wajh", "s": "ولو جاء", "e": "مَّا يَلْبِسُونَ﴾."}], "marks": [{"t": "focus", "w": "بشرًا"}], "review": "", "src": "لو نازل ملك ازاي هتعرف تقلده"},
+ {"id": "c49", "sectionId": "s5", "level": 3, "anchor": "لقضي الأمر", "pattern": "quran", "q": "﴿وَلَوْ أَنزَلْنَا مَلَكًا لَّقُضِيَ الْأَمْرُ ثُمَّ لَا يُنظَرُونَ﴾ [الأنعام: 8]\nما السنة التي تدل عليها؟", "a": "أن الملك إذا نزل على قوم كذّبوا رسولهم نزل بالعذاب والهلاك.", "blocks": [{"type": "ans", "s": "أن الملك", "e": "بالعذاب والهلاك.", "core": true}], "marks": [{"t": "focus", "w": "السنة"}], "review": "", "src": "ولو انزلنا ملكا لقضي الامر ثم لا ينظرون"},
+ {"id": "c50", "sectionId": "s5", "level": 3, "anchor": "لا يبعث الله", "pattern": "quran", "q": "﴿وَأَقْسَمُوا بِاللَّهِ جَهْدَ أَيْمَانِهِمْ ۙ لَا يَبْعَثُ اللَّهُ مَن يَمُوتُ ۚ بَلَىٰ وَعْدًا عَلَيْهِ حَقًّا﴾ [النحل: 38]\nما سبب إنكارهم البعث عند الشيخ؟", "a": "يقيسون الأمر بمقاييسهم المحدودة، ولو أدركوا قدرة الله لعلموا أنه لا يعجزه شيء.", "blocks": [{"type": "ans", "s": "يقيسون الأمر", "e": "يعجزه شيء.", "core": true}], "marks": [{"t": "focus", "w": "سبب"}], "review": "", "src": "واقسموا بالله جهد ايمانهم لا يبعث الله من يموت"},
+ {"id": "c51", "sectionId": "s5", "level": 5, "anchor": "العظم الرميم", "pattern": "calm", "q": "ماذا فعل العاص بن وائل — أو أُبيّ بن خلف — بالعظم الرميم، وبم أجابه النبي ﷺ؟", "a": "فتّته وذرّاه وقال: أتزعم أن الله يبعث هذا؟ فقال ﷺ: «نعم، يميتك الله ثم يبعثك ثم يحشرك إلى النار».", "blocks": [{"type": "ans", "s": "فتّته وذرّاه", "e": "يبعث هذا؟", "core": true}, {"type": "wajh", "s": "فقال ﷺ:", "e": "إلى النار»."}], "marks": [{"t": "focus", "w": "أجابه"}], "review": "", "src": "يميتك الله تعالى ثم يبعثك ثم يحشرك الى النار"},
+ {"id": "c52", "sectionId": "s5", "level": 2, "anchor": "أدلة يس", "pattern": "method", "q": "ما أدلة البعث العقلية في خواتيم سورة يس كما رتّبها الشيخ؟", "a": "بدء الخلق: ﴿يُحْيِيهَا الَّذِي أَنشَأَهَا أَوَّلَ مَرَّةٍ﴾. المتناقضات: نار من الشجر الأخضر. خالق السماوات أقدر على خلق مثلهم. الخلاصة: ﴿إِنَّمَا أَمْرُهُ… كُن فَيَكُونُ﴾.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "بدء الخلق:", "e": "أَوَّلَ مَرَّةٍ﴾."}, {"s": "المتناقضات: نار", "e": "الشجر الأخضر."}, {"s": "خالق السماوات", "e": "خلق مثلهم."}, {"s": "الخلاصة: ﴿إِنَّمَا", "e": "كُن فَيَكُونُ﴾."}]}], "marks": [{"t": "focus", "w": "أدلة"}], "review": "", "src": "الذي جعل لكم من الشجر الاخضر نارا"},
+ {"id": "c53", "sectionId": "s5", "level": 3, "anchor": "أكبر من خلق الناس", "pattern": "quran", "q": "﴿لَخَلْقُ السَّمَاوَاتِ وَالْأَرْضِ أَكْبَرُ مِنْ خَلْقِ النَّاسِ﴾ [غافر: 57]\nكيف استدل بها الشيخ على البعث؟", "a": "من خلق السماوات والأرض قادر على خلق الإنسان من باب أولى.", "blocks": [{"type": "ans", "s": "من خلق", "e": "باب أولى.", "core": true}], "marks": [{"t": "focus", "w": "استدل"}], "review": "", "src": "لخلق السماوات والارض اكبر من خلق الناس"},
+ {"id": "c54", "sectionId": "s5", "level": 3, "anchor": "تعمى القلوب", "pattern": "quran", "q": "﴿فَإِنَّهَا لَا تَعْمَى الْأَبْصَارُ وَلَٰكِن تَعْمَى الْقُلُوبُ الَّتِي فِي الصُّدُورِ﴾ [الحج: 46]\nفي أي سياق ذكرها الشيخ؟", "a": "في اعتراض أهل مكة على القرآن — شعر وسحر وكهانة — وهم أعلم الناس بالعربية.", "blocks": [{"type": "ans", "s": "في اعتراض", "e": "الناس بالعربية.", "core": true}], "marks": [{"t": "focus", "w": "سياق"}], "review": "", "src": "قالوا عن القران انه شعر وقالوا عليه سحر"},
+ {"id": "c55", "sectionId": "s6", "level": 3, "anchor": "ودوا لو تكفرون", "pattern": "quran", "q": "﴿وَدُّوا لَوْ تَكْفُرُونَ كَمَا كَفَرُوا فَتَكُونُونَ سَوَاءً﴾ [النساء: 89]\nما السنة التي استشهد بها الشيخ عليها؟", "a": "الحرب بين الحق والباطل سنة ماضية إلى يوم القيامة.", "blocks": [{"type": "ans", "s": "الحرب بين", "e": "يوم القيامة.", "core": true}], "marks": [{"t": "focus", "w": "السنة"}], "review": "", "src": "ودوا لو تكفرون كما كفروا فتكونون سواء"},
+ {"id": "c56", "sectionId": "s6", "level": 1, "anchor": "القانون", "pattern": "calm", "q": "ما القانون الذي طلب الشيخ حفظه في الدعوات؟", "a": "الدعوات الصحيحة لا بد أن تُحارب، ويجتمع عليها أهل الباطل. قد تُؤجل المعركة أو تأخذ صورًا مختلفة، لكن لا بد لها من الحدوث.", "blocks": [{"type": "rule", "s": "الدعوات الصحيحة", "e": "أهل الباطل.", "core": true}, {"type": "wajh", "s": "قد تُؤجل", "e": "من الحدوث."}], "marks": [{"t": "focus", "w": "القانون"}], "review": "", "src": "الدعوات الصحيحه لابد ان تحارب"},
+ {"id": "c57", "sectionId": "s6", "level": 3, "anchor": "أتواصوا به", "pattern": "quran", "q": "﴿أَتَوَاصَوْا بِهِ ۚ بَلْ هُمْ قَوْمٌ طَاغُونَ﴾ [الذاريات: 53]\nما الذي فسّره الشيخ بها؟", "a": "تكرار أساليب صدّ الدعوة نفسها في كل زمان مع اختلافات طفيفة.", "blocks": [{"type": "ans", "s": "تكرار أساليب", "e": "اختلافات طفيفة.", "core": true}], "marks": [{"t": "focus", "w": "فسّره"}], "review": "", "src": "اتواصوا به بل هم قوم طاغون"},
+ {"id": "c58", "sectionId": "s6", "level": 2, "anchor": "المرحلة السلمية", "pattern": "method", "q": "ما المحاولات السلمية التي بدأت بها قريش لصدّ الدعوة؟", "a": "تحييد الأنصار: أبو طالب. الإعلام: تشويه الداعية. الإعلام: تشويه الدعوة. الإعلام: شغل الناس بالباطل.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "تحييد الأنصار:", "e": "أبو طالب."}, {"s": "الإعلام: تشويه", "e": "تشويه الداعية."}, {"s": "الإعلام: تشويه", "e": "تشويه الدعوة."}, {"s": "الإعلام: شغل", "e": "الناس بالباطل."}]}], "marks": [{"t": "focus", "w": "المحاولات"}], "review": "", "src": "كانت مرحله المحاولات السلميه"},
+ {"id": "c59", "sectionId": "s7", "level": 5, "anchor": "شكوى قريش", "pattern": "calm", "q": "بماذا شكت قريش النبي ﷺ إلى أبي طالب؟", "a": "«إن ابن أخيك هذا قد آذانا في نادينا ومسجدنا فانهَهُ عنا». فتأثر أبو طالب وطلب منه الكف عن أذاهم.", "blocks": [{"type": "ans", "s": "«إن ابن", "e": "فانهَهُ عنا».", "core": true}, {"type": "wajh", "s": "فتأثر أبو", "e": "عن أذاهم."}], "marks": [{"t": "focus", "w": "شكت"}], "review": "", "src": "ان ابن اخيك هذا قد اذانا في نادينا ومسجدنا"},
+ {"id": "c60", "sectionId": "s7", "level": 3, "anchor": "الشمس والشعلة", "pattern": "calm", "q": "بماذا أجاب النبي ﷺ حين طلب منه أبو طالب الكف؟", "a": "«ترون هذه الشمس؟ فما أنا بأقدر على أن أدع ذلك». «…منكم على أن تشعلوا منها شعلة»، قالها رافعًا بصره إلى السماء. وهي غير رواية «لو وضعوا الشمس في يميني…» المشهورة التي في إسنادها ضعف.", "blocks": [{"type": "ans", "s": "«ترون هذه", "e": "أدع ذلك».", "core": true}, {"type": "wajh", "s": "«…منكم على", "e": "إلى السماء."}, {"type": "edit", "s": "وهي غير", "e": "إسنادها ضعف."}], "marks": [{"t": "focus", "w": "أجاب"}], "review": "", "src": "ترون هذه الشمس قالوا نعم"},
+ {"id": "c61", "sectionId": "s7", "level": 3, "anchor": "تحوّل أبي طالب", "pattern": "calm", "q": "كيف تغيّر موقف أبي طالب بعد جواب النبي ﷺ؟", "a": "قال: «والله ما كذب ابن أخي قط، فارجعوا راشدين». تغيّر مئة درجة لما رأى ثباته.", "blocks": [{"type": "ans", "s": "قال: «والله", "e": "فارجعوا راشدين».", "core": true}, {"type": "wajh", "s": "تغيّر مئة", "e": "رأى ثباته."}], "marks": [{"t": "focus", "w": "تغيّر"}], "review": "", "src": "والله ما كذب ابن اخي"},
+ {"id": "c62", "sectionId": "s7", "level": 2, "anchor": "عدوى الصلابة", "pattern": "calm", "q": "ما أثر صلابة الداعية في من حوله؟", "a": "تنتقل صلابته انتقالًا طبيعيًّا إلى أتباعه وأحبابه. بل انتقلت إلى أبي طالب الكافر الذي لا يرجو جنة؛ فكيف بالمؤمنين؟", "blocks": [{"type": "rule", "s": "تنتقل صلابته", "e": "أتباعه وأحبابه.", "core": true}, {"type": "wajh", "s": "بل انتقلت", "e": "فكيف بالمؤمنين؟"}], "marks": [{"t": "focus", "w": "أثر"}], "review": "", "src": "تنتقل هذه الصلابه انتقالا طبيعيا منه الى اتباعه"},
+ {"id": "c63", "sectionId": "s7", "level": 2, "anchor": "العدو يخاف", "pattern": "calm", "q": "ما الذي قاله الشيخ عن العدو الذي يكثر من الحراسة والتحصينات؟", "a": "اعلم أنه يخاف منك أكثر مما تخاف منه، فلا تهتز. فالعدو المدجج إذا رأى داعية صلبًا يتزلزل كيانه.", "blocks": [{"type": "ans", "s": "اعلم أنه", "e": "فلا تهتز.", "core": true}, {"type": "wajh", "s": "فالعدو المدجج", "e": "يتزلزل كيانه."}], "marks": [{"t": "focus", "w": "الحراسة"}], "review": "", "src": "اعلم انه يخاف منك اكثر مما تخاف انت منه"},
+ {"id": "c64", "sectionId": "s8", "level": 2, "anchor": "محاور الإعلام", "pattern": "method", "q": "ما المحاور الثلاثة التي استخدمت فيها قريش الإعلام ضد الدعوة؟", "a": "تشويه صورة الداعية. تشويه الدعوة ذاتها. شغل الناس بالباطل.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "تشويه صورة", "e": "صورة الداعية."}, {"s": "تشويه الدعوة", "e": "الدعوة ذاتها."}, {"s": "شغل الناس", "e": "الناس بالباطل."}]}], "marks": [{"t": "focus", "w": "المحاور"}], "review": "", "src": "استخدموا الاعلام في ثلاثه محاور"},
+ {"id": "c65", "sectionId": "s8", "level": 4, "anchor": "تحالف الأعداء", "pattern": "calm", "q": "ما الملاحظة التي ذكرها الشيخ عن قادة الحرب الإعلامية؟", "a": "تحالف قبائل متعادية: أبو لهب من بني هاشم والوليد من بني مخزوم. اجتمعوا في خطة واحدة لحرب الإسلام رغم عداوة قبيلتيهما.", "blocks": [{"type": "ans", "s": "تحالف قبائل", "e": "بني مخزوم.", "core": true}, {"type": "wajh", "s": "اجتمعوا في", "e": "عداوة قبيلتيهما."}], "marks": [{"t": "focus", "w": "الملاحظة"}], "review": "", "src": "ده تحالف من قبائل مختلفه لحرب الاسلام"},
+ {"id": "c66", "sectionId": "s8", "level": 3, "anchor": "غاية المؤتمر", "pattern": "calm", "q": "ما غاية الوليد بن المغيرة من المؤتمر قبل الموسم؟", "a": "«فأجمعوا فيه رأيًا واحدًا ولا تختلفوا فيكذّب بعضكم بعضًا». ليكون قولهم مقنعًا لوفود العرب.", "blocks": [{"type": "ans", "s": "«فأجمعوا فيه", "e": "بعضكم بعضًا».", "core": true}, {"type": "wajh", "s": "ليكون قولهم", "e": "لوفود العرب."}], "marks": [{"t": "focus", "w": "غاية"}], "review": "", "src": "فاجمعوا فيه رايا واحدا ولا تختلفوا"},
+ {"id": "c67", "sectionId": "s8", "level": 5, "anchor": "ردود الوليد", "pattern": "method", "q": "كيف ردّ الوليد اقتراحات قريش في وصف النبي ﷺ؟", "a": "كاهن: ما هو بزمزمة الكاهن ولا سجعه. مجنون: ما هو بخنقه ولا وسوسته. شاعر: عرفنا الشعر كله. ساحر: ما هو بنفثه ولا عقده.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "كاهن:", "e": "كاهن:", "ds": "ما هو", "de": "ولا سجعه."}, {"s": "مجنون:", "e": "مجنون:", "ds": "ما هو", "de": "ولا وسوسته."}, {"s": "شاعر:", "e": "شاعر:", "ds": "عرفنا الشعر", "de": "الشعر كله."}, {"s": "ساحر:", "e": "ساحر:", "ds": "ما هو", "de": "ولا عقده."}]}], "marks": [{"t": "focus", "w": "ردّ"}], "review": "", "src": "ما هو بكاهن لقد رايت الكهان"},
+ {"id": "c68", "sectionId": "s8", "level": 3, "anchor": "إن لقوله لحلاوة", "pattern": "calm", "q": "ماذا قال الوليد بن المغيرة في وصف القرآن؟", "a": "«والله إن لقوله لحلاوة، وإن أصله لعذق، وإن فرعه لجناة». العذق: النخلة؛ والجناة: ما يُجنى من الثمر.", "blocks": [{"type": "ans", "s": "«والله إن", "e": "فرعه لجناة».", "core": true}, {"type": "def", "s": "العذق: النخلة؛", "e": "من الثمر."}], "marks": [{"t": "focus", "w": "قال"}], "review": "", "src": "والله ان لقوله لحلاوه"},
+ {"id": "c69", "sectionId": "s8", "level": 3, "anchor": "أقرب القول", "pattern": "calm", "q": "ما القول الذي اختاره الوليد في النبي ﷺ، ولماذا؟", "a": "«ساحر جاء بقول هو سحر، يفرّق به بين المرء وأبيه وأخيه وزوجه وعشيرته». مع علمه أنه كذب، لأنه أقرب كذبة تنطلي على الناس.", "blocks": [{"type": "ans", "s": "«ساحر جاء", "e": "وزوجه وعشيرته».", "core": true}, {"type": "wajh", "s": "مع علمه", "e": "على الناس."}], "marks": [{"t": "focus", "w": "اختاره"}], "review": "", "src": "وان اقرب القول ان تقولوا ساحر"},
+ {"id": "c70", "sectionId": "s8", "level": 3, "anchor": "ذرني ومن خلقت وحيدا", "pattern": "quran", "q": "﴿إِنَّهُ فَكَّرَ وَقَدَّرَ ۝ فَقُتِلَ كَيْفَ قَدَّرَ… ثُمَّ أَدْبَرَ وَاسْتَكْبَرَ﴾ [المدثر: 18–23]\nما الحالة النفسية التي صوّرتها الآيات للوليد؟", "a": "صراع داخلي عنيف بين علمه بالحق وإنكاره له. وهكذا نفسية الكافر المضطربة.", "blocks": [{"type": "ans", "s": "صراع داخلي", "e": "وإنكاره له.", "core": true}, {"type": "wajh", "s": "وهكذا نفسية", "e": "الكافر المضطربة."}], "marks": [{"t": "focus", "w": "الحالة"}], "review": "", "src": "صراع نفسي داخلي عنيف بين علمه بالحق وبين انكاره له"},
+ {"id": "c71", "sectionId": "s8", "level": 1, "anchor": "لا يحبطنك إعلامهم", "pattern": "calm", "q": "ما الرسالة لكل الدعاة من فشل حملة الوليد الإعلامية؟", "a": "لا يحبطنّك سطوة إعلام المحاربين لدعوة الله. إمكانيات النبي ﷺ أقل بكثير، ووصل لأنه يقول الحق: ﴿وَلَا يَحْسَبَنَّ الَّذِينَ كَفَرُوا سَبَقُوا﴾.", "blocks": [{"type": "rule", "s": "لا يحبطنّك", "e": "لدعوة الله.", "core": true}, {"type": "wajh", "s": "إمكانيات النبي", "e": "كَفَرُوا سَبَقُوا﴾."}], "marks": [{"t": "focus", "w": "الرسالة"}], "review": "", "src": "لا يحبطنك سطوه اعلام المحاربين"},
+ {"id": "c72", "sectionId": "s9", "level": 2, "anchor": "تشويه الدعوة", "pattern": "calm", "q": "ما المحور الثاني لحرب الإعلام، ولماذا لجأوا إليه؟", "a": "تشويه الدعوة ذاتها والطعن في أصلها. فحتى لو لم يعترض الناس على شخص الداعية اعترضوا على كلامه.", "blocks": [{"type": "ans", "s": "تشويه الدعوة", "e": "في أصلها.", "core": true}, {"type": "wajh", "s": "فحتى لو", "e": "على كلامه."}], "marks": [{"t": "focus", "w": "المحور"}], "review": "", "src": "المحور الثاني كان تشويه الدعوه ذاتها"},
+ {"id": "c73", "sectionId": "s9", "level": 3, "anchor": "إفك وأساطير", "pattern": "quran", "q": "﴿وَقَالُوا أَسَاطِيرُ الْأَوَّلِينَ اكْتَتَبَهَا فَهِيَ تُمْلَىٰ عَلَيْهِ بُكْرَةً وَأَصِيلًا﴾ [الفرقان: 5]\nلماذا تسقط هذه التهمة؟", "a": "لأنهم يعلمون أنه أمّي لا يقرأ، ولم يغادر مكة إلا قليلًا ولا وحده.", "blocks": [{"type": "ans", "s": "لأنهم يعلمون", "e": "ولا وحده.", "core": true}], "marks": [{"t": "focus", "w": "تسقط"}], "review": "", "src": "اساطير الاولين اكتتبها فهي تملى عليه"},
+ {"id": "c74", "sectionId": "s9", "level": 3, "anchor": "لسان أعجمي", "pattern": "quran", "q": "﴿لِّسَانُ الَّذِي يُلْحِدُونَ إِلَيْهِ أَعْجَمِيٌّ وَهَٰذَا لِسَانٌ عَرَبِيٌّ مُّبِينٌ﴾ [النحل: 103]\nعلى أي تهمة ردّت؟", "a": "دعوى أن غلامًا نصرانيًّا أعجميًّا يعلّم النبي ﷺ القرآن.", "blocks": [{"type": "ans", "s": "دعوى أن", "e": "ﷺ القرآن.", "core": true}], "marks": [{"t": "focus", "w": "تهمة"}], "review": "", "src": "لسان الذي الحدون اليه اعجمي"},
+ {"id": "c75", "sectionId": "s9", "level": 3, "anchor": "كل ممزق", "pattern": "quran", "q": "﴿هَلْ نَدُلُّكُمْ عَلَىٰ رَجُلٍ يُنَبِّئُكُمْ إِذَا مُزِّقْتُمْ كُلَّ مُمَزَّقٍ إِنَّكُمْ لَفِي خَلْقٍ جَدِيدٍ ۝ أَفْتَرَىٰ عَلَى اللَّهِ كَذِبًا﴾ [سبأ: 7–8]\nما المفارقة في اتهامهم هنا؟", "a": "يتهمون بالكذب من كانوا يسمّونه الصادق الأمين.", "blocks": [{"type": "ans", "s": "يتهمون بالكذب", "e": "الصادق الأمين.", "core": true}], "marks": [{"t": "focus", "w": "المفارقة"}], "review": "", "src": "تخيل اهل مكه يدعون على رسول الله صلى الله عليه وسلم الكذب"},
+ {"id": "c76", "sectionId": "s9", "level": 4, "anchor": "يفرّق الأهل", "pattern": "calm", "q": "كيف ردّ الشيخ على تهمة أن الإسلام «يفرّق بين المرء وزوجه وأهله»؟", "a": "ما جاء دين يجمع الناس كالإسلام، لكنه يجمعهم على أساس واحد هو العقيدة. وهذا الأساس الذي يستوي فيه أهل الأرض هو ما تأباه قريش.", "blocks": [{"type": "ans", "s": "ما جاء", "e": "هو العقيدة.", "core": true}, {"type": "wajh", "s": "وهذا الأساس", "e": "تأباه قريش."}], "marks": [{"t": "focus", "w": "ردّ"}], "review": "", "src": "هذا دين يفرق بين المرء وزوجه"},
+ {"id": "c77", "sectionId": "s9", "level": 4, "anchor": "تهم اليوم", "pattern": "method", "q": "ما التهم المعاصرة للإسلام التي ذكرها الشيخ، وما الرد؟", "a": "الإرهاب: وما جاء دين يدعو إلى الرحمة مثله. الجمود الفكري: وما جاء دين يدعو إلى التفكر مثله. التخلف العقلي: وما جاء دين يدعو إلى التعلم وعمارة الأرض مثله.", "blocks": [{"type": "steps", "seq": false, "items": [{"s": "الإرهاب:", "e": "الإرهاب:", "ds": "وما جاء", "de": "الرحمة مثله."}, {"s": "الجمود الفكري:", "e": "الجمود الفكري:", "ds": "وما جاء", "de": "التفكر مثله."}, {"s": "التخلف العقلي:", "e": "التخلف العقلي:", "ds": "وما جاء", "de": "الأرض مثله."}]}], "marks": [{"t": "focus", "w": "التهم"}], "review": "", "src": "يتهمون الاسلام بانه دين الارهاب"},
+ {"id": "c78", "sectionId": "s10", "level": 2, "anchor": "شغل الناس بالباطل", "pattern": "calm", "q": "ما المحور الثالث لحرب الإعلام، ولماذا هو مؤثر؟", "a": "شغل الناس بالباطل، وهو غير مباشر لكنه مؤثر جدًّا. القلب المنشغل باللهو يصعب أن يلتفت إلى دعوة جادة.", "blocks": [{"type": "ans", "s": "شغل الناس", "e": "مؤثر جدًّا.", "core": true}, {"type": "wajh", "s": "القلب المنشغل", "e": "دعوة جادة."}], "marks": [{"t": "focus", "w": "المحور"}], "review": "", "src": "هو شغل الناس بالباطل"},
+ {"id": "c79", "sectionId": "s10", "level": 3, "anchor": "شهادة النضر", "pattern": "calm", "q": "ماذا قال النضر بن الحارث لقريش عن النبي ﷺ؟", "a": "شهد أنه ليس بساحر ولا كاهن ولا شاعر ولا مجنون. كان فيهم أرضاهم وأصدقهم وأعظمهم أمانة؛ «فانظروا في شأنكم، فإنه والله لقد نزل بكم أمر عظيم».", "blocks": [{"type": "ans", "s": "شهد أنه", "e": "ولا مجنون.", "core": true}, {"type": "wajh", "s": "كان فيهم", "e": "أمر عظيم»."}], "marks": [{"t": "focus", "w": "قال"}], "review": "", "src": "لقد نزل بكم امر ما اوتيتم له بحيله"},
+ {"id": "c80", "sectionId": "s10", "level": 2, "anchor": "لماذا الإلهاء", "pattern": "calm", "q": "لماذا لجأ أهل الباطل إلى الإلهاء بدل الطعن المباشر؟", "a": "لأن الدعاة عادةً على صورة طيبة تفوق أهل الباطل، والرسالة توافق الفطرة. فيصعب على الناس قبول الطعن في الداعية أو في الرسالة.", "blocks": [{"type": "ans", "s": "لأن الدعاة", "e": "توافق الفطرة.", "core": true}, {"type": "wajh", "s": "فيصعب على", "e": "في الرسالة."}], "marks": [{"t": "focus", "w": "لماذا"}], "review": "", "src": "الدعاء الى الله عز وجل عاده ما يكونون على صوره طيبه"},
+ {"id": "c81", "sectionId": "s10", "level": 5, "anchor": "خطة النضر", "pattern": "method", "q": "ما خطوات خطة النضر بن الحارث في الإلهاء؟", "a": "سافر إلى الحيرة في العراق. تعلّم أحاديث ملوك الفرس ورستم وإسفنديار. جلس بجوار مجالس النبي ﷺ يحدّث بالهزل. اشترى مغنيات وراقصات يسلّطهن على من مال إلى الإسلام.", "blocks": [{"type": "steps", "seq": true, "items": [{"s": "سافر إلى", "e": "في العراق."}, {"s": "تعلّم أحاديث", "e": "ورستم وإسفنديار."}, {"s": "جلس بجوار", "e": "يحدّث بالهزل."}, {"s": "اشترى مغنيات", "e": "إلى الإسلام."}]}], "marks": [{"t": "focus", "w": "خطوات"}], "review": "", "src": "اخذ النظر بن الحارث يتعلم احاديث ملوك الفرس"},
+ {"id": "c82", "sectionId": "s10", "level": 4, "anchor": "ما محمد بأحسن حديثًا", "pattern": "calm", "q": "ماذا كان النضر يقول وهو يحدّث الناس بجوار مجلس النبي ﷺ؟", "a": "«والله ما محمد بأحسن حديثًا مني».", "blocks": [{"type": "ans", "s": "«والله ما", "e": "حديثًا مني».", "core": true}], "marks": [{"t": "focus", "w": "يقول"}], "review": "", "src": "والله ما محمد باحسن حديثا مني"},
+ {"id": "c83", "sectionId": "s10", "level": 4, "anchor": "مواسم النشاط", "pattern": "calm", "q": "متى كان النضر ينشط في ملهياته؟", "a": "كلما نشط النبي ﷺ، وفي المواسم الدينية كالحج.", "blocks": [{"type": "ans", "s": "كلما نشط", "e": "الدينية كالحج.", "core": true}], "marks": [{"t": "focus", "w": "متى"}], "review": "", "src": "كلما نشط رسول الله صلى الله عليه وسلم نشط النضر بن الحارث"},
+ {"id": "c84", "sectionId": "s10", "level": 3, "anchor": "لهو الحديث", "pattern": "quran", "q": "﴿وَمِنَ النَّاسِ مَن يَشْتَرِي لَهْوَ الْحَدِيثِ لِيُضِلَّ عَن سَبِيلِ اللَّهِ بِغَيْرِ عِلْمٍ…﴾ [لقمان: 6]\nفيمن نزلت كما ذكر الشيخ؟", "a": "في النضر بن الحارث وأمثاله.", "blocks": [{"type": "ans", "s": "في النضر", "e": "الحارث وأمثاله.", "core": true}], "marks": [{"t": "focus", "w": "نزلت"}], "review": "", "src": "ومن الناس من يشتري لهو الحديث"},
+ {"id": "c85", "sectionId": "s10", "level": 3, "anchor": "ينفقون أموالهم", "pattern": "quran", "q": "﴿إِنَّ الَّذِينَ كَفَرُوا يُنفِقُونَ أَمْوَالَهُمْ لِيَصُدُّوا عَن سَبِيلِ اللَّهِ…﴾ [الأنفال: 36]\nما الذي ربطه الشيخ بها؟", "a": "بذل النضر المال والوقت والجهد والفكر للصد عن سبيل الله؛ وميزانيات هائلة لنشر المجون اليوم.", "blocks": [{"type": "ans", "s": "بذل النضر", "e": "المجون اليوم.", "core": true}], "marks": [{"t": "focus", "w": "ربطه"}], "review": "", "src": "ان الذين كفروا ينفقون اموالهم ليصدوا عن سبيل الله"},
+ {"id": "c86", "sectionId": "s10", "level": 2, "anchor": "رمضان", "pattern": "calm", "q": "ما الذي فسّره الشيخ بخطة النضر في زماننا؟", "a": "النشاط الإعلامي الرهيب في رمضان: أفلام ومسلسلات وأغانٍ وبرامج 24 ساعة. لأن الثورة الإيمانية في قلب المؤمن تلفت أنظار أهل الباطل فيتحركون بنشاط أكبر.", "blocks": [{"type": "ans", "s": "النشاط الإعلامي", "e": "24 ساعة.", "core": true}, {"type": "wajh", "s": "لأن الثورة", "e": "بنشاط أكبر."}], "marks": [{"t": "focus", "w": "فسّره"}], "review": "", "src": "النشاط الاعلامي الرهيب في شهر رمضان"},
+ {"id": "c87", "sectionId": "s10", "level": 5, "anchor": "فلسطين", "pattern": "calm", "q": "ما المثال المعاصر الذي ذكره الشيخ لخطة النضر في فلسطين؟", "a": "أن اليهود بثّوا مواد إباحية مجانًا لما رأوا إقبال الشباب على الجهاد. لعلمهم أن الشباب إذا انشغلوا باللهو ابتعدوا عن الله فهُزموا.", "blocks": [{"type": "ans", "s": "أن اليهود", "e": "على الجهاد.", "core": true}, {"type": "wajh", "s": "لعلمهم أن", "e": "الله فهُزموا."}], "marks": [{"t": "focus", "w": "المثال"}], "review": "كما ذكر الشيخ؛ لم يُتحقق من تفاصيله", "src": "اذاعوا على كل محطات التلفزيون في فلسطين"},
+ {"id": "c88", "sectionId": "s10", "level": 1, "anchor": "الخيط التالي", "pattern": "calm", "q": "ما الذي ينتظر الدعوة بعد فشل المحاولات السلمية؟", "a": "طرق أخبث لإنهاء الوجود الإسلامي في مكة. ودفاع المسلمين عن عقيدتهم، وتربية النبي ﷺ أصحابه على الثبات — في الدرس القادم.", "blocks": [{"type": "ans", "s": "طرق أخبث", "e": "في مكة.", "core": true}, {"type": "wajh", "s": "ودفاع المسلمين", "e": "الدرس القادم."}], "marks": [{"t": "focus", "w": "ينتظر"}], "review": "", "src": "ما زال في جعبتها طرق كثيره"}
 ];
-
-function downloadAnkiDeck() {
-  let content = ankiCards.map(([q, a]) => {
-    const clean = s => s.replace(/\t/g, ' ').replace(/\r?\n/g, '<br>');
-    return `${clean(q)}\t${clean(a)}`;
-  }).join('\n');
-  const BOM = '\uFEFF';
-  const blob = new Blob([BOM + content], { type: 'text/plain;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = 'بطاقات_أنكي_الدرس_السادس_الجهر_بالدعوة.txt';
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-}
 </script>
+<script>
+/* ===== رسم خريطة التوجيه ===== */
+(function(){
+  var M = MAP_DATA[0], box = document.getElementById('mindmap'); if(!box) return;
+  var c = document.createElement('div'); c.className = 'mm-center'; c.textContent = M.center; box.appendChild(c);
+  var br = document.createElement('div'); br.className = 'mm-branches';
+  M.nodes.forEach(function(n, i){
+    var row = document.createElement('div'); row.className = 'mm-node mm-n' + (i + 1);
+    row.style.borderRightColor = 'var(--c' + (i + 1) + ')';
+    var a = document.createElement('a'); a.href = '#' + n.target; a.className = 'mm-main'; a.textContent = n.text; row.appendChild(a);
+    (n.children || []).forEach(function(k){
+      var s = document.createElement('a'); s.href = '#' + k.target; s.className = 'mm-kid'; s.textContent = k.text; row.appendChild(s);
+    });
+    br.appendChild(row);
+  });
+  box.appendChild(br);
+})();
 
+/* ===== الخريطة الختامية: التحريك على اللمس بعد الضغط ===== */
+(function(){
+  var f = document.getElementById('cm-frame'), t = document.getElementById('cm-touch');
+  if(!f || !t) return;
+  t.addEventListener('click', function(){ f.classList.add('live'); });
+  document.addEventListener('touchstart', function(e){ if(!f.contains(e.target)) f.classList.remove('live'); }, {passive:true});
+})();
 
+/* ===== رسم الأسئلة (event delegation، بلا تخزين) ===== */
+(function(){
+  document.querySelectorAll('.qz[data-section]').forEach(function(box){
+    var sec = box.getAttribute('data-section');
+    var items = QUIZ_DATA.filter(function(q){ return q.sectionId === sec; });
+    var head = document.createElement('div'); head.className = 'qz-head';
+    var t = document.createElement('div'); t.className = 'qz-title'; t.textContent = '✦ تثبيت الفهم';
+    var sc = document.createElement('div'); sc.className = 'qz-score'; sc.textContent = 'النتيجة: 0 / ' + items.length;
+    head.appendChild(t); head.appendChild(sc); box.appendChild(head);
+    items.forEach(function(q){
+      var it = document.createElement('div'); it.className = 'qz-item'; it.dataset.id = q.id;
+      var qq = document.createElement('div'); qq.className = 'qz-q'; qq.textContent = q.question; it.appendChild(qq);
+      q.options.forEach(function(o, i){
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'qz-opt'; b.dataset.i = i; b.textContent = o; it.appendChild(b);
+      });
+      var ex = document.createElement('div'); ex.className = 'qz-exp'; ex.textContent = q.explanation; it.appendChild(ex);
+      var rt = document.createElement('button'); rt.type = 'button'; rt.className = 'qz-retry'; rt.textContent = 'أعد المحاولة'; it.appendChild(rt);
+      box.appendChild(it);
+    });
+    function score(){ sc.textContent = 'النتيجة: ' + box.querySelectorAll('.qz-item.right').length + ' / ' + items.length; }
+    box.addEventListener('click', function(e){
+      var el = e.target, it = el.closest('.qz-item'); if(!it) return;
+      var q = QUIZ_DATA.find(function(x){ return x.id === it.dataset.id; });
+      if(el.classList.contains('qz-opt') && !it.classList.contains('done')){
+        var i = +el.dataset.i;
+        el.classList.add(i === q.correctIndex ? 'ok' : 'no');
+        if(i !== q.correctIndex) it.querySelectorAll('.qz-opt')[q.correctIndex].classList.add('ok');
+        it.classList.add('done'); if(i === q.correctIndex) it.classList.add('right');
+        score();
+      } else if(el.classList.contains('qz-retry')){
+        it.classList.remove('done', 'right');
+        it.querySelectorAll('.qz-opt').forEach(function(b){ b.classList.remove('ok', 'no'); });
+        score();
+      }
+    });
+  });
+})();
+
+/* ===== شريط التقدم ===== */
+window.addEventListener('scroll', function(){
+  var h = document.documentElement;
+  document.getElementById('prog').style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+});
+
+/* ===== زرّا «📝 اختبار» و«🧠 خريطة» خارج منطقة السحب في الشريط العلوي ===== */
+(function(){
+  function study(){var r=document.querySelector('.topbar .ilm-nav-top .ist-row'),dst=document.getElementById('tb-study');if(!r||!dst)return;dst.innerHTML='';dst.appendChild(r);}
+  function run(){study();var tb=document.querySelector('.topbar');if(tb&&window.MutationObserver)new MutationObserver(study).observe(tb,{childList:true,subtree:true});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+
+</script>
+<script src="../ilm-anki.js" data-series="السيرة النبوية" data-lecture="06"></script>
+<script>
+/* ===== واجهة البطاقات: العرض والتصدير من ilm-anki.js وحدها (9-ص) ===== */
+(function(){
+  var SEC = {"s1": "الأقربون", "s2": "دعوة الطعام", "s3": "الصفا", "s4": "نصرة أبي طالب", "s5": "موانع الإيمان", "s6": "قانون الحرب", "s7": "الشمس والشعلة", "s8": "تشويه الداعية", "s9": "تشويه الدعوة", "s10": "الإلهاء"};
+  var filter = '', idx = 0, ak = document.getElementById('ak');
+  function view(){ return filter ? CARDS_DATA.filter(function(c){ return c.sectionId === filter; }) : CARDS_DATA; }
+  function render(){
+    var v = view(); if(!v.length) return;
+    if(idx >= v.length) idx = 0; if(idx < 0) idx = v.length - 1;
+    var c = v[idx];
+    ak.classList.remove('on');
+    document.getElementById('ak-deck').textContent = 'الرزمة: ' + ILM_ANKI.deck(c) + ' · ' + ILM_ANKI.tags(c);
+    document.getElementById('ak-front').innerHTML = ILM_ANKI.front(c);
+    document.getElementById('ak-back').innerHTML = ILM_ANKI.back(c);
+    document.getElementById('ak-counter').textContent = (idx + 1) + ' / ' + v.length;
+  }
+  function go(d){ idx += d; render(); }
+  var fb = document.getElementById('filters');
+  function mk(key, label){
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.dataset.f = key;
+    b.addEventListener('click', function(){ filter = key; idx = 0; fb.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x.dataset.f === key); }); render(); });
+    fb.appendChild(b); return b;
+  }
+  mk('', 'الكل (' + CARDS_DATA.length + ')').classList.add('on');
+  Object.keys(SEC).forEach(function(k){ mk(k, SEC[k] + ' (' + CARDS_DATA.filter(function(c){ return c.sectionId === k; }).length + ')'); });
+  ak.addEventListener('click', function(e){ if(e.target.closest('a')) return; ak.classList.toggle('on'); });
+  ak.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); ak.classList.toggle('on'); } });
+  document.getElementById('ak-next').addEventListener('click', function(){ go(1); });
+  document.getElementById('ak-prev').addEventListener('click', function(){ go(-1); });
+  document.getElementById('ak-dl').addEventListener('click', function(){
+    try { ILM_ANKI.download(CARDS_DATA); } catch(err){ alert(err.message); }
+  });
+  document.addEventListener('keydown', function(e){
+    var t = e.target && e.target.tagName; if(t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
+    if(e.key === 'ArrowLeft') go(1); if(e.key === 'ArrowRight') go(-1);
+  });
+  document.getElementById('cards-count').textContent = CARDS_DATA.length + ' بطاقة مراجعة';
+  render();
+})();
+
+</script>
+<script src="../ilm-study.js"></script>
+<script>IlmStudy.mountLecture("seerah_06","seerah");</script>
+<script src="../ilm-highlight.js" data-lecture-id="seerah_06"></script>
 <!-- سِفر السيرة: زر تعليم الدرس كمقروء (يتزامن مع التطبيق الرئيسي) -->
 <style>
 #serraDone{position:fixed;bottom:18px;left:18px;z-index:9999;font-family:'Cairo','IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:14px;font-weight:600;padding:10px 16px;border-radius:999px;border:1.5px solid #A9792C;background:#FBF6E9;color:#7C5A20;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);transition:.2s}
@@ -638,5 +969,6 @@ function downloadAnkiDeck() {
   }
 })();
 </script>
+
 </body>
 </html>
